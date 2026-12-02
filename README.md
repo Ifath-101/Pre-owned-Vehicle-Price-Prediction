@@ -5,18 +5,20 @@ Machine Learning project for predicting Sri Lankan used vehicle prices using `da
 ## 1. Project Structure
 
 ```text
-vehicle-price-prediction/
-├── .venv/                          # Python 3.11 virtual environment
-├── data/
-│   └── car_price_dataset.csv       # Dataset (9,788 rows, 17 columns)
-├── models/
-│   ├── vehicle_price_model.cbm     # Trained CatBoostRegressor model
-│   └── feature_importance.csv      # Model feature importances
-├── notebooks/
-│   └── Work.ipynb                  # EDA, training, and evaluation notebook
-├── app.py                          # Streamlit price prediction frontend
-├── requirements.txt
-└── README.md
+Final_Project/
+├── .gitignore
+├── README.md
+└── vehicle-price-prediction/
+    ├── .venv/                          # Python 3.11 virtual environment
+    ├── data/
+    │   └── car_price_dataset.csv       # Dataset (9,788 rows, 17 columns)
+    ├── models/
+    │   ├── vehicle_price_model.cbm     # Trained CatBoostRegressor model
+    │   └── feature_importance.csv      # Model feature importances
+    ├── notebooks/
+    │   └── Work.ipynb                  # EDA, training, and evaluation notebook
+    ├── app.py                          # Streamlit price prediction frontend
+    └── requirements.txt
 ```
 
 ## 2. Dataset & Trained Model
