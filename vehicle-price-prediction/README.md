@@ -1,29 +1,31 @@
 # Sri Lankan Used Vehicle Price Prediction
 
-Machine Learning project for predicting Sri Lankan used vehicle prices using `data/car_price_dataset.csv`.
+Machine Learning project for predicting Sri Lankan used vehicle prices using `data/car_price_dataset.csv`, a trained CatBoost regression model (`models/vehicle_price_model.cbm`), and an interactive Streamlit web frontend (`app.py`).
 
 ## 1. Project Structure
 
 ```text
 vehicle-price-prediction/
-├── .venv/                      # Python 3.11 virtual environment (with Jupyter kernel)
+├── .venv/                          # Python 3.11 virtual environment
 ├── data/
-│   └── car_price_dataset.csv   # Dataset (9,788 rows, 17 columns)
-├── notebooks/                  # Jupyter notebooks for EDA and modeling
+│   └── car_price_dataset.csv       # Dataset (9,788 rows, 17 columns)
+├── models/
+│   ├── vehicle_price_model.cbm     # Trained CatBoostRegressor model
+│   └── feature_importance.csv      # Model feature importances
+├── notebooks/
+│   └── Work.ipynb                  # EDA, training, and evaluation notebook
+├── app.py                          # Streamlit price prediction frontend
 ├── requirements.txt
 └── README.md
 ```
 
-## 2. Dataset Overview (`data/car_price_dataset.csv`)
+## 2. Dataset & Trained Model
 
-- **Rows:** 9,788
-- **Columns (17):**
-  `Unnamed: 0`, `Brand`, `Model`, `YOM`, `Engine (cc)`, `Gear`, `Fuel Type`, `Millage(KM)`, `Town`, `Date`, `Leasing`, `Condition`, `AIR CONDITION`, `POWER STEERING`, `POWER MIRROR`, `POWER WINDOW`, `Price`
-- **Target variable:** `Price`
+- **Dataset (`data/car_price_dataset.csv`):** 9,788 listings, target `Price` (in Lakhs LKR; `1 Lakh = 100,000 LKR`).
+- **Model (`models/vehicle_price_model.cbm`):** Trained `CatBoostRegressor` using 13 features:
+  `Brand`, `Model`, `Engine (cc)`, `Gear`, `Fuel Type`, `Millage(KM)`, `Leasing`, `Condition`, `AIR CONDITION`, `POWER STEERING`, `POWER MIRROR`, `POWER WINDOW`, and `Vehicle_Age` (`2025 - YOM`).
 
 ## 3. Virtual Environment Setup & Activation
-
-The `.venv` virtual environment is already created in `vehicle-price-prediction/.venv` with `pandas`, `numpy`, `matplotlib`, `ipykernel`, `nbclient`, `requests`, and `beautifulsoup4` installed.
 
 ### Activate in PowerShell (from `Final_Project/`)
 ```powershell
@@ -42,11 +44,21 @@ vehicle-price-prediction\.venv\Scripts\activate.bat
 
 *(If PowerShell blocks script activation, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or run Python directly via `.\vehicle-price-prediction\.venv\Scripts\python.exe`.)*
 
-## 4. Running Jupyter Notebooks in the IDE
+If setting up from scratch on another machine:
+```powershell
+pip install -r requirements.txt
+```
 
-1. Open or create a `.ipynb` file inside `notebooks/`.
-2. Click **Select Kernel** (top-right) → **Python Environments...** → choose **`Python 3.11 (.venv)`** (`vehicle-price-prediction\.venv\Scripts\python.exe`).
-3. To install additional ML libraries (such as `scikit-learn` or `seaborn`) after activating `.venv`:
-   ```powershell
-   pip install scikit-learn seaborn
-   ```
+## 4. Running the Price Prediction Web App
+
+From `Final_Project/`:
+```powershell
+.\vehicle-price-prediction\.venv\Scripts\streamlit.exe run vehicle-price-prediction\app.py
+```
+
+Or from `vehicle-price-prediction/` (with `.venv` activated):
+```powershell
+streamlit run app.py
+```
+
+Then open the local URL shown in the terminal (by default `http://localhost:8501`), select/enter the vehicle specifications, and click **Predict Vehicle Price** to view the estimated price in **Lakhs**, **LKR**, and **Millions**, along with matching dataset listings and feature importance.
