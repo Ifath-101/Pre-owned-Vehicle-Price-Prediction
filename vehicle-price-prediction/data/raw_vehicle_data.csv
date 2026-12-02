@@ -1,0 +1,772 @@
+brand,model,year,mileage_km,transmission,fuel_type,engine_cc,vehicle_type,district,price_lkr,listing_url,source,listing_status,ad_title
+Mercedes-Benz,B-Class Electric Drive,2015,81000,Automatic,Electric,,Hatchback,Colombo,10000000,https://buyme.lk/srs/classified-ads/mercedes-benz-b-class-2015,buyme.lk,registered_used,Mercedes Benz B-Class 2015
+TOYOTA,ROOMY TURBO,2026,2900,Automatic,,,,Batticaloa,10780000,https://buyme.lk/srs/classified-ads/toyota-roomy-20252026-for-sale,buyme.lk,unregistered_or_new,TOYOTA ROOMY 2025/2026 FOR SALE
+Suzuki,A-Star,2011,78997,Manual,Petrol,998,,Peradeniya,4200000,https://buyme.lk/srs/classified-ads/suzuki-a-star-2011-42691,buyme.lk,registered_used,Suzuki A-Star 2011
+SUZUKI,ZEN,2006,,Manual,Petrol,1000,Hatchback,Nugegoda,2700000,https://buyme.lk/srs/classified-ads/suzuki-zen-2006,buyme.lk,registered_used,SUZUKI ZEN 2006
+Honda,HR-V,2014,86000,Automatic,Petrol Hybrid,1500,SUV,Jaffna,11000000,https://buyme.lk/srs/classified-ads/honda-hr-v-hybrid-2014,buyme.lk,registered_used,Honda HR-V Hybrid 2014
+DAIHATSU,TERIOS,2008,100000,Automatic,Petrol,1500,SUV,Kelaniya,9000000,https://buyme.lk/srs/classified-ads/daihatsu-terios-2008,buyme.lk,registered_used,DAIHATSU TERIOS 2008
+DFSK,Glory I Auto,2022,71395,Automatic,Petrol,1500,SUV,Wattala,8500000,https://buyme.lk/srs/classified-ads/dfsk-glory-i-auto-2022,buyme.lk,registered_used,DFSK GLORY I AUTO 2022
+Audi,A6,2015,68770,Tiptronic,Petrol,1798,Sedan,Wattala,16900000,https://buyme.lk/srs/classified-ads/audi-a6-2015,buyme.lk,registered_used,AUDI A6 2015
+Honda,Grace EX Highest Grade,2016,80500,Automatic,Hybrid,1500,Sedan,Baddegama,9500000,https://buyme.lk/srs/classified-ads/honda-grace-ex-highest-grade-2016,buyme.lk,registered_used,HONDA GRACE EX HIGHEST GRADE 2016
+Land Rover,Discovery 5 HSE,2017,93000,Automatic,Diesel,,,Bandarawela,27200000,https://buyme.lk/srs/classified-ads/land-rover-discovery-5-hse-2017,buyme.lk,registered_used,LAND ROVER DISCOVERY 5 HSE 2017
+MITSUBISHI,eK Wagon,2021,159000,Automatic,Petrol,660,,Kadugannawa,6500000,https://buyme.lk/srs/classified-ads/mitsubishi-ek-wagon-2021,buyme.lk,registered_used,MITSUBISHI eK WAGON 2021
+Toyota,Premio,2017,46000,Automatic,Petrol,1500,Sedan,Nugegoda,14600000,https://buyme.lk/srs/classified-ads/toyota-premio-2017-for-sale-nugegoda,buyme.lk,registered_used,TOYOTA PREMIO 2017 FOR SALE
+DFSK,I-Auto,2021,57000,Automatic,,,,Negombo,8100000,https://buyme.lk/srs/classified-ads/dfsk-i-auto-2021,buyme.lk,registered_used,DFSK I-AUTO 2021
+TOYOTA,COROLLA GST,1986,40000,,Petrol,1400,Wagon,Colombo 6,950000,https://buyme.lk/srs/classified-ads/toyota-corolla-dx-1986,buyme.lk,registered_used,TOYOTA COROLLA DX 1986
+Hyundai,Matrix GX,2005,176400,Automatic,Petrol,1595,MPV,Kotte,2800000,https://buyme.lk/srs/classified-ads/hyundai-matrix-gx-2005-kotte,buyme.lk,registered_used,HYUNDAI MATRIX GX 2005
+Honda,Civic EG8,1995,300000,Manual,Petrol,1500,Sedan,Jaffna,3850000,https://buyme.lk/srs/classified-ads/honda-civic-eg8-1995,buyme.lk,registered_used,HONDA CIVIC EG8 1995
+Daihatsu,Charade,,,,Petrol,990,,Ampitiya,1250000,https://buyme.lk/srs/classified-ads/daihatsu-charade-for-sale-ampitiya-1,buyme.lk,registered_used,DAIHATSU CHARADE FOR SALE
+Mazda,Demio,2007,317915,Automatic,Petrol,1300,Hatchback,Kandy,4780000,https://buyme.lk/srs/classified-ads/mazda-demio-2007,buyme.lk,registered_used,Mazda Demio 2007
+Suzuki,Alto,2016,87000,Manual,Petrol,800,Hatchback,Matale,3775000,https://buyme.lk/srs/classified-ads/suzuki-alto-2016,buyme.lk,registered_used,SUZUKI ALTO 2016
+Daihatsu,Mira,2000,97450,Automatic,Petrol,650,Hatchback,Homagama,3300000,https://buyme.lk/srs/classified-ads/daihatsu-mira-2000-for-sale-homagama-1,buyme.lk,registered_used,DAIHATSU MIRA 2000 FOR SALE
+MITSUBISHI,Lancer,1997,210000,Manual,Petrol,1500,Saloon,Malabe,4490000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-1997,buyme.lk,registered_used,MITSUBISHI LANCER 1997
+TOYOTA,C-HR NGX10,2018,29000,Automatic,Petrol,1200,SUV,Matara,13900000,https://buyme.lk/srs/classified-ads/toyota-c-hr-ngx10-2018,buyme.lk,registered_used,TOYOTA C-HR NGX10 2018
+Toyota,Premio 240,2002,273500,,Petrol,1800,Sedan,Makola,6250000,https://buyme.lk/srs/classified-ads/toyota-premio-240-2002,buyme.lk,registered_used,TOYOTA PREMIO 240 2002
+Land Rover,Freelander 1,1999,125000,Manual,Diesel,2000,SUV,Kurunegala,4250000,https://buyme.lk/srs/classified-ads/land-rover-freelander-1999-kurunegala-1,buyme.lk,registered_used,LAND ROVER FREELANDER 1999
+Suzuki,Every Wagon,2016,108000,Automatic,Petrol,650,Wagon,Mutur,7500000,https://buyme.lk/srs/classified-ads/suzuki-every-wagon-2016-for-sale-mutur,buyme.lk,registered_used,SUZUKI EVERY WAGON 2016 FOR SALE
+Mitsubishi,4DR5 J44,1978,62000,Manual,Diesel,2700,,Moratuwa,4200000,https://buyme.lk/srs/classified-ads/mitsubishi-4dr5-j44-jeep-1978,buyme.lk,registered_used,MITSUBISHI 4DR5 J44 JEEP 1978
+Suzuki,Wagon R,2018,53087,Automatic,Hybrid,660,Hatchback,Colombo 6,7100000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2018,buyme.lk,registered_used,SUZUKI WAGON R 2018
+TOYOTA,AXIO,2016,132000,Automatic,Petrol,1500,Sedan,Gothatuwa,12300000,https://buyme.lk/srs/classified-ads/toyota-axio-2016-for-sale-gothatuwa,buyme.lk,registered_used,TOYOTA AXIO 2016 FOR SALE
+Honda,Vezel,2014,173000,Automatic,Petrol,1500,Other,Kotikawatta,9400000,https://buyme.lk/srs/classified-ads/honda-vezel-2014-for-sale-kotikawatta,buyme.lk,registered_used,HONDA VEZEL 2014 FOR SALE
+Suzuki,Wagon R FZ Safety,2014,135000,Automatic,Petrol,660,Hatchback,Peradeniya,5800000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-safety-2014,buyme.lk,registered_used,SUZUKI WAGON R FZ SAFETY 2014
+Suzuki,Wagon R,2026,,Automatic,Petrol,,,Ambalantota,9300000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-zx-4way-2026-brand-new,buyme.lk,unregistered_or_new,Suzuki Wagon R ZX 4Way 2026 - Brand New
+Hyundai,Elantra,2011,88500,Automatic,Petrol,1600,Sedan,Wadduwa,7000000,https://buyme.lk/srs/classified-ads/hyundai-elantra-gls-2011-for-sale-wadduwa-1,buyme.lk,registered_used,HYUNDAI ELANTRA GLS 2011 FOR SALE
+Ford,Festiva,1994,180000,Manual,Petrol,1800,Saloon,Divulapitiya,1000000,https://buyme.lk/srs/classified-ads/ford-festiva-1994-for-sale-divulapitiya-1,buyme.lk,registered_used,FORD FESTIVA 1994 – FOR SALE
+KIA,SPORTAGE,2005,121938,Automatic,Petrol,1975,SUV,Colombo 11,7500000,https://buyme.lk/srs/classified-ads/kia-sportage-limited-2005,buyme.lk,registered_used,KIA SPORTAGE LIMITED 2005
+Toyota,Yaris G,2025,,,,,,Colombo 3,10000000,https://buyme.lk/srs/classified-ads/toyota-yaris-g-2025,buyme.lk,registered_used,TOYOTA YARIS G 2025
+Toyota,Axio,2014,114500,,Hybrid,1500,,Rajagiriya,100000,https://buyme.lk/srs/classified-ads/toyota-axio-hybrid-car-for-rent,buyme.lk,non_sale_or_rental,TOYOTA AXIO HYBRID CAR - FOR RENT
+Audi,Q2 SUV,2018,118000,,Petrol,1000,,Negombo,11000000,https://buyme.lk/srs/classified-ads/audi-q2-suv-2018,buyme.lk,registered_used,AUDI Q2 SUV 2018
+Audi,A4,2011,124500,,,1800,,Kadawatha,12600000,https://buyme.lk/srs/classified-ads/audi-a4-2011-luxury-sedan-for-sale-kadawatha-1,buyme.lk,registered_used,AUDI A4 2011 – LUXURY SEDAN FOR SALE
+Kia,CLARUS,1998,235200,Manual,Petrol,1800,Saloon,Monaragala,2150000,https://buyme.lk/srs/classified-ads/kia-clarus-1998,buyme.lk,registered_used,KIA CLARUS 1998
+Suzuki,Celerio VXi,2016,97000,Automatic,Petrol,1000,Hatchback,Rajagiriya,5250000,https://buyme.lk/srs/classified-ads/suzuki-celerio-vxi-2016-rajagiriya,buyme.lk,registered_used,Suzuki Celerio VXi 2016
+Chevrolet,Cruze,2002,180000,Automatic,Petrol,1300,,Kadawatha,3900000,https://buyme.lk/srs/classified-ads/chevrolet-cruze-2002-for-sale-kadawatha-1,buyme.lk,registered_used,CHEVROLET CRUZE 2002 FOR SALE
+Micro,MX-7,2013,101000,Manual,Petrol,1498,Sedan,Kuliyapitiya,2200000,https://buyme.lk/srs/classified-ads/micro-mx-7-2013-for-sale,buyme.lk,registered_used,MICRO MX-7 2013 FOR SALE
+Toyota,Allion,2008,312000,Automatic,Petrol,490,Sedan,Moratuwa,7800000,https://buyme.lk/srs/classified-ads/toyota-allion-2008-for-sale-moratuwa,buyme.lk,registered_used,TOYOTA ALLION 2008 FOR SALE
+Audi,Q2,2018,96600,Tiptronic,Petrol,1000,SUV,Malabe,12500000,https://buyme.lk/srs/classified-ads/audi-q2-2018-for-sale,buyme.lk,registered_used,AUDI Q2 2018 FOR SALE
+TATA,Indica Xeta GLX,2017,,Manual,Petrol,1193,Hatchback,Kurunegala,2600000,https://buyme.lk/srs/classified-ads/tata-indica-xeta-glx-2016,buyme.lk,registered_used,TATA INDICA XETA GLX 2016
+Nissan,March K11,2001,162000,Automatic,Petrol,1000,,Kurunegala,2975000,https://buyme.lk/srs/classified-ads/nissan-march-k11-2001,buyme.lk,registered_used,NISSAN MARCH K11 2001
+Mitsubishi,Outlander,2014,85858,Automatic,Hybrid,1998,SUV,Mannar,12000000,https://buyme.lk/srs/classified-ads/mitsubishi-outlander-hybrid-2014,buyme.lk,registered_used,MITSUBISHI OUTLANDER HYBRID 2014
+SSANGYONG,ACTYON,2009,187000,Automatic,Diesel,,,Ampara,5100000,https://buyme.lk/srs/classified-ads/ssangyong-actyon-2009,buyme.lk,registered_used,SsangYong Actyon 2009
+Beijing,BAIC X55 Luxury,,7300,7-Speed Dual-Clutch (DCT),,Turbocharged,,Kotte,14400000,https://buyme.lk/srs/classified-ads/beijing-baic-x55-for-sale-kotte,buyme.lk,registered_used,BEIJING BAIC X55 FOR SALE
+Micro,Panda LC 1.0,2017,78000,Manual,Petrol,1000,,Colombo 15,3500000,https://buyme.lk/srs/classified-ads/micro-panda-2017,buyme.lk,registered_used,MICRO PANDA 2017
+Toyota,Prius,2013,138000,Automatic,Hybrid,1800,,Kalutara,11900000,https://buyme.lk/srs/classified-ads/toyota-prius-2013-41075,buyme.lk,registered_used,TOYOTA PRIUS 2013
+MG,ZS MCE,2025,13500,Automatic,Petrol,1000,,Wattala,11690000,https://buyme.lk/srs/classified-ads/mg-zs-mce-2025-41051,buyme.lk,registered_used,MG ZS MCE 2025
+FORD,ESCORT MARK II,1976,,,,1300,,Kandy,2500000,https://buyme.lk/srs/classified-ads/ford-escort-mark-ii-classic-1976,buyme.lk,registered_used,FORD ESCORT MARK II CLASSIC 1976
+MICRO KYRON,200XDi,2008,,Manual,Diesel,2000cc Turbo Diesel,SUV,Kandy,5000000,https://buyme.lk/srs/classified-ads/micro-kyron-200xdi-2008,buyme.lk,registered_used,MICRO KYRON 200XDI 2008
+Mitsubishi,Montero,2013,"118,000 km",Automatic,Diesel,3200cc,SUV / 4x4,Nugegoda,22800000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-2013-38488,buyme.lk,registered_used,MITSUBISHI MONTERO 2013
+Toyota,Carina AT150,1986,"197,000 km",Manual,Petrol,1450cc,Saloon,Trincomalee,1665000,https://buyme.lk/srs/classified-ads/toyota-carina-at150-1986-38480,buyme.lk,registered_used,TOYOTA CARINA AT150 1986
+Hyundai,Accent,2001,"201,600 km",Manual,Petrol,1300cc,Hatchback,Kegalle,2550000,https://buyme.lk/srs/classified-ads/hyundai-accent-2001-for-sale-38479,buyme.lk,registered_used,HYUNDAI ACCENT 2001 FOR SALE
+Perodua,Axia,2016,"102,565 km",,,,,Bandaragama,3500000,https://buyme.lk/srs/classified-ads/perodua-axia-2016-38478,buyme.lk,registered_used,PERODUA AXIA 2016
+Nissan,FB15 EX SALOON,2000,,,,,,Matara,,https://buyme.lk/srs/classified-ads/nissan-fb15-ex-saloon-2000-38470,buyme.lk,registered_used,NISSAN FB15 EX SALOON 2000
+Tesla,MODEL Y,2024,,Automatic,Electric,,,Colombo,24500000,https://buyme.lk/srs/classified-ads/tesla-model-y-2024-38469,buyme.lk,registered_used,TESLA MODEL Y 2024
+Kia,SPORTAGE 4X4,2011,178212km,Tiptronic,Petrol,1998cc,,Yakkala,8500000,https://buyme.lk/srs/classified-ads/kia-sportage-4x4-2011-38464,buyme.lk,registered_used,KIA SPORTAGE 4X4 2011
+Honda,DBA-RB3 Odyssey,2008,"143,070 km",,Petrol,2350cc,,Moratuwa,,https://buyme.lk/srs/classified-ads/honda-dba-rb3-odyssey-2008-38462,buyme.lk,registered_used,HONDA DBA-RB3 ODYSSEY 2008
+Toyota,Hilux,1993,"107,250 km",Manual,,2770cc,,Ja Ela,7250000,https://buyme.lk/srs/classified-ads/toyota-hilux-1993-38454,buyme.lk,registered_used,TOYOTA HILUX 1993
+Tata,Nano Twist XM,2016 (Registered 2017),"147,000 km",Manual,,850cc,,Giriulla,2000000,https://buyme.lk/srs/classified-ads/tata-nano-twist-xm-2016-38445,buyme.lk,registered_used,TATA NANO TWIST XM 2016
+Mitsubishi,Montero,2015,180000km,Automatic,Diesel,3500cc,,Galle,32000000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-gls-2015-38443,buyme.lk,registered_used,MITSUBISHI MONTERO GLS 2015
+Kia,CARENS - 7 SEATER CAR,2001,,,Petrol,,,Moratuwa,,https://buyme.lk/srs/classified-ads/kia-carens-2001-7-seater-car-38436,buyme.lk,registered_used,KIA CARENS 2001 - 7 SEATER CAR
+Mercedes-Benz,C180 AMG Line,2017,"33,500 km",Automatic,Petrol,1590cc,Sedan,Boralesgamuwa,21000000,https://buyme.lk/srs/classified-ads/mercedes-benz-c180-2017-38431,buyme.lk,registered_used,MERCEDES BENZ C180 2017
+Toyota,Rav 4,2003,,,,,,Kirindiwela,6700000,https://buyme.lk/srs/classified-ads/toyota-rav-4-2003-38426,buyme.lk,registered_used,Toyota Rav 4 2003
+Ford,Fiesta,2012,"41,000 km",Automatic,,1400cc,,Mount Lavinia,4400000,https://buyme.lk/srs/classified-ads/ford-fiesta-2012-for-sale-38424,buyme.lk,registered_used,FORD FIESTA 2012 FOR SALE
+Hyundai,GRAND I10,2024,,Automatic,Petrol,,,Kalubowila,,https://buyme.lk/srs/classified-ads/hyundai-grand-i10-2024-38420,buyme.lk,registered_used,HYUNDAI GRAND I10 2024
+Toyota,Vitz KSP 90,2007,,,,,,Moratuwa,5500000,https://buyme.lk/srs/classified-ads/toyota-vitz-ksp-90-2007-38417,buyme.lk,registered_used,Toyota Vitz KSP 90 2007
+Toyota,Vitz KSP 130,2016,"Genuine 59,000 km",Automatic,,,,Kelaniya,7800000,https://buyme.lk/srs/classified-ads/toyota-vitz-ksp-130-2016-38415,buyme.lk,registered_used,Toyota Vitz KSP 130 2016
+Toyota,RAIZE,2025,,,,,,Moratuwa,12414999.99,https://buyme.lk/srs/classified-ads/toyota-raize-2025-38413,buyme.lk,registered_used,TOYOTA RAIZE 2025
+Toyota,PASSO,2008,,,,,,Horana South,4750000,https://buyme.lk/srs/classified-ads/toyota-passo-2008-38407,buyme.lk,registered_used,TOYOTA PASSO 2008
+Micro,ALMAZ 1.5L,2023 (Registered date: Nov. 2023),21k km With Company Records,"CVT 8 speed Automatic (ECO Mode, Sports Mode & Manual gear shift)",Petrol,,,Colombo,15499999.99,https://buyme.lk/srs/classified-ads/micro-almaz-1-5l-2023-38406,buyme.lk,registered_used,MICRO ALMAZ 1.5L 2023
+Toyota,Vitz,2016,,,,,,Homagama,7199999.97,https://buyme.lk/srs/classified-ads/toyota-vitz-2016-38402,buyme.lk,registered_used,Toyota Vitz 2016
+Mercedes-Benz,C200 AMG,2018,"50,000 km",,Petrol,,,Moratuwa,28000000,https://buyme.lk/srs/classified-ads/mercedes-benz-c200-amg-2018-38395,buyme.lk,registered_used,MERCEDES-BENZ C200 AMG 2018
+Proton,Savvy,2006 (2005 Manufactured),"81,000 km",Manual,Petrol,1000cc,Hatchback,Kiribathgoda,2450000,https://buyme.lk/srs/classified-ads/proton-savvy-2005-38394,buyme.lk,registered_used,PROTON SAVVY 2005
+Suzuki,,2014,"81,000 km",,,,,Kandy,3650000,https://buyme.lk/srs/classified-ads/suzuki-2014-for-sale-38391,buyme.lk,registered_used,SUZUKI 2014 FOR SALE
+DFSK,Glory,2021,"5,400 km (ultra low mileage)",Automatic,Petrol,1500cc,,Kaduwela,9500000,https://buyme.lk/srs/classified-ads/dfsk-glory-2021-38386,buyme.lk,registered_used,DFSK GLORY 2021
+Toyota,Premio G Superior,2018,"185,000 km (Genuine)",,Electric,,,Minuwangoda,14700000,https://buyme.lk/srs/classified-ads/toyota-premio-g-superior-2018-38384,buyme.lk,registered_used,TOYOTA PREMIO G SUPERIOR 2018
+Suzuki,Indian Wagon R Stingray,2016 / 2017 Registered,"90,598 km",Tiptronic (Auto + Manual),Petrol,1000cc Petrol,,Kurunegala,1850000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-stingray-2016-38382,buyme.lk,registered_used,SUZUKI WAGON R STINGRAY 2016
+Kia,Sorento,2011,"117,000 km",,Diesel,2200cc Diesel,,Napawela,10500000,https://buyme.lk/srs/classified-ads/kia-sorento-2011-38381,buyme.lk,registered_used,KIA SORENTO 2011
+DFSK,Glory 330,2016,,,Diesel,,,Wellampitiya,4400000,https://buyme.lk/srs/classified-ads/dfsk-glory-330-2016-38377,buyme.lk,registered_used,DFSK GLORY 330 2016
+Hyundai,VENUE,2019,,,,,,Dehiwala-Mount Lavinia,8000000,https://buyme.lk/srs/classified-ads/hyundai-venue-2019-38376,buyme.lk,registered_used,HYUNDAI VENUE 2019
+Micro,EC7,2016,"125,000 km",Automatic,Petrol,1800cc,,"Narahenpita, Havelock Town, Kirulapona North",4950000,https://buyme.lk/srs/classified-ads/micro-ec7-2016-38373,buyme.lk,registered_used,MICRO EC7 2016
+Renault,KWID,2016,"64,208 km",Manual,Petrol,1000cc,,Kottawa,3825000,https://buyme.lk/srs/classified-ads/renault-kwid-2016-38372,buyme.lk,registered_used,RENAULT KWID 2016
+Audi,A5 S-LINE,2018,"91,000",,Electric,,,Colombo,16500000,https://buyme.lk/srs/classified-ads/audi-a5-s-line-2018-38362,buyme.lk,registered_used,AUDI A5 S-LINE 2018
+Land Rover,Defender Puma Kahan,2014 (Updated & Registered 2024),"46,000 km (Original)",Automatic,,2.2 CC,,Ja Ela,29500000,https://buyme.lk/srs/classified-ads/land-rover-defender-1991-38360,buyme.lk,registered_used,LAND ROVER DEFENDER 1991
+MG,ZS,2019,97000,,,,,Colombo,8300000,https://buyme.lk/srs/classified-ads/mg-zs-2019-38359,buyme.lk,registered_used,MG ZS 2019
+Micro,PANDA,2013,49630,manual,,,,Kesbewa,,https://buyme.lk/srs/classified-ads/micro-panda-2013-38355,buyme.lk,registered_used,MICRO PANDA 2013
+Micro,Mx7,,,,,,,Pepiliyana,,https://buyme.lk/srs/classified-ads/micro-mx7-38352,buyme.lk,registered_used,MICRO Mx7
+Honda,VEZEL,2015,,,,,,Colombo 15,9050000,https://buyme.lk/srs/classified-ads/honda-vezel-2015-38349,buyme.lk,registered_used,HONDA VEZEL 2015
+Mitsubishi,ECLIPSE CROSS 1.5 GLS,2019,9350,,Electric,,,Piliyandala,15000000,https://buyme.lk/srs/classified-ads/mitsubishi-eclipse-cross-1-5-gls-2019-38348,buyme.lk,registered_used,MITSUBISHI ECLIPSE CROSS 1.5 GLS 2019
+Toyota,Corona,1993,,,Diesel,2000cc,,Nugegoda,2500000,https://buyme.lk/srs/classified-ads/toyota-corona-1993-38344,buyme.lk,registered_used,TOYOTA CORONA 1993
+Toyota,Vitz,2015,"77,026 km",,,,,Colombo,7300000,https://buyme.lk/srs/classified-ads/toyota-vitz-2015-38343,buyme.lk,registered_used,TOYOTA VITZ 2015
+Suzuki,Maruti,2006,"52,331 km (low mileage for year)",Manual,Petrol,800 cc,Hatchback,Kandy,2200000,https://buyme.lk/srs/classified-ads/suzuki-maruti-2006-38338,buyme.lk,registered_used,SUZUKI MARUTI 2006
+Nissan,FB 15 EX,1999,,,,,,Gampaha,4200000,https://buyme.lk/srs/classified-ads/nissan-fb-15-ex-1999-38332,buyme.lk,registered_used,NISSAN FB 15 EX 1999
+Nissan,XTRAIL HYBRID T32,2015,"88,000",,HYBRID,,,Napawela,9475000,https://buyme.lk/srs/classified-ads/nissan-xtrail-hybrid-t32-2015-38327,buyme.lk,registered_used,NISSAN XTRAIL HYBRID T32 2015
+Perodua,Axia (G Grade),2016,"177,000 km",Automatic,Petrol,"1,000 cc",Hatchback,Galle,5500000,https://buyme.lk/srs/classified-ads/perodua-axia-g-grade-2016-38321,buyme.lk,registered_used,PERODUA AXIA G GRADE 2016
+Honda,GP5,2013,"127,400 km",Automatic,Hybrid,1490cc,,Kandy,7700000,https://buyme.lk/srs/classified-ads/honda-gp5-2013-38316,buyme.lk,registered_used,HONDA GP5 2013
+Micro (SsangYong),Actyon,2008,"198,600 km",,Diesel,2000cc,,Wattala,4890000,https://buyme.lk/srs/classified-ads/micro-actyon-jeep-2008-38315,buyme.lk,registered_used,MICRO ACTYON JEEP 2008
+Mazda,DEMIO,2000,"156,000 km",Automatic,Petrol,1300cc Petrol,,Bandaragama,2850000.01,https://buyme.lk/srs/classified-ads/mazda-demio-2000-38310,buyme.lk,registered_used,MAZDA DEMIO 2000
+Toyota,HILUX,,,,,,,Wellawaya,12500000,https://buyme.lk/srs/classified-ads/toyota-hilux-38309,buyme.lk,registered_used,TOYOTA HILUX
+BMW,318I M SPORT,2018,125500,Automatic,Petrol,,,Ja Ela,17000000,https://buyme.lk/srs/classified-ads/bmw-318i-m-sport-2018-38307,buyme.lk,registered_used,BMW 318I M SPORT 2018
+Toyota,Allion 260,2007,,,,,,Gampaha,8750000,https://buyme.lk/srs/classified-ads/toyota-allion-260-2007-38306,buyme.lk,registered_used,Toyota Allion 260 2007
+Micro,PANDA,2015,"60,000 km",,,1000cc,,Gampaha,3200000,https://buyme.lk/srs/classified-ads/micro-panda-2015-38299,buyme.lk,registered_used,MICRO PANDA 2015
+Nissan,Bluebird Sylphy,2000,"256,000 km",Automatic,,1500cc,,Galle,4500000,https://buyme.lk/srs/classified-ads/nissan-bluebird-sylphy-2000-38294,buyme.lk,registered_used,NISSAN BLUEBIRD SYLPHY 2000
+Honda,Vezel,2014,,,,,,Kegalle,9500000,https://buyme.lk/srs/classified-ads/honda-vezel-2014-38290,buyme.lk,registered_used,Honda Vezel 2014
+Toyota,RAIZE Z GRADE,2020,"80,000 km",Automatic,,1000cc Turbo,,Kadawatha,11000000,https://buyme.lk/srs/classified-ads/toyota-raize-z-grade-2020-38289,buyme.lk,registered_used,TOYOTA RAIZE Z GRADE 2020
+Toyota,ROCCO CAB,2017,,,,,,Kaduwela,18200000,https://buyme.lk/srs/classified-ads/toyota-rocco-cab-2017-38283,buyme.lk,registered_used,TOYOTA ROCCO CAB 2017
+Hyundai,TUCSON,2012,,,,,,Maharagama,8000000,https://buyme.lk/srs/classified-ads/hyundai-tucson-2012-38281,buyme.lk,registered_used,HYUNDAI TUCSON 2012
+Honda,VEZEL Z PLAY,2026,103 km,,Petrol,1500 cc,,Wattala,,https://buyme.lk/srs/classified-ads/honda-vezel-z-play-2026-38278,buyme.lk,registered_used,HONDA VEZEL Z PLAY 2026
+Nissan,X trail,2021,,,,,,Gampola,,https://buyme.lk/srs/classified-ads/nissan-x-trail-2021-38273,buyme.lk,registered_used,Nissan X trail 2021
+Nissan,DAYZ,2017,,Automatic,Petrol,650 CC,Station Wagon,Kalutara,5500000,https://buyme.lk/srs/classified-ads/nissan-dayz-for-sale-38252,buyme.lk,unregistered_or_new,NISSAN DAYZ FOR SALE
+Tata,207 FX Single Cab,,"136,000 KM",,Diesel,2956 CC,,Matara,2990000,https://buyme.lk/srs/classified-ads/tata-207-fx-pickup-for-sale-38249,buyme.lk,registered_used,TATA 207 FX PICKUP FOR SALE
+BMW,X1 M Sport,2024,0 KM,Automatic,Petrol,1500cc,,Colombo,31500000,https://buyme.lk/srs/classified-ads/bmw-x1-m-sport-2024-38247,buyme.lk,unregistered_or_new,BMW X1 M SPORT 2024
+Toyota,Crown Z Modelista,2024,"2,000 KM",Automatic,Petrol(hybrid),2500cc,,Colombo,56000000,https://buyme.lk/srs/classified-ads/toyota-crown-z-modelista-2024-38246,buyme.lk,unregistered_or_new,TOYOTA CROWN Z MODELISTA 2024
+Audi,A3 Advanced,2023,"17,000KM",Automatic,Petrol,1000cc,,Colombo,18600000,https://buyme.lk/srs/classified-ads/audi-a-3-advanced-2023-38245,buyme.lk,unregistered_or_new,AUDI A 3 ADVANCED 2023
+Mazda,3,2023,"18,000 KM",Automatic,Petrol,1500cc,,Colombo,16500000,https://buyme.lk/srs/classified-ads/mazda-3-2023-38244,buyme.lk,unregistered_or_new,MAZDA 3 2023
+Hyundai,Grand i10,2017,"107,000 Km",Automatic,Petrol,1000cc,,Colombo,5750000,https://buyme.lk/srs/classified-ads/hyundai-grand-i10-2017-38243,buyme.lk,registered_used,HYUNDAI GRAND I10 2017
+Audi,Q7 S Line Quattro,2025,0 KM,Automatic,Petrol,2000cc,,Colombo,73500000,https://buyme.lk/srs/classified-ads/audi-q7-s-line-quattro-2025-38240,buyme.lk,unregistered_or_new,AUDI Q7 S LINE QUATTRO 2025
+BMW,218i M Sport,2023,"17,000KM",Automatic,Petrol,1500cc,,Colombo,25000000,https://buyme.lk/srs/classified-ads/bmw-218i-m-sport-2023-38239,buyme.lk,unregistered_or_new,BMW 218I M SPORT 2023
+Mitsubishi,4DR5,1976,"100,000 km",Manual,Diesel,2800cc,,Colombo,5975000,https://buyme.lk/srs/classified-ads/mitsubishi-4dr5-1976-38238,buyme.lk,registered_used,MITSUBISHI 4DR5 1976
+Kia,SORENTO,2012,"149,000 km (Genuine)",,DIESEL,2.2L Diesel,,Panadura,12800000,https://buyme.lk/srs/classified-ads/kia-sorento-2012-38236,buyme.lk,registered_used,KIA SORENTO 2012
+Hyundai,Tucson,2006,,,Petrol,,,Piliyandala,2600000,https://buyme.lk/srs/classified-ads/hyundai-tucson-2006-38235,buyme.lk,registered_used,Hyundai Tucson 2006
+Toyota,CAMI JEEP,2000,"148,000 km",Automatic,,1300cc,,Padukka,4000000,https://buyme.lk/srs/classified-ads/toyota-cami-jeep-2000-38234,buyme.lk,registered_used,TOYOTA CAMI JEEP 2000
+Toyota,Axio G Grade,2008,"226,000",Automatic,Petrol,1500cc,,Kurunegala,7650000,https://buyme.lk/srs/classified-ads/toyota-axio-2008-38231,buyme.lk,registered_used,TOYOTA AXIO 2008
+Mahindra,KUV100,2021,"71,000KM",Manual,Petrol,1200cc,,Colombo,5200000,https://buyme.lk/srs/classified-ads/mahindra-kuv100-2021-38229,buyme.lk,registered_used,MAHINDRA KUV100 2021
+Honda,Civic Ex,2017,"110,000 KM",Automatic,Petrol,1500cc,,Colombo,11900000,https://buyme.lk/srs/classified-ads/honda-civic-ex-2017-38228,buyme.lk,registered_used,HONDA CIVIC EX 2017
+Toyota,PRIUS 2ND GEN,2008,"247,000 km (Genuine)",Automatic,Hybrid,,,Colombo,6900000,https://buyme.lk/srs/classified-ads/toyota-prius-2nd-gen-2008-38227,buyme.lk,registered_used,TOYOTA PRIUS 2ND GEN 2008
+Toyota,Allion,2003,"226,000 KM",Automatic,Petrol,1500cc,,Colombo,6700000,https://buyme.lk/srs/classified-ads/toyota-allion-2003-38226,buyme.lk,registered_used,TOYOTA ALLION 2003
+Hyundai,Santafe,2012,"169,000 Km",Automatic,Diesel,2200cc,,Colombo,10500000,https://buyme.lk/srs/classified-ads/hyundai-santafe-2012-38225,buyme.lk,registered_used,HYUNDAI SANTAFE 2012
+Honda,CR-V (VTI L7),2025,0 KM,Automatic,Petrol,1500cc,,Colombo,30250000,https://buyme.lk/srs/classified-ads/honda-cr-v-vti-l7-2025-38224,buyme.lk,unregistered_or_new,HONDA CR-V (VTI L7) 2025
+Jeep,Wrangler Rubicon,2018,"68,000 KM",Automatic,Petrol,2000cc,,Colombo,47500000,https://buyme.lk/srs/classified-ads/jeep-wrangler-rubicon-2018-38223,buyme.lk,registered_used,JEEP WRANGLER RUBICON 2018
+Hyundai,Venue,2019,"62,000 KM",Automatic,Petrol,1000cc,,Colombo,7950000,https://buyme.lk/srs/classified-ads/hyundai-venue-2019-38222,buyme.lk,registered_used,HYUNDAI VENUE 2019
+Mazda,3,2011,"103,000 KM",Automatic,Petrol,1600cc,,Colombo,6500000,https://buyme.lk/srs/classified-ads/mazda-3-2011-38221,buyme.lk,registered_used,MAZDA 3 2011
+Nissan,Patrol,2013,"167,000 KM",Automatic,Diesel,3000cc,,Colombo,25000000,https://buyme.lk/srs/classified-ads/nissan-patrol-2013-38220,buyme.lk,registered_used,NISSAN PATROL 2013
+Honda,Civic Ex,2017,"82,000 KM",Automatic,Petrol,1500cc,,Colombo,12500000,https://buyme.lk/srs/classified-ads/honda-civic-ex-2017-38219,buyme.lk,registered_used,HONDA CIVIC EX 2017
+KIA,Sonet GTX+,2026,0 KM,Automatic,Petrol,1000cc,,Colombo,12300000,https://buyme.lk/srs/classified-ads/kia-sonet-gtx-2026-38216,buyme.lk,unregistered_or_new,KIA SONET GTX+ 2026
+Audi,A3,2018,"61,000KM",Automatic,Petrol,1200cc,,Colombo,12800000,https://buyme.lk/srs/classified-ads/audi-a3-2018-38215,buyme.lk,registered_used,AUDI A3 2018
+Honda,Civic FD3,,"110,000 KM",,,,,Colombo 5,,https://buyme.lk/srs/classified-ads/honda-civic-fd3-for-sale-38213,buyme.lk,registered_used,HONDA CIVIC FD3 FOR SALE
+Toyota,Passo,2012,"127,000 KM",Automatic,,1000CC,,Badulla,4850000,https://buyme.lk/srs/classified-ads/toyota-passo-2012-38202,buyme.lk,registered_used,TOYOTA PASSO 2012
+Hyundai,,2001,,,Petrol,1997 CC,Closed,Wattala,,https://buyme.lk/srs/classified-ads/hyundai-2001-for-sale-38201,buyme.lk,registered_used,HYUNDAI 2001 FOR SALE
+Kia,Sorento,2013,,Automatic,Diesel,2000CC,,Kottawa,12600000,https://buyme.lk/srs/classified-ads/kia-sorento-2013-38199,buyme.lk,registered_used,KIA SORENTO 2013
+Renault,,2016,,Manual,,,,Dehiwala-Mount Lavinia,,https://buyme.lk/srs/classified-ads/renault-2016-for-sale-38198,buyme.lk,registered_used,Renault 2016 For Sale
+Toyota,Aqua S Limited,2013,,,,,,Colombo,7680000,https://buyme.lk/srs/classified-ads/toyota-aqua-s-limited-2013-38194,buyme.lk,registered_used,Toyota Aqua S Limited 2013
+BMW,X1,2011,,,,,,Ratnapura,,https://buyme.lk/srs/classified-ads/bmw-x1-2011-38181,buyme.lk,registered_used,BMW X1 2011
+,,2011,,,,,,Diyatalawa,9200000,https://buyme.lk/srs/classified-ads/prius-3rd-gen-2011-38175,buyme.lk,registered_used,PRIUS 3RD GEN 2011
+,,,,,,,,Kaduwela,87500000,https://buyme.lk/srs/classified-ads/lancer-mitsubishi-cy1-38173,buyme.lk,registered_used,LANCER MITSUBISHI -CY1
+BMW,116(E58),2010,90000,Manual,,1570cc,,Kurunegala,8500000,https://buyme.lk/srs/classified-ads/bmw-116-e58-2010-38129,buyme.lk,registered_used,BMW 116 (E58) 2010
+Nissan,DAYZ HIGHWAY STAR X,2024,,,,,,Sri Jayewardenepura Kotte,8450000,https://buyme.lk/srs/classified-ads/nissan-dayz-highway-star-x-2024-38112,buyme.lk,unregistered_or_new,NISSAN DAYZ HIGHWAY STAR X 2024
+Volkswagen,PASSAT (B2),2012,18 – 22 km/l approx,,Diesel,,,Maharagama,1000000,https://buyme.lk/srs/classified-ads/volkswagen-passat-b2-2012-38103,buyme.lk,registered_used,VOLKSWAGEN PASSAT (B2) 2012
+Toyota,RAIZE Z BRAND NEW,2026,,,Petrol,1000,,Kandy,,https://buyme.lk/srs/classified-ads/toyota-raize-z-2026-brand-new-38101,buyme.lk,unregistered_or_new,TOYOTA RAIZE Z 2026 BRAND NEW
+Daihatsu,ROCKY PREMIUM G,2025,,,Petrol hybrid,1200,,Kandy,,https://buyme.lk/srs/classified-ads/daihatsu-rocky-premium-g-2025-38100,buyme.lk,registered_used,DAIHATSU ROCKY PREMIUM G 2025
+Honda,VEZEL Z PREMIUM,2026,,,Petrol hybrid,1500,,Kandy,,https://buyme.lk/srs/classified-ads/honda-vezel-z-premium-2026-38099,buyme.lk,registered_used,HONDA VEZEL Z PREMIUM 2026
+Toyota,RAIZE Z HYBRID,2026,,,HYBRID,1200,,Kandy,,https://buyme.lk/srs/classified-ads/toyota-raize-z-hybrid-2026-38096,buyme.lk,registered_used,TOYOTA RAIZE Z HYBRID 2026
+Honda,VEZEL X HUNT,2026,,,Petrol hybrid,1500,,Kandy,,https://buyme.lk/srs/classified-ads/honda-vezel-x-hunt-2026-38093,buyme.lk,registered_used,HONDA VEZEL X HUNT 2026
+Honda,VEZEL Z,2025,,,Petrol hybrid,1500,,Kandy,,https://buyme.lk/srs/classified-ads/honda-vezel-z-2025-for-sale-38092,buyme.lk,registered_used,HONDA VEZEL Z 2025 FOR SALE
+Honda,VEZEL Z PLAY,2026,,,Petrol hybrid,1500,,Kandy,20900000,https://buyme.lk/srs/classified-ads/honda-vezel-z-play-2026-38091,buyme.lk,registered_used,HONDA VEZEL Z PLAY 2026
+Nissan,Navara,2007,"215,000 km",Manual,,3000cc,,Kurunegala,6200000,https://buyme.lk/srs/classified-ads/nissan-navara-2007-38089,buyme.lk,registered_used,NISSAN NAVARA 2007
+Nissan,Navara,2007,"215,000 km",Manual,,3000cc,,Kurunegala,6200000,https://buyme.lk/srs/classified-ads/nissan-navara-2007-38088,buyme.lk,registered_used,NISSAN NAVARA 2007
+Toyota,Sprinter 110,1997,"180,000 km",Automatic,Petrol,1500cc,,Panadura,3650000,https://buyme.lk/srs/classified-ads/toyota-sprinter-110-1997-38087,buyme.lk,registered_used,Toyota Sprinter 110 1997
+Nissan,Sunny B11,1984,"200,000 km",Manual,Diesel,1200cc,,Wadduwa,1000000,https://buyme.lk/srs/classified-ads/nissan-sunny-b11-1984-38086,buyme.lk,registered_used,NISSAN SUNNY B11 1984
+Toyota,RAV4,1998,"66,000 km",Automatic,Petrol,2000cc,,Avissawella,4400000,https://buyme.lk/srs/classified-ads/toyota-rav4-1998-38084,buyme.lk,registered_used,TOYOTA RAV4 1998
+Toyota,Allion,2011,"335,000 km",Automatic,Petrol,1500cc,,Negombo,9850000,https://buyme.lk/srs/classified-ads/toyota-allion-2011-38082,buyme.lk,registered_used,TOYOTA ALLION 2011
+Mitsubishi,"PAJERO JR 4X4, AUTOMATIC",,"170,010",AUTOMATIC,Petrol,1100,,Dehiwala-Mount Lavinia,3000000,https://buyme.lk/srs/classified-ads/mitsubishi-pajero-jr-4x4-automatic-38081,buyme.lk,registered_used,"MITSUBISHI PAJERO JR 4X4, AUTOMATIC"
+Suzuki,Hybrid Wagon R,2024,,Automatic,HYBRID,660cc,,Battaramulla South,8550000,https://buyme.lk/srs/classified-ads/suzuki-hybrid-wagon-r-2024-38050,buyme.lk,unregistered_or_new,SUZUKI HYBRID WAGON R 2024
+Toyota,Vitz,2016,"59,000 km",Automatic,Petrol,990cc,,Maho,6900000,https://buyme.lk/srs/classified-ads/toyota-vitz-2016-38049,buyme.lk,registered_used,TOYOTA VITZ 2016
+Honda,Vezel (Orange Package),2014,,,,,,Yakkala,8900000,https://buyme.lk/srs/classified-ads/honda-vezel-2014-38048,buyme.lk,registered_used,HONDA VEZEL 2014
+Toyota,Yaris,2025,,Automatic,,1200cc,,Battaramulla South,15150000,https://buyme.lk/srs/classified-ads/toyoto-yaris-2025-38047,buyme.lk,unregistered_or_new,TOYOTO YARIS 2025
+Honda,CIVIC SEDAN TECH PACK,2019,5000,,Electric,1000,,Sri Jayewardenepura Kotte,12000000,https://buyme.lk/srs/classified-ads/honda-civic-sedan-tech-pack-2019-38046,buyme.lk,registered_used,HONDA CIVIC SEDAN TECH PACK 2019
+Toyota,Rush,2018,,Automatic,,1500cc,,Battaramulla South,13975000,https://buyme.lk/srs/classified-ads/toyoto-rush-2018-38045,buyme.lk,registered_used,TOYOTO RUSH 2018
+Mahindra,KUV 100,2022,"170,000 km",Automatic,Diesel,1198cc,,Kaduruwela,5300000,https://buyme.lk/srs/classified-ads/mahindra-kuv-100-2022-38044,buyme.lk,registered_used,MAHINDRA KUV 100 2022
+Toyota,Wigo,2017,"120,000 km",Automatic,Petrol,1000cc,Hatchback,Negombo,6200000,https://buyme.lk/srs/classified-ads/toyota-wigo-g-2017-38043,buyme.lk,registered_used,TOYOTA WIGO G 2017
+Mercedes-Benz,CLA 200 AMG Line,2020,"41,000 km",automatic,Petrol,,,Colombo,23900000,https://buyme.lk/srs/classified-ads/mercedes-benz-cla-200-amg-line-2020-38042,buyme.lk,registered_used,MERCEDES-BENZ CLA 200 AMG LINE 2020
+Toyota,Starlet,,,,,,,Anuradhapura,3300000,https://buyme.lk/srs/classified-ads/toyota-starlet-for-sale-38040,buyme.lk,registered_used,TOYOTA STARLET FOR SALE
+Toyota,Vitz (JWELA Model),2015,"87,600 km",Automatic,,1000cc,,Kalutara,7500000,https://buyme.lk/srs/classified-ads/toyota-vitz-2016-38039,buyme.lk,registered_used,TOYOTA VITZ 2016
+Toyota,Prius DAA ZVW30,2011,"342,143 km",,Petrol / Hybrid,1790cc,,Ambalangoda,8650000,https://buyme.lk/srs/classified-ads/toyota-prius-daa-zvw30-2011-2013-38038,buyme.lk,registered_used,TOYOTA PRIUS DAA ZVW30 2011/2013
+Mercedes-Benz,CLA 200,2014,,,,,,Colombo,21500000,https://buyme.lk/srs/classified-ads/mercedes-benz-cla-200-2014-38034,buyme.lk,registered_used,Mercedes-Benz CLA 200 2014
+Toyota,VITZ,2020,,,,,,Kandy,8000000,https://buyme.lk/srs/classified-ads/toyota-vitz-2020-38021,buyme.lk,registered_used,TOYOTA VITZ 2020
+Hyundai,EON MAGNA,,,,,,,Kaduwela,4100000,https://buyme.lk/srs/classified-ads/hyundai-eon-magna-38019,buyme.lk,registered_used,HYUNDAI EON MAGNA
+Kia,SORENTO,2012,"174,000",,Diesel,2200,,Balangoda,1300000,https://buyme.lk/srs/classified-ads/kia-sorento-2012-2013-37883,buyme.lk,registered_used,KIA SORENTO 2012/2013
+Ford,Laser,1992,,,Petrol,,,Galle,1550000,https://buyme.lk/srs/classified-ads/ford-laser-1992-37867,buyme.lk,registered_used,FORD LASER 1992
+Toyota,Prado 120,2003 / 2004,"128,500 km",Manual,Petrol,,,Kandy,13000000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-prado-120-2003-37864,buyme.lk,registered_used,TOYOTA LAND CRUISER PRADO 120 2003
+,MG6 Sedan,2014,,,Petrol,1800 CC,Saloon (Sedan),Ganemulla,6800000,https://buyme.lk/srs/classified-ads/mg6-2014-for-sale-37863,buyme.lk,registered_used,MG6 2014 FOR SALE
+Audi,TT S LINE TFSI,2016,"30,262 km",Automatic,Petrol,2.0L Turbo,Coupe,Negombo,26000000,https://buyme.lk/srs/classified-ads/audi-tt-s-line-tfsi-2016-37862,buyme.lk,registered_used,AUDI TT S LINE TFSI 2016
+Peugeot,,1981,,,Diesel (Converted in 1997),,,Ragama,1400000,https://buyme.lk/srs/classified-ads/peugeot-1981-for-sale-37854,buyme.lk,registered_used,PEUGEOT 1981 FOR SALE
+,,2017,82000,Manual,,,,Negombo,3700000,https://buyme.lk/srs/classified-ads/panda-cross-2017-37851,buyme.lk,registered_used,PANDA CROSS 2017
+Toyota,Prius S Touring,2013,"179,000 km",Automatic,Petrol Hybrid,1795cc Hybrid,,Colombo,11200000,https://buyme.lk/srs/classified-ads/toyota-prius-s-touring-2013-37843,buyme.lk,registered_used,TOYOTA PRIUS S TOURING 2013
+Audi,Q7 Quattro,2017,"82,000 km (Genuine)",Automatic,Petrol,2.0L TFSI Turbo Petrol (2000cc),SUV,Matale,33500000,https://buyme.lk/srs/classified-ads/audi-q7-quattro-2017-37840,buyme.lk,registered_used,AUDI Q7 QUATTRO 2017
+Toyota,Corolla CE110,1996,,Automatic,Diesel,1970cc,,Kandana,3200000,https://buyme.lk/srs/classified-ads/toyota-corolla-ce110-1996-37837,buyme.lk,registered_used,TOYOTA COROLLA CE110 1996
+Honda,Insight,2009,"104,035 km",Automatic,Hybrid,1333cc,,Embilipitiya,6850000,https://buyme.lk/srs/classified-ads/honda-insight-2009-37834,buyme.lk,registered_used,HONDA INSIGHT 2009
+Nissan,Primera,2001,,automatic,Petrol,1990cc,,Colombo,4000000,https://buyme.lk/srs/classified-ads/nissan-primera-2001-37833,buyme.lk,registered_used,NISSAN PRIMERA 2001
+Mitsubishi,Montero Sport,2012,"175,000 km",Automatic,Diesel,2700cc,SUV / 4x4,Nugegoda,14000000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-sport-2012-37831,buyme.lk,registered_used,MITSUBISHI MONTERO SPORT 2012
+DFSK,580,2023,"102,000 km",Automatic,Petrol,1500cc,,Colombo,9700000,https://buyme.lk/srs/classified-ads/dfsk-580-2023-37807,buyme.lk,registered_used,DFSK 580 2023
+Nissan,Bluebird SU14 (Diesel),2000,"238,000 km",Manual,Diesel,,,Pannipitiya,3800000,https://buyme.lk/srs/classified-ads/nissan-blue-bird-su14-2000-37787,buyme.lk,registered_used,NISSAN BLUE BIRD SU14 2000
+Mazda,Familia BJ5P,2002,"178,000 km",Automatic,,1500cc,,Mulleriyawa,3600000,https://buyme.lk/srs/classified-ads/mazda-familia-bj5p-for-sale-in-mulleriyawa-37747,buyme.lk,registered_used,MAZDA FAMILIA BJ5P FOR SALE IN MULLERIYAWA
+Honda,GRACE,2016 / 2017,"104,000 km",,,,,Kegalle,6500000,https://buyme.lk/srs/classified-ads/honda-grace-for-sale-in-kegalle-37746,buyme.lk,registered_used,HONDA GRACE FOR SALE IN KEGALLE
+Honda,GP2 Navi Premium,2014,,Automatic,Hybrid,,Hatchback,Rambukkana,6800000,https://buyme.lk/srs/classified-ads/honda-fit-gp2-navi-premium-for-sale-in-rambukkana-37742,buyme.lk,registered_used,HONDA FIT GP2 NAVI PREMIUM FOR SALE IN RAMBUKKANA
+Mitsubishi,OUTLANDER,2015,"83,000 km",,,,,Gampola,13000000,https://buyme.lk/srs/classified-ads/mitsubishi-outlander-2015-37738,buyme.lk,registered_used,MITSUBISHI OUTLANDER 2015
+Mercedes-Benz,Late 2019,2020,"36,500 km",,,,,Dehiwala-Mount Lavinia,28000000,https://buyme.lk/srs/classified-ads/mercedes-benz-c200-2020-37733,buyme.lk,registered_used,MERCEDES-BENZ C200 2020
+Kia,2025 (New Model),2025,"6,000 km (Genuine)",Automatic,Petrol,1.0L TGDI Turbo Petrol (Mild Hybrid),,Pelawatta,13000000,https://buyme.lk/srs/classified-ads/kia-stonic-mhev-2025-37729,buyme.lk,registered_used,KIA STONIC MHEV 2025
+Peugeot,2018,2018,Low Mileage,,,1200cc Turbo,Nano Coated,Nugegoda,16500000,https://buyme.lk/srs/classified-ads/peugeot-3008-allure-2018-37728,buyme.lk,registered_used,PEUGEOT 3008 ALLURE 2018
+Toyota,Allion 240,2002,"178,344 km",Automatic,Petrol,1500cc,Closed,Mulleriyawa,6400000,https://buyme.lk/srs/classified-ads/toyota-allion-240-2002-37727,buyme.lk,registered_used,TOYOTA ALLION 240 2002
+Peugeot,5008 GT LINE,2018,"120,000 km",Automatic transmission,95 Octane Petrol,1199cc Turbo,,Dehiwala-Mount Lavinia,17000000,https://buyme.lk/srs/classified-ads/peugeot-5008-gt-line-2018-37726,buyme.lk,registered_used,PEUGEOT 5008 GT LINE 2018
+Nissan,Magnite ACENTA,,,Automatic,Petrol,"1,000 cc Petrol",,Kiribathgoda,2800000,https://buyme.lk/srs/classified-ads/nissan-magnite-acenta-37711,buyme.lk,registered_used,NISSAN MAGNITE ACENTA
+Toyota,J122E (1300CC),2000 / 2005,"148,000 km",,,1300,,Padukka,4200000,https://buyme.lk/srs/classified-ads/toyota-cami-jeep-2000-2005-37709,buyme.lk,registered_used,TOYOTA CAMI JEEP 2000 / 2005
+Micro,Panda,2015,"60,000 km",,,1000cc,,Gampaha,,https://buyme.lk/srs/classified-ads/micro-panda-2015-37699,buyme.lk,registered_used,Micro Panda 2015
+BMW,ABA-JG15 X1,2018,"52,000 km",,,,,Kelaniya,20500000,https://buyme.lk/srs/classified-ads/bmw-aba-jg15-x1-2018-37696,buyme.lk,registered_used,BMW ABA-JG15 X1 2018
+Suzuki,2015,2015,,,,,,Rajagiriya,6400000,https://buyme.lk/srs/classified-ads/suzuki-hustler-2015-37694,buyme.lk,registered_used,SUZUKI HUSTLER 2015
+Audi,Q3 CAR,,"47,500",,,2000,,Malabe,12900000,https://buyme.lk/srs/classified-ads/audi-q3-car-for-sale-37676,buyme.lk,registered_used,AUDI Q3 CAR FOR SALE
+Toyota,Vitz,December 2007,"91,012 km",Automatic,Petrol,1000cc,Hatchback,Panadura,6200000,https://buyme.lk/srs/classified-ads/toyota-vitz-2007-for-sale-37657,buyme.lk,registered_used,TOYOTA VITZ 2007 FOR SALE
+Perodua,Viva Elite,2011,"140,000 km",Automatic,,1000cc,,Malabe,4300000,https://buyme.lk/srs/classified-ads/perodua-viva-elite-2011-for-sale-37656,buyme.lk,registered_used,PERODUA VIVA ELITE 2011 FOR SALE
+Toyota,AXIO,2008,"172,000 km (Original)",Automatic,,1500cc,,Kalutara,6900000,https://buyme.lk/srs/classified-ads/toyota-axio-for-sale-37655,buyme.lk,registered_used,TOYOTA AXIO FOR SALE
+Suzuki,Wagon R,2003,"206,000 km",,Petrol,990cc,,Gampaha,3300000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2003-37628,buyme.lk,registered_used,SUZUKI WAGON R 2003
+Mahindra,KUV100 NXT,2020,"84,000 km",Manual,Petrol,1200cc,,Kosgama,5395000,https://buyme.lk/srs/classified-ads/mahindra-kuv100-nxt-2020-37626,buyme.lk,registered_used,MAHINDRA KUV100 NXT 2020
+Toyota,Belta,2011,"209,104 km",Automatic,Petrol,1300cc,,Kaduwela,6800000,https://buyme.lk/srs/classified-ads/toyota-belta-2011-37615,buyme.lk,registered_used,TOYOTA BELTA 2011
+Actyon,Sports,2015,"85,000 km",,,1000cc,,Colombo,5500000,https://buyme.lk/srs/classified-ads/actyon-sports-2015-37605,buyme.lk,registered_used,ACTYON SPORTS 2015
+Toyota,VITZ,2007–2010,,,,,,Kurunegala,5000000,https://buyme.lk/srs/classified-ads/toyota-vitz-for-sale-in-dambokka-kurunegala-37599,buyme.lk,registered_used,"TOYOTA VITZ FOR SALE IN DAMBOKKA, KURUNEGALA"
+Toyota,AXIO,2007,"183,000 km",Automatic,Petrol,1500cc Petrol,,Kadawatha,7100000,https://buyme.lk/srs/classified-ads/2007-toyota-axio-37560,buyme.lk,registered_used,2007 TOYOTA AXIO
+Toyota,VITZ,2018,"50,000 km",Automatic,Petrol,990cc,,Ambalangoda,8200000,https://buyme.lk/srs/classified-ads/toyota-vitz-2018-for-sale-in-ambalangoda-37559,buyme.lk,registered_used,TOYOTA VITZ 2018 FOR SALE IN AMBALANGODA
+Mitsubishi,CAB FOR RENT,2012,,Manual,,,,Colombo 4,85000,https://buyme.lk/srs/classified-ads/mitsubishi-cab-2012-for-rent-37553,buyme.lk,non_sale_or_rental,MITSUBISHI CAB 2012 FOR RENT
+BMW,X1,2018,"52,000 km",Automatic,Petrol,1.5L Petrol,,Kelaniya,,https://buyme.lk/srs/classified-ads/2018-bmw-x1-aba-jg15-excellent-condition-low-mileage-first-owner-37547,buyme.lk,registered_used,2018 BMW X1 (ABA-JG15) – EXCELLENT CONDITION | LOW MILEAGE | FIRST OWNER
+Suzuki,WAGON R,2015,82000,,,,,Galle,6600000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2015-37464,buyme.lk,registered_used,SUZUKI WAGON R 2015
+Suzuki,WagonR 2018,2018,"148,000 km",,Hybrid,,,Kadawatha,6295000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2018-37462,buyme.lk,registered_used,SUZUKI WAGON R 2018
+Suzuki Alto 800,ALTO,2015,"76,000 Km",,,,,Monaragala,3925000,https://buyme.lk/srs/classified-ads/suzuki-alto-2015-for-sale-37403,buyme.lk,registered_used,SUZUKI ALTO 2015 FOR SALE
+Mercedes-Benz,Mercedes-Benz C180 (DBA-205040C),2016,"117,175 km",Automatic,,1590 CC,,Rajagiriya,16200000,https://buyme.lk/srs/classified-ads/mercedes-benz-c180-for-sale-37389,buyme.lk,registered_used,MERCEDES BENZ C180 FOR SALE
+Mercedes-Benz,Mercedes-Benz C-Class (W204) – Facelift Avantgarde,2011 (Facelift Model),"Only 96,000 km",Automatic,,,,Malabe,12750000,https://buyme.lk/srs/classified-ads/mercedes-benz-w204-facelift-avantgarde-2011-37387,buyme.lk,registered_used,MERCEDES-BENZ W204 FACELIFT AVANTGARDE 2011
+Toyota,Toyota Land Cruiser Prado CBA -TRJ150W,2017,"145,010 km",Automatic,,2690 CC,,Rajagiriya,40000000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-prado-tx-2017-for-sale-37385,buyme.lk,registered_used,TOYOTA LAND CRUISER PRADO TX 2017 FOR SALE
+MG,ZS,2018,"61,000 km",,,1000cc Turbo,,Yakkala,86500000,https://buyme.lk/srs/classified-ads/mg-zs-2018-for-sale-37306,buyme.lk,registered_used,MG ZS 2018 FOR SALE
+,,1983,,,,,,Nikaweratiya,1550000,https://buyme.lk/srs/classified-ads/lancer-box-1983-1986-37260,buyme.lk,registered_used,LANCER BOX 1983/1986
+Suzuki,Hustler,2017,"114,000 km",Automatic,,650cc (Excellent fuel efficiency),,Colombo,5875000,https://buyme.lk/srs/classified-ads/suzuki-hustler-2017-37245,buyme.lk,registered_used,SUZUKI HUSTLER 2017
+Mitsubishi,LANCER WAGON,1979 / 1983,,,,,,Kandy,685000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-wagon-1979-1983-37194,buyme.lk,registered_used,MITSUBISHI LANCER WAGON 1979/1983
+Suzuki,ALTO K10,2016,100000,Automatic,Petrol,1000,,Negombo,4600000,https://buyme.lk/srs/classified-ads/suzuki-alto-k10-2016-37192,buyme.lk,registered_used,SUZUKI ALTO K10 2016
+MG,ZS,2018,"52,300",,,,,Nugegoda,8990000,https://buyme.lk/srs/classified-ads/mg-zs-2018-37167,buyme.lk,registered_used,MG ZS 2018
+Nissan,X-TRAIL SUV (USED),2015,,,,1900,,Nuwara Eliya,9800000,https://buyme.lk/srs/classified-ads/nissan-x-trail-2015-suv-used-37093,buyme.lk,registered_used,NISSAN X-TRAIL 2015 SUV (USED)
+Suzuki,Swift,2017,"88,000 KM",Auto,,1300CC,,Kohuwala,7150000,https://buyme.lk/srs/classified-ads/suzuki-swift-2017-for-sale-in-kohuwala-37035,buyme.lk,registered_used,SUZUKI SWIFT 2017 – FOR SALE IN KOHUWALA
+Datsun,Redi-Go,2016,"98,563 km",Manual,Petrol,800cc,,Battaramulla South,3450000,https://buyme.lk/srs/classified-ads/datsun-redi-go-2016-37027,buyme.lk,registered_used,DATSUN REDI-GO 2016
+Toyota,Rush,2018,"96,170 km",Manual,,1490cc,,Colombo,13565000,https://buyme.lk/srs/classified-ads/toyota-rush-2018-for-sale-36242,buyme.lk,registered_used,TOYOTA RUSH 2018 FOR SALE
+,,,,,,,,Sri Jayewardenepura Kotte,1250000,https://buyme.lk/srs/classified-ads/car-for-sale-mitsubishi-c11-34332,buyme.lk,registered_used,CAR FOR SALE MITSUBISHI C11
+Toyota,Corolla,1983,"180,000 km",Manual,Petrol,"1,300 cc",Station wagon,Matara,925000,https://buyme.lk/srs/classified-ads/toyota-corolla-1983-car-for-sale-33449,buyme.lk,registered_used,TOYOTA COROLLA 1983 CAR FOR SALE
+Nissan,March,2006,"210,540 km",Automatic,Petrol,"1,240 cc",Saloon,Gampaha,3750000,https://buyme.lk/srs/classified-ads/nissan-march-car-for-sale-33371,buyme.lk,registered_used,NISSAN MARCH CAR FOR SALE
+Toyota,CARINA CAR,,,,,,,Homagama,1090000,https://buyme.lk/srs/classified-ads/toyota-carina-car-for-sale-33289,buyme.lk,registered_used,TOYOTA CARINA CAR FOR SALE
+Nissan,SUNNY CAR,1979,,,,1200,,Kurunegala,750000,https://buyme.lk/srs/classified-ads/nissan-sunny-car-1979-for-sale-32013,buyme.lk,registered_used,NISSAN SUNNY CAR 1979 FOR SALE
+Mitsubishi,MONTERO,2004,,Automatic,Electric,3500,,Badulla,,https://buyme.lk/srs/classified-ads/mitsubishi-montero-2004-31346,buyme.lk,registered_used,MITSUBISHI MONTERO 2004
+Tata,Nano Twist,2014,188000 km,Manual,Petrol,624cc,,Badalkumbura,1150000,https://buyme.lk/srs/classified-ads/tata-nano-twist-2014-31233,buyme.lk,registered_used,TATA NANO TWIST 2014
+Suzuki,WAGON R,2018,63000km,,,,,Colombo,7300000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2018-31199,buyme.lk,registered_used,SUZUKI WAGON R 2018
+Suzuki,Alto(Japan),2017,32000,Auto,Petrol,,Hatchback,Colombo,6200000,https://buyme.lk/srs/classified-ads/suzuki-alto-2017-31196,buyme.lk,registered_used,SUZUKI ALTO 2017
+Toyota,CORONA,1993,,,,,,Kandy,1650000,https://buyme.lk/srs/classified-ads/toyota-corona-1993-for-sale-31102,buyme.lk,registered_used,TOYOTA CORONA 1993 FOR SALE
+Toyota,STARLET CAR,,,,,1300,,Horana,2930000,https://buyme.lk/srs/classified-ads/toyota-starlet-car-for-sale-30803,buyme.lk,registered_used,TOYOTA STARLET CAR FOR SALE
+DFSK,GLORY,2023,,,,,,Kesbewa,10000000,https://buyme.lk/srs/classified-ads/dfsk-glory-2023-30281,buyme.lk,registered_used,DFSK GLORY 2023
+Kia,Sephia,1999/2000,"120,000 km",Manual,Petrol,"1,500 cc",Saloon,Piliyandala,1400000,https://buyme.lk/srs/classified-ads/kia-sephia-2000-30093,buyme.lk,registered_used,KIA SEPHIA 2000
+Kia,SPORTAGE,2011,"220,000",AUTOMATIC,,2000,,Napawela,9850000,https://buyme.lk/srs/classified-ads/kia-sportage-2011-29993,buyme.lk,registered_used,KIA SPORTAGE 2011
+Toyota,VITZ,2017,,,,,,Piliyandala,8950000,https://buyme.lk/srs/classified-ads/toyota-vitz-2017-for-sale-29677,buyme.lk,registered_used,TOYOTA VITZ 2017 FOR SALE
+Isuzu,DOUBLE CAB,1987,"104,930",Manual,,258,,Kurunegala,2250000,https://buyme.lk/srs/classified-ads/isuzu-double-cab-1987-29408,buyme.lk,registered_used,ISUZU DOUBLE CAB 1987
+Honda,GRACE,2015,,,Hybrid,,,Akuressa,11000000,https://buyme.lk/srs/classified-ads/honda-grace-2015-for-sale-28602,buyme.lk,registered_used,HONDA GRACE 2015 FOR SALE
+Suzuki,SWIFT CENTER ANTERNNA,,,,,,,Peradeniya,4400000,https://buyme.lk/srs/classified-ads/suzuki-swift-center-anternna-for-sale-27726,buyme.lk,registered_used,SUZUKI SWIFT CENTER ANTERNNA FOR SALE
+Toyota,ke74,,,,,,,Panadura,1250000,https://buyme.lk/srs/classified-ads/toyota-corolla-car-for-sale-26764,buyme.lk,registered_used,TOYOTA COROLLA CAR FOR SALE
+Nissan,FB15,,,,,,,"1,1",3975000,https://buyme.lk/srs/classified-ads/nissan-fb15-26763,buyme.lk,registered_used,NISSAN FB15
+Suzuki,ALTO CAR,,,Automatic,,,,Gampaha,5475000,https://buyme.lk/srs/classified-ads/suzuki-alto-car-for-sale-26477,buyme.lk,registered_used,SUZUKI ALTO CAR FOR SALE
+Toyota,AXIO X LIMITED,2010,,,,,,Kalutara,7900000,https://buyme.lk/srs/classified-ads/toyota-axio-x-limited-2010-26070,buyme.lk,registered_used,TOYOTA AXIO X LIMITED 2010
+Audi,A3 SPORTBACK FULLY LOADED BLACK,2018,"115,400",AUTO,,1000cc TURBO,,"1,1",15500000,https://buyme.lk/srs/classified-ads/audi-a3-sportback-fully-loaded-2018-black-for-sale-25420,buyme.lk,registered_used,AUDI A3 SPORTBACK FULLY LOADED 2018 BLACK FOR SALE
+Toyota,ALLION 260,2013,,,Electric,,,Ja Ela,12700000,https://buyme.lk/srs/classified-ads/toyota-allion-260-2013-for-sale-25376,buyme.lk,registered_used,TOYOTA ALLION 260 2013 FOR SALE
+Nissan,X-TRAIL,2013,,,,1995 CC,,"1,1",11500000,https://buyme.lk/srs/classified-ads/nissan-x-trail-2013-24725,buyme.lk,registered_used,NISSAN X-TRAIL 2013
+Suzuki,WAGON R FZ,2016,72500,,,,,Jayanthipura,5500000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-2016-for-sale-24204,buyme.lk,registered_used,SUZUKI WAGON R FZ 2016 FOR SALE
+Suzuki,Celerio ZXI,2016,"91,000 km",Automatic,Petrol,"1,000 cc",Hatchback,"1,1",5200000,https://buyme.lk/srs/classified-ads/suzuki-celerio-zxi-2016-21985,buyme.lk,registered_used,SUZUKI CELERIO ZXI 2016
+Volkswagen,BEETLE 11 SRI,1970,,,,1300,,Mangalagama,1500000,https://buyme.lk/srs/classified-ads/volkswagen-beetle-11-sri-1970-20346,buyme.lk,registered_used,VOLKSWAGEN BEETLE 11 SRI 1970
+,,,,,,,,Torayaya,5350000,https://buyme.lk/srs/classified-ads/wagon-r-fz-safety-18842,buyme.lk,registered_used,WAGON R FZ SAFETY
+Lexus,HS250H,2010,,,,,,Ja Ela,14000000,https://buyme.lk/srs/classified-ads/lexus-hs250h-2010-18833,buyme.lk,registered_used,LEXUS HS250H 2010
+Toyota,VIOS,2007,155000,,,1500cc,,"1,1",6190000,https://buyme.lk/srs/classified-ads/toyota-vios-2007-18601,buyme.lk,registered_used,TOYOTA VIOS 2007
+Suzuki,ESCUDO (GN-),,,,,1990,,"1,1",4990000,https://buyme.lk/srs/classified-ads/suzuki-escudo-gn-18182,buyme.lk,registered_used,SUZUKI ESCUDO (GN-)
+Suzuki,SWIFT,2009,,,,,,"1,1",6150000,https://buyme.lk/srs/classified-ads/suzuki-swift-2009-18001,buyme.lk,registered_used,SUZUKI SWIFT 2009
+Suzuki,ESCUDO,1999,,,,1990,,"1,1",4990000,https://buyme.lk/srs/classified-ads/suzuki-escudo-1999-2001-17995,buyme.lk,registered_used,SUZUKI ESCUDO
+Mitsubishi,OUTLANDER G NAVI PREMIUM,2015,"135,000 km",Smooth Automatic for a hassle-free driving experience,Petrol – economical and dependable,"2,000 cc delivering power and efficiency",Spacious Station Wagon – perfect for family trips and daily commutes,"1,1",18500000,https://buyme.lk/srs/classified-ads/mitsubishi-outlander-g-navi-premium-2015-17751,buyme.lk,registered_used,MITSUBISHI OUTLANDER G NAVI PREMIUM 2015
+Honda,CRV 7 SEATER AUSTRALIA,2018,78000,Cvt,Electric,,,"1,1",22800000,https://buyme.lk/srs/classified-ads/honda-crv-7-seater-australia-2018-17739,buyme.lk,registered_used,HONDA CRV 7 SEATER AUSTRALIA 2018
+Mitsubishi,L200,2020,130000 km,,,,,"1,1",23000000,https://buyme.lk/srs/classified-ads/mitsubishi-l200-2020-17669,buyme.lk,registered_used,MITSUBISHI L200 2020
+Honda,VEZEL Z GRADE - ORANGE PACKAGE,,,,,,,Welisara,11000000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-orange-package-17461,buyme.lk,registered_used,HONDA VEZEL Z GRADE - ORANGE PACKAGE
+Nissan,QASHQAI TEKNA,2018,"78,850 km",,electric,,,"1,1",18850000,https://buyme.lk/srs/classified-ads/nissan-qashqai-tekna-2018-17275,buyme.lk,registered_used,NISSAN QASHQAI TEKNA 2018
+Mitsubishi,MIRAGE C12 RED,,,,,,,Anuradhapura,1250000,https://buyme.lk/srs/classified-ads/mitsubishi-mirage-c12-red-17215,buyme.lk,registered_used,MITSUBISHI MIRAGE C12 RED
+Bajaj,QUTE,2019,,,,,,Torayaya,1250000,https://buyme.lk/srs/classified-ads/bajaj-qute-2019-17164,buyme.lk,registered_used,BAJAJ QUTE 2019
+Micro Action,Sport Double cab,2014,"1,22000 km",automatic,Diesel,2000cc,,"1,1",4975000,https://buyme.lk/srs/classified-ads/micro-action-sport-double-cab-16900,buyme.lk,registered_used,MICRO ACTION SPORT DOUBLE CAB
+Mitsubishi,LANCER,1977,,,,,,Matale,850000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-1977-16760,buyme.lk,registered_used,MITSUBISHI LANCER 1977
+Nissan,"March, 2002 (Registered 2007)",2002,"Just 98,000 km – lightly driven, ready for more miles",Automatic – smooth and convenient for daily commutes,Petrol – economical and low-cost maintenance,"1,000cc, delivering efficient and reliable power",,Kalutara,3625000,https://buyme.lk/srs/classified-ads/nissan-march-2002-16501,buyme.lk,registered_used,NISSAN MARCH 2002
+Suzuki,SWIFT,2017,,Automatic,Hybrid,,,"1,1",9400000,https://buyme.lk/srs/classified-ads/suzuki-swift-2017-16499,buyme.lk,registered_used,SUZUKI SWIFT 2017
+Mercedes Benz,E350E AMG PREMIUM PACKAGE,,"82,000",,,2000,,Colombo,33500000,https://buyme.lk/srs/classified-ads/mercedes-benz-e350e-amg-premium-package-16101,buyme.lk,registered_used,MERCEDES BENZ E350E AMG PREMIUM PACKAGE
+Toyota,AXIO G GARDE,2008,,,,,,"1,1",8200000,https://buyme.lk/srs/classified-ads/toyota-axio-g-garde-2008-15896,buyme.lk,registered_used,TOYOTA AXIO G GARDE 2008
+Fiat,Linea,2011,,Manual,Petrol,,,Anuradhapura,3200000,https://buyme.lk/srs/classified-ads/fiat-linea-2011-15394,buyme.lk,registered_used,FIAT LINEA 2011
+Nissan,DATSUN 23 (),1984,,Manual,,1800cc,,Torayaya,1850000,https://buyme.lk/srs/classified-ads/nissan-datsun-23-1984-15265,buyme.lk,registered_used,NISSAN DATSUN 23 (1984)
+Mitsubishi,ECLIPSE CROSS,2020,,,,,,Hendala,24000000,https://buyme.lk/srs/classified-ads/mitsubishi-eclipse-cross-2020-15040,buyme.lk,registered_used,MITSUBISHI ECLIPSE CROSS 2020
+Tata,Nano,2012,"60,000 km",Manual,Petrol,600 cc,Hatchback,Chinabay,1050000,https://buyme.lk/srs/classified-ads/tata-nano-2012-14878,buyme.lk,registered_used,TATA NANO 2012
+Mitsubishi,Other Model,1993,"300,000 km",Manual,Petrol,"1,200 cc",Saloon,Gampaha,2350000,https://buyme.lk/srs/classified-ads/mitsubishi-cb1-1993-14867,buyme.lk,registered_used,MITSUBISHI CB1 1993
+Nissan,(N16) CAR,,,,,,,Gurulubadda,3400000,https://buyme.lk/srs/classified-ads/nissan-n16-car-for-sale-14773,buyme.lk,registered_used,NISSAN (N16) CAR FOR SALE
+Toyota,Land Cruiser Sahara,2000,"155,000 km",Automatic,Petrol,"4,460 cc",SUV / 4x4,Gampaha,22000000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-sahara-2000-14447,buyme.lk,registered_used,TOYOTA LAND CRUISER SAHARA 2000
+Suzuki,WAGON R FZ,2018,82000,,,,,"1,1",6695000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-2018-13948,buyme.lk,registered_used,SUZUKI WAGON R FZ 2018
+- Suzuki,- Spacia,- 2016,"- 97,000 km",- Automatic,- Hybrid,- 600 cc,- Hatchback,Karangoda,5600000,https://buyme.lk/srs/classified-ads/suzuki-spacia-2016-13773,buyme.lk,registered_used,SUZUKI SPACIA 2016
+Mitsubishi,GALANT SIGMA,1980,,,,,,Kalankuttiya,850000,https://buyme.lk/srs/classified-ads/mitsubishi-galant-sigma-1980-13682,buyme.lk,registered_used,MITSUBISHI GALANT SIGMA 1980
+Mitsubishi,MONTERO GLS,2015,,,Electric,,,"1,1",37000000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-gls-2015-13681,buyme.lk,registered_used,MITSUBISHI MONTERO GLS 2015
+Subaru,IMPREZA,1993,,,,,,Karachchi,1000000,https://buyme.lk/srs/classified-ads/subaru-impreza-1993-13661,buyme.lk,registered_used,SUBARU IMPREZA 1993
+Mazda,RX 8,2018,,,,,,"1,1",8070000,https://buyme.lk/srs/classified-ads/mazda-rx-8-2018-13523,buyme.lk,registered_used,MAZDA RX 8 2018
+Daihatsu,MIRA,2016,,,,,,Colombo,5650000,https://buyme.lk/srs/classified-ads/daihatsu-mira-2016-13473,buyme.lk,registered_used,DAIHATSU MIRA 2016
+Jaguar,S-TYPE,2002,"94,000",Automatic,Electric,2600,Saloon,Hendala,6600000,https://buyme.lk/srs/classified-ads/jaguar-s-type-2002-13001,buyme.lk,registered_used,JAGUAR S-TYPE 2002
+Renault,KWID,2016,102000 km,,Petrol,,Hatchback,Dehiwala-Mount Lavinia,3150000,https://buyme.lk/srs/classified-ads/renault-kwid-2016-12971,buyme.lk,registered_used,RENAULT KWID 2016
+Honda,FIT GE6,2012,,,,,,Matara,6550000,https://buyme.lk/srs/classified-ads/honda-fit-ge6-2012-12934,buyme.lk,registered_used,HONDA FIT GE6 2012
+Daewoo,LEGANZA,2002,,,,2000,,Mangalagama,1750000,https://buyme.lk/srs/classified-ads/daewoo-leganza-2002-12683,buyme.lk,registered_used,DAEWOO LEGANZA 2002
+Mercedes Benz,E200,2004,,,,,,"1,1",7600000,https://buyme.lk/srs/classified-ads/mercedes-benz-e200-2004-12568,buyme.lk,registered_used,MERCEDES BENZ E200 2004
+Mahindra,KUV100,2024,100000,,,1168,,Nelumgama,8600000,https://buyme.lk/srs/classified-ads/mahindra-kuv100-2024-12475,buyme.lk,registered_used,MAHINDRA KUV100 2024
+Toyota,AXIO WXB,2017,,,,,,Torayaya,13700000,https://buyme.lk/srs/classified-ads/toyota-axio-wxb-2017-12469,buyme.lk,registered_used,TOYOTA AXIO WXB 2017
+Nissan,SUNNY,1983,,,,,,Godahena,500000,https://buyme.lk/srs/classified-ads/nissan-sunny-1983-12012,buyme.lk,registered_used,NISSAN SUNNY 1983
+Nissan,DOCTOR SUNNY,1990,,,,,,"1,1",1700000,https://buyme.lk/srs/classified-ads/nissan-doctor-sunny-1990-11670,buyme.lk,registered_used,NISSAN DOCTOR SUNNY 1990
+Daewoo,CAR,,,,,,,Varany,1580000,https://buyme.lk/srs/classified-ads/daewoo-car-for-sale-11436,buyme.lk,registered_used,DAEWOO CAR FOR SALE
+Kia,SPORTAGE DIESEL 2.0 SUV,2015,,Automatic,DIESEL,,,Maharagama,14200000,https://buyme.lk/srs/classified-ads/kia-sportage-diesel-2-0-suv-2015-10946,buyme.lk,registered_used,KIA SPORTAGE DIESEL 2.0 SUV 2015
+Kia,STONIC,2019,,,,,SUV / 4x4,Gampaha,12000000,https://buyme.lk/srs/classified-ads/kia-stonic-2019-10896,buyme.lk,registered_used,KIA STONIC 2019
+Mitsubishi,GK1 WXTHUR ECLIPSE,"2020, 2021/02 Registered (Brand New)",,Automatic,electric,,,"1,1",19500000,https://buyme.lk/srs/classified-ads/mitsubishi-eclipse-cross-gls-2020-10886,buyme.lk,registered_used,MITSUBISHI ECLIPSE CROSS GLS 2020
+Mitsubishi,L200,1992,,,,,,Gampaha,3700000,https://buyme.lk/srs/classified-ads/mitsubishi-l200-1992-10564,buyme.lk,registered_used,MITSUBISHI L200 1992
+Kia,CARENS,2005,,,,,,"1,1",2575000,https://buyme.lk/srs/classified-ads/kia-carens-2005-10515,buyme.lk,registered_used,KIA CARENS 2005
+Jaguar,S-TYPE,2003,,,,,,"1,1",6600000,https://buyme.lk/srs/classified-ads/jaguar-s-type-2003-10398,buyme.lk,registered_used,JAGUAR S-TYPE 2003
+Suzuki,WAGON R FZ,2018,61000,,Hybrid,,,"1,1",6550000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-2018-10227,buyme.lk,registered_used,SUZUKI WAGON R FZ 2018
+Toyota,COROLLA KE72 (),1986,"290,000 km",4-speed manual,,"1,300 cc",,"1,1",1400000,https://buyme.lk/srs/classified-ads/toyota-corolla-ke72-1986-10224,buyme.lk,registered_used,TOYOTA COROLLA KE72 (1986)
+- Other brand,- Other model,- 2019,"- 33,000 km",- Manual,- Petrol,- 217 cc,- Hatchback,"1,1",1200000,https://buyme.lk/srs/classified-ads/bajaj-qute-2019-10222,buyme.lk,registered_used,BAJAJ QUTE 2019
+Suzuki,EVERY WAGON,2017,,,,,,Torayaya,7950000,https://buyme.lk/srs/classified-ads/suzuki-every-wagon-2017-10143,buyme.lk,registered_used,SUZUKI EVERY WAGON 2017
+Toyota,PIXIS,2015,"71,000 km",,Petrol,666 CC,,Minuwangoda,5600000,https://buyme.lk/srs/classified-ads/toyota-pixis-2015-10106,buyme.lk,registered_used,TOYOTA PIXIS 2015
+Mitsubishi,LANCER,1984,,,,,,"1,1",1200000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-1984-10094,buyme.lk,registered_used,MITSUBISHI LANCER 1984
+Nissan,DOUBLE CAB D21,1980,,,,,,Torayaya,1550000,https://buyme.lk/srs/classified-ads/nissan-double-cab-d21-1980-10041,buyme.lk,registered_used,NISSAN DOUBLE CAB D21 1980
+Tata,INDICA V2,2005,45000 Km,Manual,,,,Ampilanthurai,1950000,https://buyme.lk/srs/classified-ads/tata-indica-v2-2005-10039,buyme.lk,registered_used,TATA INDICA V2 2005
+Nissan,SUNNY,1993,,,,,,Torayaya,1850000,https://buyme.lk/srs/classified-ads/nissan-sunny-1993-9909,buyme.lk,registered_used,NISSAN SUNNY 1993
+- Nissan,- Double cab ( D 22 ),- 1999,"- 120,000 km",- Manual,- Diesel,- 50 CC,,Kalankuttiya,4700000,https://buyme.lk/srs/classified-ads/nissan-double-cab-1999-9756,buyme.lk,registered_used,NISSAN DOUBLE CAB 1999
+Nissan,NAVARA,2007,200000,,,,,Gampaha,6200000,https://buyme.lk/srs/classified-ads/nissan-navara-2007-9751,buyme.lk,registered_used,NISSAN NAVARA 2007
+Mercedes Benz,C200 CONVERTIBLE,2018,,,Electric,,,"1,1",32500000,https://buyme.lk/srs/classified-ads/mercedes-benz-c200-convertible-2018-9513,buyme.lk,registered_used,MERCEDES BENZ C200 CONVERTIBLE 2018
+Toyota,AQUA,2012,179000,,Petrol,1500,,"1,1",7350000,https://buyme.lk/srs/classified-ads/toyota-aqua-2012-9411,buyme.lk,registered_used,TOYOTA AQUA 2012
+Suzuki,STINGRAY JAPAN,2017,,Automatic,,,,Kalankuttiya,6350000,https://buyme.lk/srs/classified-ads/suzuki-stingray-japan-2017-9369,buyme.lk,registered_used,SUZUKI STINGRAY JAPAN 2017
+Toyota,AQUA,2015,,,,,,Gampaha,8450000,https://buyme.lk/srs/classified-ads/toyota-aqua-2015-9368,buyme.lk,registered_used,TOYOTA AQUA 2015
+Mitsubishi,PAJERO,2003,,Automatic,,,,Karangoda,9900000,https://buyme.lk/srs/classified-ads/mitsubishi-pajero-2003-9358,buyme.lk,registered_used,MITSUBISHI PAJERO 2003
+- Daewoo,- Leganza,- 1999,"- 87,689 km",- Automatic,- Diesel,"- 1,970 cc",- Saloon,"1,1",1600000,https://buyme.lk/srs/classified-ads/daewoo-leganza-1999-9303,buyme.lk,registered_used,DAEWOO LEGANZA 1999
+Toyota,AXIO WXB ANNIVERSARY,2016,,,Hybrid,,,Maharagama,11985000,https://buyme.lk/srs/classified-ads/toyota-axio-wxb-anniversary-2016-9263,buyme.lk,registered_used,TOYOTA AXIO WXB ANNIVERSARY 2016
+Tata,INDIGO,2011,,,,,,Torayaya,2150000,https://buyme.lk/srs/classified-ads/tata-indigo-2011-9218,buyme.lk,registered_used,TATA INDIGO 2011
+Volkswagen,PASSAT,2012,"112,000km",Automatic,Diesel,2000cc (2 liter turbo),saloon(sedan),Colombo,10900000,https://buyme.lk/srs/classified-ads/volkswagen-passat-2012-9182,buyme.lk,registered_used,VOLKSWAGEN PASSAT - 2012
+Toyota,AQUA S GRADE LIMITED EDITION,2015,,,,,,Mangalagama,7650000,https://buyme.lk/srs/classified-ads/toyota-aqua-s-grade-limited-edition-2015-9078,buyme.lk,registered_used,TOYOTA AQUA S GRADE LIMITED EDITION 2015
+Mitsubishi,LANCER - LANCER BOX,1980,,,,1400,,Anuradhapura,1050000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-lancer-box-1980-8992,buyme.lk,registered_used,MITSUBISHI LANCER - LANCER BOX 1980
+Suzuki,SWIFT,2006,"=165,000 km",=Automatic,=Petrol,"=1,320 cc",=Hatchback,Kalankuttiya,4550000,https://buyme.lk/srs/classified-ads/suzuki-swift-2006-8888,buyme.lk,registered_used,SUZUKI SWIFT 2006
+Nissan,CEDRIC Y32 GRAN TURISMO,,193240,automatic,diesel,,,Colombo,4000000,https://buyme.lk/srs/classified-ads/nissan-cedric-y32-gran-turismo-8885,buyme.lk,registered_used,NISSAN CEDRIC Y32 GRAN TURISMO
+Toyota,COROLLA 2 WINDY,1997,,,,,,Maharagama,3375000,https://buyme.lk/srs/classified-ads/toyota-corolla-2-windy-1997-8782,buyme.lk,registered_used,TOYOTA COROLLA 2 WINDY 1997
+Honda,FIT GP 5,,,,,1490,,Negombo,7400000,https://buyme.lk/srs/classified-ads/honda-fit-gp-5-8769,buyme.lk,registered_used,HONDA FIT GP 5
+Mitsubishi,PAJERO,1994,,,,,,Battaramulla South,9000000,https://buyme.lk/srs/classified-ads/mitsubishi-pajero-1994-8746,buyme.lk,registered_used,MITSUBISHI PAJERO 1994
+SUZUKI,WAGON R STINGRAY,2018,93000KM,AUTOMATIC,PETROL,650CC,SEDAN,Varany,7100000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-stingray-2018-8674,buyme.lk,registered_used,SUZUKI WAGON R STINGRAY - 2018
+Toyota,ALLION 260,2009,,,,,,Maharagama,8700000,https://buyme.lk/srs/classified-ads/toyota-allion-260-2009-8627,buyme.lk,registered_used,TOYOTA ALLION
+Suzuki,ALTO,2003,126700,,,650,,Vavuniya,3150000,https://buyme.lk/srs/classified-ads/suzuki-alto-2003-8622,buyme.lk,non_sale_or_rental,SUZUKI ALTO 2003
+Volvo,Other Model,1990,"90,000 km",Manual,Petrol,"2,300 cc",Saloon,Torayaya,1200000,https://buyme.lk/srs/classified-ads/volvo-740-1990-8515,buyme.lk,registered_used,VOLVO 740 1990
+Land Rover,DEFENDER PUMA 2.4,1989,,Manual,Diesel,2400,,Gurulubadda,18800000,https://buyme.lk/srs/classified-ads/land-rover-defender-puma-2-4-1989-8514,buyme.lk,registered_used,LAND ROVER DEFENDER PUMA 2.4 1989
+Toyota,HILUX,2017,,,,,,Kalutara,19000000,https://buyme.lk/srs/classified-ads/toyota-hilux-2017-8497,buyme.lk,registered_used,TOYOTA HILUX 2017
+Toyota,RAV4,2003,"196,000 km",Automatic,Petrol,"2,000 cc",SUV / 4x4,"1,1",4975000,https://buyme.lk/srs/classified-ads/toyota-rav4-2003-8428,buyme.lk,registered_used,TOYOTA RAV4 2003
+Perodua,AXIA - NEW FACE,2017,,,,1000,,Colombo,5650000,https://buyme.lk/srs/classified-ads/perodua-axia-2017-new-face-8421,buyme.lk,registered_used,PERODUA AXIA 2017 - NEW FACE
+Suzuki,SWIFT RS HYBRID,2017,69220,,HYBRID,1240cc,,Matara,8700000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-hybrid-2017-8379,buyme.lk,registered_used,SUZUKI SWIFT RS HYBRID 2017
+Toyota,HILUX CHAMP,2008,,,,,,Horana South,12600000,https://buyme.lk/srs/classified-ads/toyota-hilux-champ-2008-8320,buyme.lk,registered_used,TOYOTA HILUX CHAMP 2008
+Audi,Q3 SUV,2018,45000,,electric,,,"1,1",22500000,https://buyme.lk/srs/classified-ads/audi-q3-suv-2018-8134,buyme.lk,registered_used,AUDI Q3 SUV 2018
+Toyota,Raize,2020,"58,000 km",Automatic,Petrol,"1,000 cc",SUV,Kandana,14700000,https://buyme.lk/srs/classified-ads/toyota-raize-2020-8115,buyme.lk,registered_used,TOYOTA RAIZE 2020
+Toyota,AXIO,2015,,,Hybrid,,,"1,1",10800000,https://buyme.lk/srs/classified-ads/toyota-axio-2015-8073,buyme.lk,registered_used,TOYOTA AXIO 2015
+Mitsubishi,Montero,2007,"138,000 km",Automatic,Petrol,"3,000 cc",SUV / 4x4,"1,1",16000000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-center-spare-wheel-2007-7390,buyme.lk,registered_used,MITSUBISHI MONTERO CENTER SPARE WHEEL 2007
+BMW,320 I,2006,,Tiptronic,Petrol,2000,,"1,1",7800000,https://buyme.lk/srs/classified-ads/bmw-320-i-2006-7389,buyme.lk,registered_used,BMW 320 I 2006
+Toyota,HILUX 4WD DOUBLE CAB,,,,,,,Colombo,23000000,https://buyme.lk/srs/classified-ads/toyota-hilux-4wd-double-cab-7387,buyme.lk,registered_used,TOYOTA HILUX 4WD DOUBLE CAB
+Ford,Festiva,1996,120000km,Manual,Petrol,"1,320 cc",Hatchback,Colombo,1400000,https://buyme.lk/srs/classified-ads/ford-festiva-car-1996-7380,buyme.lk,registered_used,FORD FESTIVA CAR- 1996
+Kia,PICANTO,2016,"75,000",,,,,Colombo,5350000,https://buyme.lk/srs/classified-ads/kia-picanto-2016-7331,buyme.lk,registered_used,KIA PICANTO 2016
+Micro,KYRON SSANGYONG 200DX,2014,,,,,,"1,1",5700000,https://buyme.lk/srs/classified-ads/micro-kyron-ssangyong-200dx-2014-7319,buyme.lk,registered_used,MICRO KYRON SSANGYONG 200DX 2014
+Mitsubishi,ECLIPSE CROSS,2018,,,,,,"1,1",18450000,https://buyme.lk/srs/classified-ads/mitsubishi-eclipse-cross-2018-7272,buyme.lk,registered_used,MITSUBISHI ECLIPSE CROSS 2018
+Hyundai,ELANTRA,2004,139000,Manual,,,,Colombo,2600000,https://buyme.lk/srs/classified-ads/hyundai-elantra-2004-7167,buyme.lk,registered_used,HYUNDAI ELANTRA 2004
+Volkswagen,TIGUAN R LINE,2018,,,,,,"1,1",24000000,https://buyme.lk/srs/classified-ads/volkswagen-tiguan-r-line-2018-7080,buyme.lk,registered_used,VOLKSWAGEN TIGUAN R LINE 2018
+Hyundai,ACCENT CAR,,,Automatic,,1500,,"1,1",2600000,https://buyme.lk/srs/classified-ads/hyundai-accent-car-for-sale-in-wellampitiya-fully-restored-6330,buyme.lk,registered_used,HYUNDAI ACCENT CAR FOR SALE IN WELLAMPITIYA - FULLY RESTORED
+Honda,GRACE EX PACKAGE,2014,,,,,,Anuradhapura,9150000,https://buyme.lk/srs/classified-ads/honda-grace-ex-package-2014-5692,buyme.lk,registered_used,HONDA GRACE EX PACKAGE - 2014
+Honda,VEZAL Z GRADE,2014,105000,,Hybrid,1500,,Negombo,9190000,https://buyme.lk/srs/classified-ads/honda-vezal-z-grade-2014-5581,buyme.lk,registered_used,HONDA VEZAL Z GRADE - 2014
+Suzuki,HUSTLER,2017,79000,,Hybrid,650,,Negombo,6390000,https://buyme.lk/srs/classified-ads/suzuki-hustler-2017-5576,buyme.lk,registered_used,SUZUKI HUSTLER - 2017
+Honda,VEZAL Z GRADE,2015,98000,,Hybrid,1500,,Negombo,9490000,https://buyme.lk/srs/classified-ads/honda-vezal-z-grade-2015-5575,buyme.lk,registered_used,HONDA VEZAL Z GRADE - 2015
+Toyota,ALLION,2007,112000,,,1500,,Negombo,8290000,https://buyme.lk/srs/classified-ads/toyota-allion-2007-5574,buyme.lk,registered_used,TOYOTA ALLION - 2007
+Nissan,MARCH AK12,2008,91000,,,1340,,Negombo,4590000,https://buyme.lk/srs/classified-ads/nissan-march-ak12-2008-5573,buyme.lk,registered_used,NISSAN MARCH AK
+Toyota,VITZ,2016,67000,,,1000,,Negombo,7690000,https://buyme.lk/srs/classified-ads/toyota-vitz-2016-5552,buyme.lk,registered_used,TOYOTA VITZ - 2016
+Nissan,DAYZ,2018,59000,,,,,Negombo,6490000,https://buyme.lk/srs/classified-ads/nissan-dayz-2018-5548,buyme.lk,registered_used,NISSAN DAYZ - 2018
+Toyota,PRIUS G SPORT,2012,,,,,,Negombo,9390000,https://buyme.lk/srs/classified-ads/toyota-prius-g-sport-2012-5546,buyme.lk,registered_used,TOYOTA PRIUS G SPORT - 2012
+Honda,VEZEL Z GRADE,2014,120000,,Hybrid,1500,,Negombo,9525000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-2014-5541,buyme.lk,registered_used,HONDA VEZEL Z GRADE - 2014
+Honda,FIT GP1,2011,67000,,,,,Negombo,5860000,https://buyme.lk/srs/classified-ads/honda-fit-gp1-2011-5537,buyme.lk,registered_used,HONDA FIT GP1 - 2011
+Suzuki,SWIFT (CAV),2017,63000,,Hybrid,,,Negombo,8590000,https://buyme.lk/srs/classified-ads/suzuki-swift-cav-2017-5533,buyme.lk,registered_used,SUZUKI SWIFT (CAV) - 2017
+Audi,Q2 () - CBF,2018,79000,,,,,Negombo,15890000,https://buyme.lk/srs/classified-ads/audi-q2-2018-cbf-5528,buyme.lk,registered_used,AUDI Q2 (2018) - CBF
+Toyota,AXIO G GRADE,2017,79000,,Hybrid,1500,,Negombo,12390000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2017-5525,buyme.lk,registered_used,TOYOTA AXIO G GRADE - 2017
+Suzuki,SWIFT RS TURBO - CAX,2017,61000,,Hybrid,1340,,Negombo,8890000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-turbo-2017-cax-5521,buyme.lk,registered_used,SUZUKI SWIFT RS TURBO 2017 - CAX
+Toyota,PRIUS,2014,108000,,Hybrid,,,Negombo,10190000,https://buyme.lk/srs/classified-ads/toyota-prius-2014-5518,buyme.lk,registered_used,TOYOTA PRIUS - 2014
+Honda,N WGN,2016,79000,,,,,Negombo,6090000,https://buyme.lk/srs/classified-ads/honda-n-wgn-2016-5516,buyme.lk,registered_used,HONDA N WGN - 2016
+Toyota,AXIO G GRADE,2015,97000,,Hybrid,1500,,Negombo,10990000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2015-5511,buyme.lk,registered_used,TOYOTA AXIO G GRADE - 2015
+Suzuki,SWIFT RS (),2017,71000,,,,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-2017-5509,buyme.lk,registered_used,SUZUKI SWIFT RS (2017)
+Suzuki,SWIFT RS TURBO - (),2017,69000,,,,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-turbo-2017-5508,buyme.lk,registered_used,SUZUKI SWIFT RS TURBO - (2017)
+Honda,FIT GP5 S-GRADE,2015,81000,,Hybrid,1500,,Negombo,9090000,https://buyme.lk/srs/classified-ads/honda-fit-gp5-s-grade-2015-5482,buyme.lk,registered_used,HONDA FIT GP5 S-GRADE 2015
+Toyota,AQUA XURBAN,2015,89000,,Hybrid,1500,,Negombo,8990000,https://buyme.lk/srs/classified-ads/toyota-aqua-xurban-2015-5477,buyme.lk,registered_used,TOYOTA AQUA XURBAN 2015
+Toyota,AXIO G GRADE,2015,69000,,,,,Negombo,10990000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2015-5471,buyme.lk,registered_used,TOYOTA AXIO G GRADE - 2015
+Nissan,X-TRAIL,2016,89000,,,,,Negombo,10990000,https://buyme.lk/srs/classified-ads/nissan-x-trail-2016-5470,buyme.lk,registered_used,NISSAN X-TRAIL 2016
+Suzuki,SWIFT RS - (),2017,78000,,hybrid,1340,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-2017-5465,buyme.lk,registered_used,SUZUKI SWIFT RS - (2017)
+Toyota,AXIO G GRADE,2015,102000,,Hybrid,1500,,Negombo,9890000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2015-5457,buyme.lk,registered_used,TOYOTA AXIO G GRADE - 2015
+Toyota,AXIO G-GRADE,2015,97000,,Hybrid,1500,,Negombo,10990000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2015-5455,buyme.lk,registered_used,TOYOTA AXIO G-GRADE 2015
+Honda,VEZEL RS SENSING,2017,81000,,Hybrid,1500,,Negombo,13590000,https://buyme.lk/srs/classified-ads/honda-vezel-rs-sensing-2017-5438,buyme.lk,registered_used,HONDA VEZEL RS SENSING - 2017
+Suzuki,SWIFT,2017,79000,,hybrid,1340,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-2017-5431,buyme.lk,registered_used,SUZUKI SWIFT - 2017
+Audi,Q2 - (),2018,91000,,,1000,,Negombo,16990000,https://buyme.lk/srs/classified-ads/audi-q2-2018-5428,buyme.lk,registered_used,AUDI Q2 - (2018)
+Toyota,CHR 2WD,2018,46000,,,,,Negombo,16790000,https://buyme.lk/srs/classified-ads/toyota-chr-2wd-2018-5421,buyme.lk,registered_used,TOYOTA CHR 2WD - 2018
+Suzuki,WAGON R STINGRAY-J STYLE,2015,86000,,Hybrid,650,,Negombo,5490000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-stingray-j-style-2015-5413,buyme.lk,registered_used,SUZUKI WAGON R STINGRAY-J STYLE 2015
+Honda,FIT,2013,103000,,Hybrid,1340,,Negombo,8490000,https://buyme.lk/srs/classified-ads/honda-fit-2013-5410,buyme.lk,registered_used,HONDA FIT - 2013
+Honda,FIT GP1,2012,96000,,Hybrid,1340,,Negombo,6590000,https://buyme.lk/srs/classified-ads/honda-fit-gp1-2012-5407,buyme.lk,registered_used,HONDA FIT GP1 - 2012
+Toyota,ALLION,2006,,,,1500,,Anuradhapura,7250000,https://buyme.lk/srs/classified-ads/toyota-allion-2006-5405,buyme.lk,registered_used,TOYOTA ALLION - 2006
+Honda,FIT SHUTLE NEVY PREMIUM,2013,110000,,Hybrid,1340,,Negombo,10390000,https://buyme.lk/srs/classified-ads/honda-fit-shutle-nevy-premium-2013-5402,buyme.lk,registered_used,HONDA FIT SHUTLE NEVY PREMIUM - 2013
+Toyota,VITZ SAFTEY,2017,63000,,,1000,,Negombo,8290000,https://buyme.lk/srs/classified-ads/toyota-vitz-saftey-2017-5397,buyme.lk,registered_used,TOYOTA VITZ SAFTEY - 2017
+Suzuki,SWIFT RS TURBO,2017,83000,,,1000,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-turbo-2017-5393,buyme.lk,registered_used,SUZUKI SWIFT RS TURBO - 2017
+Nissan,XTRAIL,2013,103000,,electric,2000,,Negombo,12190000,https://buyme.lk/srs/classified-ads/nissan-xtrail-2013-5391,buyme.lk,registered_used,NISSAN XTRAIL - 2013
+Mitsubishi,OUT LANDER G-NAVY PREMIUM,2015,91000,,electric,,,Negombo,15890000,https://buyme.lk/srs/classified-ads/mitsubishi-out-lander-g-navy-premium-2015-5389,buyme.lk,registered_used,MITSUBISHI OUT LANDER G-NAVY PREMIUM 2015
+Toyota,PRIUS S MY CORDY,2013,102000,,Hybrid,1800,,Negombo,10190000,https://buyme.lk/srs/classified-ads/toyota-prius-s-my-cordy-2013-5387,buyme.lk,registered_used,TOYOTA PRIUS S MY CORDY - 2013
+Honda,VEZEL Z-GRADE,2014,98000,,Hybrid,1500,,Negombo,9590000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-2014-5385,buyme.lk,registered_used,HONDA VEZEL Z-GRADE 2014
+Toyota,HILUX DOUBLE CAB,2010,130000,,Electric,3000,,Negombo,14690000,https://buyme.lk/srs/classified-ads/toyota-hilux-double-cab-2010-5382,buyme.lk,registered_used,TOYOTA HILUX DOUBLE CAB - 2010
+Audi,Q2,2018,67000,,,1000,,Negombo,17290000,https://buyme.lk/srs/classified-ads/audi-q2-2018-5381,buyme.lk,registered_used,AUDI Q2 - 2018
+Volvo,CAR,,,,,,,"1,1",3850000,https://buyme.lk/srs/classified-ads/volvo-car-5366,buyme.lk,registered_used,VOLVO CAR
+,,,,,,,,Gampaha,6500000,https://buyme.lk/srs/classified-ads/rexton-270-xdi-5151,buyme.lk,registered_used,REXTON 270 XDI
+Honda,GRACE EX,,,,Hybrid,,,"1,1",6850000,https://buyme.lk/srs/classified-ads/honda-grace-ex-5148,buyme.lk,registered_used,HONDA GRACE EX
+Nissan,PATROL SAFARI JEEP,,,,,,,Mangalagama,3990000,https://buyme.lk/srs/classified-ads/nissan-patrol-safari-jeep-4774,buyme.lk,registered_used,NISSAN PATROL SAFARI JEEP
+SUZUKI,ALTO,2015,,,Petrol,650,,"1,1",4975000,https://buyme.lk/srs/classified-ads/suzuki-alto-japan-2015-4590,buyme.lk,registered_used,SUZUKI ALTO - JAPAN 2015
+TOYOTA,PASSO,2017,,,Petrol,1000,,"1,1",6900000,https://buyme.lk/srs/classified-ads/toyota-passo-2017-4588,buyme.lk,registered_used,TOYOTA PASSO 2017
+MG,ZS,2018,117000,,,,,"1,1",10500000,https://buyme.lk/srs/classified-ads/mg-zs-2018-4544,buyme.lk,registered_used,MG ZS 2018
+Toyota,CAMRY,,,,Electric,,,"1,1",5600000,https://buyme.lk/srs/classified-ads/toyota-camry-4542,buyme.lk,registered_used,TOYOTA CAMRY
+Fiat,UNO,,,,,,,"1,1",470000,https://buyme.lk/srs/classified-ads/fiat-uno-4539,buyme.lk,registered_used,FIAT UNO
+Nissan,TRED SUNNY,1989,,Manual,,1500,,"1,1",1425000,https://buyme.lk/srs/classified-ads/nissan-tred-sunny-1989-4442,buyme.lk,registered_used,NISSAN TRED SUNNY - 1989
+Toyota,VIOS FOR RENT - LONG TERM,,3000,,,,,Kalutara,125000,https://buyme.lk/srs/classified-ads/toyota-vios-for-rent-long-term-4435,buyme.lk,non_sale_or_rental,TOYOTA VIOS FOR RENT - LONG TERM
+Honda,FIT - - L GRADE,2014,221780,,,1490,,"1,1",7350000,https://buyme.lk/srs/classified-ads/honda-fit-2014-l-grade-4424,buyme.lk,registered_used,Honda FIT - 2014 - L GRADE
+Toyota,PREMIO,2017,23000,,,,,"1,1",17800000,https://buyme.lk/srs/classified-ads/toyota-premio-2017-4367,buyme.lk,registered_used,TOYOTA PREMIO 2017
+Toyota,CHR NGX 10,,51000,,,1200,,Torayaya,183000,https://buyme.lk/srs/classified-ads/toyota-chr-ngx-10-4197,buyme.lk,registered_used,TOYOTA CHR NGX 10
+Suzuki,WAGON R FX - SAFETY,2018,70000,,,,,Torayaya,5775000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fx-2018-safety-4195,buyme.lk,registered_used,SUZUKI WAGON R FX 2018 - SAFETY
+Toyota,ALLION 240 - CAR (USED),2004,,,,,,Torayaya,6625000,https://buyme.lk/srs/classified-ads/toyota-allion-240-2004-car-used-4183,buyme.lk,registered_used,TOYOTA ALLION CAR (USED)
+Maruti Suzuki,ALTO,2006,,,,,,Kalankuttiya,2135000,https://buyme.lk/srs/classified-ads/maruti-suzuki-alto-2006-4178,buyme.lk,registered_used,MARUTI SUZUKI ALTO 2006
+Skoda,KAROQ SUV,,"60,000",,,1000,,"1,1",15250000,https://buyme.lk/srs/classified-ads/skoda-karoq-suv-4162,buyme.lk,registered_used,SKODA KAROQ SUV
+Mitsubishi,LANCER,,,,,,,Anuradhapura,4275000,https://buyme.lk/srs/classified-ads/mitsubishi-lancer-4153,buyme.lk,registered_used,MITSUBISHI LANCER
+Mitsubishi,SHOGUN - MONTERO SG3,2013,85000,,electric,3200,,Battaramulla South,32500000,https://buyme.lk/srs/classified-ads/mitsubishi-shogun-montero-sg3-2013-4138,buyme.lk,registered_used,MITSUBISHI SHOGUN - MONTERO SG3 2013
+Toyota,LAND CRUISER PRADO 150TX,,,,,2700,,Battaramulla South,26500000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-prado-150tx-4136,buyme.lk,registered_used,TOYOTA LAND CRUISER PRADO 150TX
+Daihatsu,MIRA,2016,,,,,,"1,1",6000000,https://buyme.lk/srs/classified-ads/daihatsu-mira-2016-4063,buyme.lk,registered_used,DAIHATSU MIRA - 2016
+Nissan,Sunny B211,1976,,,,,,Gurulubadda,330000,https://buyme.lk/srs/classified-ads/nissan-sunny-b211-1976-4022,buyme.lk,registered_used,Nissan Sunny B211 1976
+Mahindra,KUV 100,2020,,Manual,,,,Anuradhapura,4800000,https://buyme.lk/srs/classified-ads/mahindra-kuv-100-2020-3947,buyme.lk,registered_used,MAHINDRA KUV
+Suzuki,WAGON R FZ,2016,88922,,,,,Kalankuttiya,5375000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-2016-3942,buyme.lk,registered_used,SUZUKI WAGON R FZ - 2016
+Kia,Sorento,2011,"246,705 km",Manual,Diesel,2199 cc,,"1,1",11000000,https://buyme.lk/srs/classified-ads/kia-sorento-2011-diesel-3914,buyme.lk,registered_used,KIA SORENTO 2011 - DIESEL
+Suzuki,ALTO K10,2011,,,,,,"1,1",2600000,https://buyme.lk/srs/classified-ads/suzuki-alto-k10-2011-3904,buyme.lk,registered_used,SUZUKI ALTO K10 2011
+Toyota,SOLUNA,2000,,,petrol,,,"1,1",2600000,https://buyme.lk/srs/classified-ads/toyota-soluna-2000-3832,buyme.lk,registered_used,TOYOTA SOLUNA - 2000
+Nissan,MARCH AK12,2007,,,,,,Mangalagama,3850000,https://buyme.lk/srs/classified-ads/nissan-march-ak12-2007-3754,buyme.lk,registered_used,NISSAN MARCH AK
+Toyota,VITZ,2016,,,,,,Anuradhapura,7600000,https://buyme.lk/srs/classified-ads/toyota-vitz-2016-3738,buyme.lk,registered_used,TOYOTA VITZ 2016
+Maruti,EFI,2003,,,,,,Torayaya,1375000,https://buyme.lk/srs/classified-ads/maruti-2003-efi-3593,buyme.lk,registered_used,Maruti 2003 EFI
+Nissan,SUNNY B11,,,,,,,"1,1",895000,https://buyme.lk/srs/classified-ads/nissan-sunny-b11-3432,buyme.lk,registered_used,NISSAN SUNNY B11
+Honda,GRACE,2015,,,,,,Anuradhapura,9300000,https://buyme.lk/srs/classified-ads/honda-grace-2015-3269,buyme.lk,registered_used,HONDA GRACE - 2015
+Maruti Suzuki,CAR,,,,,,,Colombo,1495000,https://buyme.lk/srs/classified-ads/maruti-suzuki-car-3136,buyme.lk,registered_used,MARUTI SUZUKI CAR
+Suzuki,WAGON R FZ SAFETY,2014,,,Hybrid,,,Colombo,5150000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-safety-2014-3063,buyme.lk,registered_used,SUZUKI WAGON R FZ SAFETY - 2014
+Suzuki,WAGON R FX,2016,"87,000",,,,,"1,1",5400000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fx-2016-3049,buyme.lk,registered_used,SUZUKI WAGON R FX 2016
+Toyota,AQUA (G GRADE),2013,"170,000",Automatic,Hybrid,,,"1,1",7250000,https://buyme.lk/srs/classified-ads/toyota-aqua-g-grade-2013-2921,buyme.lk,registered_used,TOYOTA AQUA (G GRADE) - 2013
+Suzuki,ALTO K10 VXI (SPORTS),,"98,000",manual,,,,"1,1",3575000,https://buyme.lk/srs/classified-ads/suzuki-alto-k10-vxi-sports-2920,buyme.lk,registered_used,SUZUKI ALTO K10 VXI (SPORTS)
+,,,,,,,,Gurulubadda,3950000,https://buyme.lk/srs/classified-ads/nisaan-march-ak-12-for-sale-in-elpitiya-galle-2755,buyme.lk,registered_used,"NISAAN MARCH AK 12 FOR SALE IN ELPITIYA, GALLE"
+Toyota,CHR GT TURBO,2017,98000,,,,,Negombo,14500000,https://buyme.lk/srs/classified-ads/toyota-chr-gt-turbo-2017-2737,buyme.lk,registered_used,TOYOTA CHR GT TURBO 2017
+Tata,INDIGO,,,,,,,Torayaya,2750000,https://buyme.lk/srs/classified-ads/tata-indigo-2693,buyme.lk,registered_used,TATA INDIGO
+Toyota,PASSO,2009,110000,,PETROL,1000,,Negombo,4890000,https://buyme.lk/srs/classified-ads/toyota-passo-2009-2621,buyme.lk,registered_used,TOYOTA PASSO - 2009
+Suzuki,SWIFT RS,2017,61000,,HYBRID,,,Negombo,8990000,https://buyme.lk/srs/classified-ads/suzuki-swift-rs-2017-2619,buyme.lk,registered_used,SUZUKI SWIFT RS - 2017
+Honda,VEZEL RS SENSING,2017,81000,,HYBRID,1500,,Negombo,13390000,https://buyme.lk/srs/classified-ads/honda-vezel-rs-sensing-2017-2616,buyme.lk,registered_used,HONDA VEZEL RS SENSING 2017
+Toyota,AQUA G GRADE,2013,89000,,Hybrid,1500,,Negombo,7590000,https://buyme.lk/srs/classified-ads/toyota-aqua-g-grade-2013-2614,buyme.lk,registered_used,TOYOTA AQUA G GRADE - 2013
+Suzuki,HUSTLER J STYLE,2017,79000,,Hybrid,650,,Negombo,6390000,https://buyme.lk/srs/classified-ads/suzuki-hustler-j-style-2017-2612,buyme.lk,registered_used,SUZUKI HUSTLER J STYLE - 2017
+Honda,FIT SHUTTLE,2013,180000,,,,,"1,1",8990000,https://buyme.lk/srs/classified-ads/honda-fit-shuttle-2013-2588,buyme.lk,registered_used,HONDA FIT SHUTTLE - 2013
+Honda,N-WGN,2015,107000,,,,,"1,1",5885000,https://buyme.lk/srs/classified-ads/honda-n-wgn-2015-2584,buyme.lk,registered_used,HONDA N-WGN 2015
+Toyota,BELTA - 1.3,2010,121000,,,1300,,"1,1",6500000,https://buyme.lk/srs/classified-ads/toyota-belta-1-3-2010-2582,buyme.lk,registered_used,TOYOTA BELTA - 1.3 2010
+Toyota,AQUA G GRADE,2014,168000,,Hybrid,,,"1,1",7250000,https://buyme.lk/srs/classified-ads/toyota-aqua-g-grade-2014-2580,buyme.lk,registered_used,TOYOTA AQUA G GRADE - 2014
+Toyota,AQUA S GRADE,2013,152000,,Hybrid,,,"1,1",7000000,https://buyme.lk/srs/classified-ads/toyota-aqua-s-grade-2013-2576,buyme.lk,registered_used,TOYOTA AQUA S GRADE - 2013
+BMW,320d - BRAND NEW,2011,99000,,,,,"1,1",12850000,https://buyme.lk/srs/classified-ads/bmw-320d-brand-new-2011-2573,buyme.lk,unregistered_or_new,BMW 320d - BRAND NEW 2011
+Honda,INSIGHT ZE2,2011,,,,,,"1,1",6700000,https://buyme.lk/srs/classified-ads/honda-insight-ze2-2011-2572,buyme.lk,registered_used,HONDA INSIGHT ZE2 - 2011
+Suzuki,ALTO - S GRADE (JAPAN),2017,50000,,,,,"1,1",5525000,https://buyme.lk/srs/classified-ads/suzuki-alto-s-grade-japan-2017-2570,buyme.lk,registered_used,SUZUKI ALTO - S GRADE (JAPAN) 2017
+Suzuki,SPACIA - PUSH START,2018,78000,,,,,"1,1",5700000,https://buyme.lk/srs/classified-ads/suzuki-spacia-push-start-2018-2569,buyme.lk,registered_used,SUZUKI SPACIA - PUSH START 2018
+Toyota,VITZ EDITION 2,2018,44000,,,,,"1,1",8950000,https://buyme.lk/srs/classified-ads/toyota-vitz-edition-2-2018-2568,buyme.lk,registered_used,TOYOTA VITZ EDITION 2 - 2018
+Nissan,SUNNY FB15 - AUTO,1999,175000,,,1500,,"1,1",3585000,https://buyme.lk/srs/classified-ads/nissan-sunny-fb15-auto-1999-2567,buyme.lk,registered_used,NISSAN SUNNY FB15 - AUTO 1999
+Nissan,SUNNY - ඉතා ඉක්මනින් විකිනීමට ඇත,,,,,,,Kalutara,820000,https://buyme.lk/srs/classified-ads/nissan-sunny-2482,buyme.lk,registered_used,NISSAN SUNNY - ඉතා ඉක්මනින් විකිනීමට ඇත.
+Audi,Q2 TFSI TURBO,2017,,,,1000,,Ja Ela,15750000,https://buyme.lk/srs/classified-ads/audi-q2-tfsi-turbo-2017-2402,buyme.lk,registered_used,AUDI Q2 TFSI TURBO 2017
+Suzuki,ALTO - JAPAN,,,,,,,"1,1",2800000,https://buyme.lk/srs/classified-ads/suzuki-alto-japan-2325,buyme.lk,registered_used,SUZUKI ALTO - JAPAN
+Suzuki,Swift,2012,"67,000",Manual,Petrol,"1,200 cc",Hatchback,Ja Ela,4125000,https://buyme.lk/srs/classified-ads/suzuki-swift-indian-2012-2261,buyme.lk,registered_used,SUZUKI SWIFT - INDIAN 2012
+Nissan,LEAF AZEO,2015,,,,,,Hendala,4890000,https://buyme.lk/srs/classified-ads/nissan-leaf-azeo-2015-2171,buyme.lk,registered_used,NISSAN LEAF AZEO 2015
+DFSK,GLORY,,,CVT,diesel,1498,,Negombo,3600000,https://buyme.lk/srs/classified-ads/dfsk-glory-2002,buyme.lk,registered_used,DFSK GLORY
+Nissan,HYUNDAI,2002,,,,,,Anuradhapura,1650000,https://buyme.lk/srs/classified-ads/nissan-hyundai-2002-1924,buyme.lk,registered_used,NISSAN HYUNDAI 2002
+NISSAN,TRIM / EDITION:,2016,97000 KM,AUTOMATIC,PETROL / ELE,1990 CC,SUV,Negombo,11800000,https://buyme.lk/srs/classified-ads/nissan-x-trail-premium-2016-1897,buyme.lk,registered_used,NISSAN X-TRAIL PREMIUM 2016
+Audi,Q3 TFSI,,,,ELECTRIC,,,"1,1",17500000,https://buyme.lk/srs/classified-ads/audi-q3-tfsi-1814,buyme.lk,registered_used,AUDI Q3 TFSI
+Suzuki,WAGON R FZ SAFETY,2016,,,,,,"1,1",5300000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-safety-2016-1812,buyme.lk,registered_used,SUZUKI WAGON R FZ SAFETY 2016
+Toyota,CHR GT TURBO - FULLY LOADED,2017,67000,,,,,"1,1",14025000,https://buyme.lk/srs/classified-ads/toyota-chr-gt-turbo-fully-loaded-2017-1445,buyme.lk,registered_used,TOYOTA CHR GT TURBO - FULLY LOADED 2017
+Toyota,ALLION G PLUS,2014,,,ELECTRIC,,,"1,1",13250000,https://buyme.lk/srs/classified-ads/toyota-allion-g-plus-2014-1443,buyme.lk,registered_used,TOYOTA ALLION G PLUS 2014
+Toyota,COROLLA AXIO G GRADE,2015,112000,,,,,"1,1",10350000,https://buyme.lk/srs/classified-ads/toyota-corolla-axio-g-grade-2015-1438,buyme.lk,registered_used,TOYOTA COROLLA AXIO G GRADE - 2015
+Toyota,AXIO X LIMITED,2010,,,,1500,,"1,1",8000000,https://buyme.lk/srs/classified-ads/toyota-axio-x-limited-2010-1435,buyme.lk,registered_used,TOYOTA AXIO X LIMITED - 2010
+Toyota,CHR NGX50 - GT TURBO,2017,137000,,,,,"1,1",13350000,https://buyme.lk/srs/classified-ads/toyota-chr-ngx50-gt-turbo-2017-1423,buyme.lk,registered_used,TOYOTA CHR NGX50 - GT TURBO - 2017
+Toyota,CHR GT TURBO - BOOST IMPULSE,2018,45000,,,,,"1,1",14785000,https://buyme.lk/srs/classified-ads/toyota-chr-gt-turbo-boost-impulse-2018-1421,buyme.lk,registered_used,TOYOTA CHR GT TURBO - BOOST IMPULSE - 2018
+Nissan,SUNNY FB 15 - AUTO 1.5CC,2000,222000,,,1500,,"1,1",3525000,https://buyme.lk/srs/classified-ads/nissan-sunny-fb-15-auto-1-5cc-2000-1410,buyme.lk,registered_used,NISSAN SUNNY FB 15 - AUTO 1.5CC - 2000
+Honda,FIT SHUTTLE - INTELLIGENT KEY - CRUISE,2013,,,,,,"1,1",8800000,https://buyme.lk/srs/classified-ads/honda-fit-shuttle-intelligent-key-cruise-2013-1409,buyme.lk,registered_used,HONDA FIT SHUTTLE - INTELLIGENT KEY - CRUISE 2013
+Honda,FIT SHUTTLE - NAVI PREMIUM,2014,,,,,,"1,1",9000000,https://buyme.lk/srs/classified-ads/honda-fit-shuttle-navi-premium-2014-1408,buyme.lk,registered_used,HONDA FIT SHUTTLE - NAVI PREMIUM 2014
+Honda,FIT SHUTTLE - ZE 2,2012,151000,,,,,"1,1",7900000,https://buyme.lk/srs/classified-ads/honda-fit-shuttle-ze-2-2012-1407,buyme.lk,registered_used,HONDA FIT SHUTTLE - ZE 2 - 2012
+Honda,GRACE EX PKG,2017,128000,,,,,"1,1",11300000,https://buyme.lk/srs/classified-ads/honda-grace-ex-pkg-2017-1382,buyme.lk,registered_used,HONDA GRACE EX PKG - 2017
+Honda,CIVIC EX PKG - TURBO,2017,85000,,,,,"1,1",12800000,https://buyme.lk/srs/classified-ads/honda-civic-ex-pkg-turbo-2017-1379,buyme.lk,registered_used,HONDA CIVIC EX PKG - TURBO - 2017
+Suzuki,JIMNY TURBO - 4WD - AUTO,2016,29000,,,650,,"1,1",6000000,https://buyme.lk/srs/classified-ads/suzuki-jimny-turbo-4wd-auto-2016-1377,buyme.lk,registered_used,SUZUKI JIMNY TURBO - 4WD - AUTO - 2016
+Honda,VEZEL - Z GRADE ORANGE PKG - CAA,2014,125000,,,,,"1,1",9200000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-orange-pkg-2014-caa-1374,buyme.lk,registered_used,HONDA VEZEL - Z GRADE ORANGE PKG 2014 - CAA
+Honda,VEZEL - Z GRADE - ORANGE PKG,2014,83000,,,,,"1,1",10050000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-orange-pkg-2014-1373,buyme.lk,registered_used,HONDA VEZEL - Z GRADE - ORANGE PKG 2014
+Honda,VEZEL - Z GRADE ORANGE PKG - CAB,2014,91000,,,,,"1,1",9400000,https://buyme.lk/srs/classified-ads/honda-vezel-z-grade-orange-pkg-2014-cab-1371,buyme.lk,registered_used,HONDA VEZEL - Z GRADE ORANGE PKG 2014 - CAB
+Honda,VEZEL RS SENSING - BLACK,2017,107000,,,,,"1,1",12900000,https://buyme.lk/srs/classified-ads/honda-vezel-rs-sensing-black-2017-1368,buyme.lk,registered_used,HONDA VEZEL RS SENSING - BLACK - 2017
+Honda,VEZEL RS SENSING,2017,110000,,,,,"1,1",13100000,https://buyme.lk/srs/classified-ads/honda-vezel-rs-sensing-2017-1363,buyme.lk,registered_used,HONDA VEZEL RS SENSING 2017
+Honda,VEZEL RS SENSING,2017,91000,,,,,"1,1",13300000,https://buyme.lk/srs/classified-ads/honda-vezel-rs-sensing-2017-1360,buyme.lk,registered_used,HONDA VEZEL RS SENSING - 2017
+Toyota,VITZ - EDITION II,2018,39000,,,,,"1,1",8990000,https://buyme.lk/srs/classified-ads/toyota-vitz-edition-ii-2018-1359,buyme.lk,registered_used,TOYOTA VITZ - EDITION II - 2018
+Suzuki,SPACIA,2017,,,,,,"1,1",5400000,https://buyme.lk/srs/classified-ads/suzuki-spacia-2017-1261,buyme.lk,registered_used,SUZUKI SPACIA 2017
+Toyota,AVANZA G GRADE,2012,,Manual,Petrol,300,,Colombo,6950000,https://buyme.lk/srs/classified-ads/toyota-avanza-g-grade-2012-1250,buyme.lk,registered_used,TOYOTA AVANZA G GRADE 2012
+Suzuki,WAGON R FZ,2018,,,,,,Mangalagama,6290000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fz-2018-1121,buyme.lk,registered_used,SUZUKI WAGON R FZ 2018
+Suzuki,WAGON R,2014,,,,,,Mangalagama,5290000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-2014-1119,buyme.lk,registered_used,SUZUKI WAGON R 2014
+Land Rover,Range Rover Sport,2018,"55,000 km",Tiptronic,Diesel,"2,000 cc",SUV / 4x4,"1,1",66000000,https://buyme.lk/srs/classified-ads/land-rover-range-rover-sport-hse-7-seater-2018-1080,buyme.lk,registered_used,LAND ROVER RANGE ROVER SPORT HSE 7 SEATER 2018
+Nissan,PRESEA,2003,,,,,,Minuwangoda,2875000,https://buyme.lk/srs/classified-ads/nissan-presea-2003-1056,buyme.lk,registered_used,NISSAN PRESEA 2003
+Suzuki,ALTO,2015,,,,,,Varany,3170000,https://buyme.lk/srs/classified-ads/suzuki-alto-2015-1031,buyme.lk,registered_used,SUZUKI ALTO 2015
+Nissan,LEAF - 30kw - 150km (EV),2012,,,,,,Ja Ela,4450000,https://buyme.lk/srs/classified-ads/nissan-leaf-30kw-150km-2012-ev-920,buyme.lk,registered_used,NISSAN LEAF - 30kw - 150km 2012 (EV)
+Mercedes Benz,E300 AVANTGARDE,2011,"140,000",,ELECTRIC,,,Ja Ela,13700000,https://buyme.lk/srs/classified-ads/mercedes-benz-e300-avantgarde-2011-918,buyme.lk,registered_used,MERCEDES BENZ E300 AVANTGARDE - 2011
+Land Rover,RANGE ROVER SPORT V8 DIESEL,2011,,,DIESEL,,,Ja Ela,31000000,https://buyme.lk/srs/classified-ads/land-rover-range-rover-sport-v8-diesel-2011-917,buyme.lk,registered_used,LAND ROVER RANGE ROVER SPORT V8 DIESEL - 2011
+,,,,,,,,"1,1",4350000,https://buyme.lk/srs/classified-ads/car-for-sale-902,buyme.lk,registered_used,CAR FOR SALE
+Honda,Grace,2015,"166,000 km",Automatic,Petrol EFI,1490 cc,Sedan,Negombo,9600000,https://buyme.lk/srs/classified-ads/honda-grace-ex-pkg-2015-854,buyme.lk,registered_used,HONDA GRACE EX PKG - 2015
+Toyota,ALLION 260,2010,,,,,,Ja Ela,9450000,https://buyme.lk/srs/classified-ads/toyota-allion-260-2010-845,buyme.lk,registered_used,TOYOTA ALLION
+,,,,,,,,"1,1",1500000,https://buyme.lk/srs/classified-ads/minor-1000-814,buyme.lk,registered_used,Minor 1000
+Jeep,,,,,,,,"1,1",2000000,https://buyme.lk/srs/classified-ads/jeep-for-sale-809,buyme.lk,registered_used,JEEP FOR SALE
+Honda,FIT GP5,,,,,,,"1,1",8500000,https://buyme.lk/srs/classified-ads/honda-fit-gp5-796,buyme.lk,registered_used,HONDA FIT GP5
+Mitsubishi,Triton - Australian version of L200 pickup,,"12,100",,diesel,,,"1,1",26500000,https://buyme.lk/srs/classified-ads/mitsubishi-triton-australian-version-of-l200-pickup-791,buyme.lk,registered_used,Mitsubishi Triton - Australian version of L200 pickup
+Suzuki,ALTO JAPAN - - UNREGISTERED,2017,,,,,,Ja Ela,6475000,https://buyme.lk/srs/classified-ads/suzuki-alto-japan-2017-unregistered-790,buyme.lk,unregistered_or_new,SUZUKI ALTO JAPAN - 2017 - UNREGISTERED
+Suzuki,WAGONR STINGRAY,2018,,,,,,Ja Ela,6450000,https://buyme.lk/srs/classified-ads/suzuki-wagonr-stingray-2018-777,buyme.lk,registered_used,SUZUKI WAGONR STINGRAY 2018
+Suzuki,ALTO - JAPAN - UNREGISTERED,2016,,,,,,Ja Ela,6985000,https://buyme.lk/srs/classified-ads/suzuki-alto-japan-unregistered-2016-759,buyme.lk,unregistered_or_new,SUZUKI ALTO - JAPAN - UNREGISTERED 2016
+Diahatsu,MIRA ES - NEW FACE - UNREGISTERED,2017,,,,,,Ja Ela,6785000,https://buyme.lk/srs/classified-ads/diahatsu-mira-es-new-face-unregistered-2017-758,buyme.lk,unregistered_or_new,DIAHATSU MIRA ES - NEW FACE - UNREGISTERED 2017
+Toyota,CHR,2017,,,,,,Colombo,13100000,https://buyme.lk/srs/classified-ads/toyota-chr-2017-751,buyme.lk,registered_used,TOYOTA CHR 2017
+Daihatsu,MIRA ES - UNREGISTERED,2017,,,,,,Ja Ela,6295000,https://buyme.lk/srs/classified-ads/daihatsu-mira-es-unregistered-2017-747,buyme.lk,unregistered_or_new,DAIHATSU MIRA ES - UNREGISTERED 2017
+Toyota,AQUA X URBAN - UNREGISTERED,2015,,,,,,Ja Ela,10650000,https://buyme.lk/srs/classified-ads/toyota-aqua-x-urban-unregistered-2015-745,buyme.lk,unregistered_or_new,TOYOTA AQUA X URBAN - UNREGISTERED 2015
+Suzuki,WAGON R STINGRAY,2018,77000,,,660CC,,"1,1",7000000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-stingray-2018-743,buyme.lk,registered_used,SUZUKI WAGON R STINGRAY 2018
+Mitsubishi,MONTERO SUPER EXEED - 4M41,2000,,,electric,,,"1,1",12500000,https://buyme.lk/srs/classified-ads/mitsubishi-montero-super-exeed-4m41-2000-531,buyme.lk,registered_used,MITSUBISHI MONTERO SUPER EXEED - 4M
+Mercedes Benz,C180,1995,,manual,,,,"1,1",3120000,https://buyme.lk/srs/classified-ads/mercedes-benz-c180-1995-530,buyme.lk,registered_used,MERCEDES BENZ C
+Hyundai,TERRACAN - 4M40,2003,,,,,,"1,1",5275000,https://buyme.lk/srs/classified-ads/hyundai-terracan-4m40-2003-529,buyme.lk,registered_used,HYUNDAI TERRACAN - 4M
+Nissan,PULSAR CJ 1 - AUTO,1997,,,,,,"1,1",2475000,https://buyme.lk/srs/classified-ads/nissan-pulsar-cj-1-auto-1997-528,buyme.lk,registered_used,NISSAN PULSAR CJ 1 - AUTO - 1997
+Suzuki,MARUTI 800,1994,,,,,,"1,1",875000,https://buyme.lk/srs/classified-ads/suzuki-maruti-800-1994-526,buyme.lk,registered_used,SUZUKI MARUTI 800 1994
+MERCEDEZ BENZ,C200 CABRIOLET,2017,61270km,Automatic,PETROL,1590,,"1,1",27500000,https://buyme.lk/srs/classified-ads/mercedes-benz-c200-cabriolet-2017-518,buyme.lk,registered_used,Mercedes Benz C200 - CABRIOLET 2017
+Toyota,Landcruiser Prado TRJ150,2014,47031km,Automatic,Petrol,2690cc,,"1,1",37500000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-prado-150-tx-2014-512,buyme.lk,registered_used,Toyota Land Cruiser Prado 150 TX 2014
+TOYOTA,WIGO G GRADE,2017,142819 km,AUTO,PETROL,1000 cc,,"1,1",6450000,https://buyme.lk/srs/classified-ads/toyota-wigo-g-grade-2017-511,buyme.lk,registered_used,TOYOTA WIGO G GRADE 2017
+Toyota,VITZ,2007,,,,,,Peliyagoda,4950000,https://buyme.lk/srs/classified-ads/toyota-vitz-2007-508,buyme.lk,registered_used,TOYOTA VITZ 2007
+Toyota,VITZ - FULL OPTION,2013,,,,,,Peliyagoda,6440000,https://buyme.lk/srs/classified-ads/toyota-vitz-full-option-2013-499,buyme.lk,registered_used,TOYOTA VITZ - FULL OPTION - 2013
+Land Rover,RANGE ROVER SV AUTOBIOGRAPHY,2019,,,,,,Ja Ela,169500000,https://buyme.lk/srs/classified-ads/land-rover-range-rover-sv-autobiography-2019-491,buyme.lk,registered_used,LAND ROVER RANGE ROVER SV AUTOBIOGRAPHY - 2019
+Land Rover,DEFENDER 2.2TDI - DIESEL,2014,,Manual,DIESEL,,,Ja Ela,41850000,https://buyme.lk/srs/classified-ads/land-rover-defender-2-2tdi-diesel-2014-490,buyme.lk,registered_used,LAND ROVER DEFENDER 2.2TDI - DIESEL 2014
+Suzuki,Alto Car,2002,257225,,,,,"1,1",2195000,https://buyme.lk/srs/classified-ads/suzuki-alto-car-2002-2004-487,buyme.lk,registered_used,Suzuki Alto Car 2002/2004
+Honda,CR-V,2013,139000,,Electric,1990,,Anuradhapura,10800000,https://buyme.lk/srs/classified-ads/honda-cr-v-2013-486,buyme.lk,registered_used,Honda CR-V 2013
+Suzuki,WAGON R STINGRAY,2018,,,,,,Varany,7000000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-stingray-2018-485,buyme.lk,registered_used,SUZUKI WAGON R STINGRAY 2018
+Toyota,Hilux,2008,,MANUAL,DIESEL,3000,,Anuradhapura,9500000,https://buyme.lk/srs/classified-ads/toyota-hilux-2008-482,buyme.lk,registered_used,Toyota Hilux 2008
+Mitsubishi,L200,2,,,,,Double Cab,"1,1",5950000,https://buyme.lk/srs/classified-ads/mitsubishi-l200-2011-473,buyme.lk,registered_used,Mitsubishi L200 2011
+Toyota,Aqua G GRADE,2015,,,Hybrid,,,"1,1",8200000,https://buyme.lk/srs/classified-ads/toyota-aqua-g-grade-2015-445,buyme.lk,registered_used,Toyota Aqua G GRADE 2015
+Toyota,HILUX CHAMP,2010,,MANUAL,,2500,,Ja Ela,10990000,https://buyme.lk/srs/classified-ads/toyota-hilux-champ-2010-392,buyme.lk,registered_used,TOYOTA HILUX CHAMP 2010
+Bajaj,Qute මෝටර් රථය විකිණිමට,,,,,,,Matara,1200000,https://buyme.lk/srs/classified-ads/bajaj-qute-386,buyme.lk,registered_used,Bajaj Qute මෝටර් රථය විකිණිමට
+Toyota,CARINA TI MY ROAD,1999,267000,MANUAL,,1500,,Ja Ela,3690000,https://buyme.lk/srs/classified-ads/toyota-carina-ti-my-road-1999-382,buyme.lk,registered_used,TOYOTA CARINA TI MY ROAD - 1999
+Kia,Rio,2002,,,,,,"1,1",1775000,https://buyme.lk/srs/classified-ads/kia-rio-2002-378,buyme.lk,registered_used,Kia Rio 2002
+,,,,,,,,"1,1",375000,https://buyme.lk/srs/classified-ads/car-for-sale-in-374,buyme.lk,registered_used,Car for sale in
+Toyota,PREMIO G SUPERIOR (PEARL WHITE),2018,88000,,ELECTRIC,,,Mangalagama,17850000,https://buyme.lk/srs/classified-ads/toyota-premio-g-superior-pearl-white-2018-368,buyme.lk,unregistered_or_new,TOYOTA PREMIO G SUPERIOR (PEARL WHITE) 2018
+Toyota,Aqua G GRADE,2013,"114,324",Automatic,Hybrid,500,,"1,1",6775000,https://buyme.lk/srs/classified-ads/toyota-aqua-g-grade-2013-361,buyme.lk,registered_used,Toyota Aqua G GRADE 2013
+Mercedes Benz,CLS 350,2011,,,PETROL,,,"1,1",17500000,https://buyme.lk/srs/classified-ads/mercedes-benz-cls-350-2011-335,buyme.lk,registered_used,MERCEDES BENZ CLS
+Mercedes Benz,C180 - PREMIUM PLUS AMG LINE,2018,41000,,,,,Kandana,28000000,https://buyme.lk/srs/classified-ads/mercedes-benz-c180-premium-plus-amg-line-2018-334,buyme.lk,registered_used,MERCEDES BENZ C180 - PREMIUM PLUS AMG LINE 2018
+Toyota,AXIO G GRADE,2015,126000,,,,,Kandana,10500000,https://buyme.lk/srs/classified-ads/toyota-axio-g-grade-2015-329,buyme.lk,registered_used,TOYOTA AXIO G GRADE 2015
+Audi,A3,2018,,,,,,"1,1",14000000,https://buyme.lk/srs/classified-ads/audi-a3-2018-328,buyme.lk,registered_used,AUDI A3 2018
+Toyota,AXIO WXB,2018,"80,000",Automatic,,,,"1,1",14090000,https://buyme.lk/srs/classified-ads/toyota-axio-wxb-2018-327,buyme.lk,registered_used,Toyota AXIO WXB 2018
+Mitsubishi,OUTLANDER - 7 SEATER,2011,84200,,Petrol,,,Ja Ela,11250000,https://buyme.lk/srs/classified-ads/mitsubishi-outlander-7-seater-2011-315,buyme.lk,registered_used,MITSUBISHI OUTLANDER - 7 SEATER - 2011
+Toyota,Belta New Face,2007,104000,Automatic,,1000,,Ja Ela,5790000,https://buyme.lk/srs/classified-ads/toyota-belta-new-face-2007-314,buyme.lk,registered_used,Toyota Belta New Face - 2007
+Land Rover,Discovery 4 HSE,2011,,Automatic,Electric,,,Ja Ela,26500000,https://buyme.lk/srs/classified-ads/land-rover-discovery-4-hse-2011-312,buyme.lk,registered_used,Land Rover Discovery 4 HSE - 2011
+Toyota,Allion G Plus,2016,,,Electric,,,"1,1",15100000,https://buyme.lk/srs/classified-ads/toyota-allion-g-plus-2016-311,buyme.lk,registered_used,Toyota Allion G Plus 2016
+Nissan,Primera P11,2000,168000 Km,Manual,Petrol,1998.00cc,,Ja Ela,2675000,https://buyme.lk/srs/classified-ads/nissan-primera-p11-309,buyme.lk,registered_used,NISSAN PRIMERA P11
+Toyota,VITZ - UNREGISTERED,2017,,,,,,Ja Ela,9375000,https://buyme.lk/srs/classified-ads/toyota-vitz-unregistered-2017-295,buyme.lk,unregistered_or_new,TOYOTA VITZ - UNREGISTERED 2017
+Daihatsu,BOON - UNREGISTERED,2017,,,,,,Ja Ela,8450000,https://buyme.lk/srs/classified-ads/daihatsu-boon-2017-unregistered-293,buyme.lk,unregistered_or_new,DAIHATSU BOON 2017 - UNREGISTERED
+Toyota,Hilux THAILAND,2011,,,,,,Ja Ela,11650000,https://buyme.lk/srs/classified-ads/toyota-hilux-thailand-2011-291,buyme.lk,registered_used,Toyota Hilux THAILAND 2011
+,,2018,,,electric,,,"1,1",19250000,https://buyme.lk/srs/classified-ads/nisaan-qashqai-tekna-2018-289,buyme.lk,registered_used,NISAAN QASHQAI TEKNA+ 2018
+Suzuki,ALTO,2006,120000,,,,,Bibile,2075000,https://buyme.lk/srs/classified-ads/suzuki-alto-for-sale-indian-288,buyme.lk,registered_used,SUZUKI ALTO FOR SALE - INDIAN
+Honda,FIT GP1 - NAVY PREMIUM,,,,,,,Ja Ela,6285000,https://buyme.lk/srs/classified-ads/honda-fit-gp1-navy-premium-161,buyme.lk,registered_used,HONDA FIT GP1 - NAVY PREMIUM
+Land Rover,RANGE ROVER SPORT,2008,,AUTOMATIC,DIESEL,,,Ja Ela,28500000,https://buyme.lk/srs/classified-ads/land-rover-range-rover-sport-2008-152,buyme.lk,registered_used,LAND ROVER RANGE ROVER SPORT 2008
+Toyota,LAND CRUISER SAHARA ZX,2008,,,Electric,,,Ja Ela,34850000,https://buyme.lk/srs/classified-ads/toyota-land-cruiser-sahara-zx-2008-150,buyme.lk,registered_used,TOYOTA LAND CRUISER SAHARA ZX 2008
+BMW,X5 M SPORT,2016,,,ELECTRIC,,,Ja Ela,27800000,https://buyme.lk/srs/classified-ads/bmw-x5-m-sport-2016-147,buyme.lk,registered_used,BMW X5 M SPORT 2016
+Mitsubishi,Xpander,2020,62000 km Company Maintain United motors,Automatic,Petrol,1490 cc,,Negombo,16800000,https://buyme.lk/srs/classified-ads/mitsubishi-xpander-cross-2020-128,buyme.lk,registered_used,MITSUBISHI XPANDER CROSS 2020
+Honda,FIT CAR,,,,,,,Bibile,6100000,https://buyme.lk/srs/classified-ads/honda-fit-car-for-sale-107,buyme.lk,registered_used,HONDA FIT CAR FOR SALE
+Honda,CIVIC EW 2,,,,,1500,,Chilaw,800000,https://buyme.lk/srs/classified-ads/honda-civic-ew-2-89,buyme.lk,registered_used,HONDA CIVIC EW 2
+DAIHATSU,HIJET S200P,2003,230135,,Petrol,650,Covered,Kandy,1050000,https://buyme.lk/srs/classified-ads/daihatsu-hijet-s200p-2003,buyme.lk,registered_used,DAIHATSU HIJET S200P 2003
+Toyota,Hiace Super GL,2003,26000,Automatic,Diesel,2000,Van,Piliyandala,12200000,https://buyme.lk/srs/classified-ads/toyota-hiace-super-gl-2003,buyme.lk,registered_used,TOYOTA HIACE SUPER GL 2003
+Toyota,KDH 200,2006,"137,000 km",,,2500cc,Van,Gampaha,1900000,https://buyme.lk/srs/classified-ads/toyota-kdh-200-2006-38482,buyme.lk,registered_used,TOYOTA KDH 200 2006
+Mitsubishi,L300,1988,"100,000 km",,,2300cc,Van,Jaffna,,https://buyme.lk/srs/classified-ads/mitsubishi-l300-van-1988-38460,buyme.lk,registered_used,MITSUBISHI L300 VAN 1988
+Nissan,Vanette,2010,"127,180 km",,Original Diesel,1990cc,Van,Wattala,7550000,https://buyme.lk/srs/classified-ads/nissan-vanette-2010-for-sale-38453,buyme.lk,registered_used,NISSAN VANETTE 2010 FOR SALE
+Nissan,Caravan E25 (High Roof),2007,"210,000 km",,Diesel,3200cc (3.2 QD),Van,Negombo,10700000,https://buyme.lk/srs/classified-ads/nissan-caravan-e25-2007-38390,buyme.lk,registered_used,NISSAN CARAVAN E25 2007
+Nissan,CLIPPER,2011,174000,,,,Van,Kandy,4700000,https://buyme.lk/srs/classified-ads/nissan-clipper-2011-38287,buyme.lk,registered_used,NISSAN CLIPPER 2011
+Toyota,KDH222R-LEMDY,2006,,,Diesel,2494cc,Van,Kotte,15200000,https://buyme.lk/srs/classified-ads/toyota-kdh-2006-38232,buyme.lk,registered_used,TOYOTA KDH 2006
+Toyota,Vellfire Z,2024,0 KM,Automatic,Petrol(Hybrid),2500cc,Van,Colombo,55000000,https://buyme.lk/srs/classified-ads/toyota-vellfire-z-2024-38218,buyme.lk,unregistered_or_new,TOYOTA VELLFIRE Z 2024
+Toyota,Town Ace (Flat Truck),1990,,,,,Van,Homagama,3274999.98,https://buyme.lk/srs/classified-ads/toyota-town-ace-flat-van-1990-38214,buyme.lk,registered_used,TOYOTA TOWN ACE FLAT VAN 1990
+Nissan,VANNET,2001,180000,,,,Van,Negombo,5200000,https://buyme.lk/srs/classified-ads/nissan-vannet-2001-38197,buyme.lk,registered_used,NISSAN VANNET 2001
+Nissan,CARAVAN,,,,,,Van,Moratuwa,8500000,https://buyme.lk/srs/classified-ads/nissan-caravan-38130,buyme.lk,registered_used,NISSAN CARAVAN
+,,,,,diesel,,Van,Pannipitiya,6000000,https://buyme.lk/srs/classified-ads/noah-van-for-sale-38058,buyme.lk,registered_used,NOAH VAN FOR SALE
+Nissan,Patrol,1999 / 2003,,,,100% Good Condition,Original Van Body (100%),Matale,4775000,https://buyme.lk/srs/classified-ads/nissan-patrol-1999-2003-37866,buyme.lk,registered_used,NISSAN PATROL 1999 / 2003
+Nissan,CARAVAN SHORT MODEL,1994,,Automatic,,,Van,Kadawatha,6800000,https://buyme.lk/srs/classified-ads/nissan-caravan-short-model-1994-37841,buyme.lk,registered_used,NISSAN CARAVAN SHORT MODEL 1994
+Suzuki,Every DA52,1999,"168,650 km",Automatic,Petrol,650cc,Van,Veyangoda,3450000,https://buyme.lk/srs/classified-ads/suzuki-every-da52-1999-2003-37838,buyme.lk,registered_used,SUZUKI EVERY DA52 1999/2003
+Mitsubishi,L300,2003,,,Diesel,2477cc,Van,Galle,5200000,https://buyme.lk/srs/classified-ads/mitsubishi-l300-2003-37832,buyme.lk,registered_used,MITSUBISHI L300 2003
+Toyota,LH 103,1997,,,,2779 cc,Van,Polonnaruwa,7500000,https://buyme.lk/srs/classified-ads/hingurakgoda-kaudulla-toyoto-1997-for-sale-37762,buyme.lk,registered_used,HINGURAKGODA KAUDULLA TOYOTO 1997 FOR SALE
+Toyota,VAN,,,,,,Van,Welisara,6000000,https://buyme.lk/srs/classified-ads/toyota-van-for-sale-in-welisara-37693,buyme.lk,registered_used,TOYOTA VAN FOR SALE IN WELISARA
+Toyota KDH,Dark Prime 201,2015,"156,000 km",Automatic,Diesel,2982cc,Van,Dompe,24700000,https://buyme.lk/srs/classified-ads/toyota-kdh-dark-prime-2015-37630,buyme.lk,registered_used,TOYOTA KDH DARK PRIME 2015
+Nissan,VAN,,,,,,Van,Anuradhapura,3450000,https://buyme.lk/srs/classified-ads/nissan-van-for-sale-37613,buyme.lk,registered_used,NISSAN VAN FOR SALE
+Toyota,Dolphin 113,,,Manual,,,Van,Polonnaruwa,7500000,https://buyme.lk/srs/classified-ads/toyota-dolphin-113-37554,buyme.lk,registered_used,TOYOTA DOLPHIN 113
+Toyota,2006 (Registered 2011),,,Manual,Diesel,,Van,"Narahenpita, Havelock Town, Kirulapona North",15900000,https://buyme.lk/srs/classified-ads/toyota-kdh-205-van-for-sale-37538,buyme.lk,registered_used,TOYOTA KDH 205 VAN FOR SALE
+Toyota,TownAce CR27,1991,"323,181 km",,Diesel,2C (2000cc),Van,Kegalle,3575000,https://buyme.lk/srs/classified-ads/toyota-townace-cr27-1991-37091,buyme.lk,registered_used,TOYOTA TOWNACE CR27 – 1991
+Toyota,KDH ORIGINAL SUPER GL,2012,"209,000 km (Genuine)",Automatic / Manual (please confirm),Diesel,3000cc,Van,Colombo,,https://buyme.lk/srs/classified-ads/toyota-kdh-original-super-gl-2012-33704,buyme.lk,registered_used,TOYOTA KDH ORIGINAL SUPER GL 2012
+Toyota,Dolphin,1996,,manual,Diesel,,Van,Colombo,450000,https://buyme.lk/srs/classified-ads/toyota-dolphin-van-1996-31104,buyme.lk,registered_used,TOYOTA DOLPHIN VAN 1996
+Nissan,Serena,1992,"203,364 km",Manual,Diesel,1970 cc,Van,Batticaloa,2700000,https://buyme.lk/srs/classified-ads/nissan-serena-van-1992-30160,buyme.lk,registered_used,NISSAN SERENA VAN – 1992
+Mitsubishi,Minicab,1999,"120,000 km",Manual,Petrol,650cc (Kei Class),Van,Kandy,3450000,https://buyme.lk/srs/classified-ads/mitsubishi-minicab-1999-29918,buyme.lk,registered_used,MITSUBISHI MINICAB 1999
+Isuzu,VAN,,,,,,Van,Welisara,1050000,https://buyme.lk/srs/classified-ads/isuzu-van-for-sale-25297,buyme.lk,registered_used,ISUZU VAN FOR SALE
+Mazda,Bongo,2007,"180,000 km",,,"1,990 cc",Van,"1,1",5000000,https://buyme.lk/srs/classified-ads/mazda-bongo-2007-25237,buyme.lk,registered_used,MAZDA BONGO 2007
+Toyota,KDH 201 SUPER GL,2012,214300,AUTO,DIESEL,2980,Van,"1,1",16900000,https://buyme.lk/srs/classified-ads/toyota-kdh-201-super-gl-2012-22325,buyme.lk,registered_used,TOYOTA KDH 201 SUPER GL 2012
+Toyota,KDH TRH GL,2014,,,,,Van,Welisara,16400000,https://buyme.lk/srs/classified-ads/toyota-kdh-trh-gl-2014-17476,buyme.lk,registered_used,TOYOTA KDH TRH GL 2014
+Toyota,KDH 201 GL,2017,,,,,Van,Welisara,18800000,https://buyme.lk/srs/classified-ads/toyota-kdh-201-gl-2017-17467,buyme.lk,registered_used,TOYOTA KDH 201 GL - 2017
+Toyota,KDH TRH GL,2014,,,,,Van,Welisara,16500000,https://buyme.lk/srs/classified-ads/toyota-kdh-trh-gl-2014-17455,buyme.lk,registered_used,TOYOTA KDH TRH GL - 2014
+- Suzuki,- Every,- 2016,"- 87,000 km",,,- 650 cc,Van,Varany,5450000,https://buyme.lk/srs/classified-ads/suzuki-every-triptronic-2016-14708,buyme.lk,registered_used,SUZUKI EVERY TRIPTRONIC 2016
+Toyota,KDH PH,2007,,,Diesel,2500,Van,Mangalagama,19000000,https://buyme.lk/srs/classified-ads/toyota-kdh-ph-2007-14202,buyme.lk,registered_used,TOYOTA KDH PH 2007
+Suzuki,EVERY,2018,,,,,Van,Mangalagama,6200000,https://buyme.lk/srs/classified-ads/suzuki-every-2018-13699,buyme.lk,registered_used,SUZUKI EVERY 2018
+Toyota,KDH DARK PRIME,2015,117000,,,3000,Van,Puttalam,21500000,https://buyme.lk/srs/classified-ads/toyota-kdh-dark-prime-2015-13031,buyme.lk,registered_used,TOYOTA KDH DARK PRIME 2015
+Nissan,VANETTE,1998,,,Petrol,,Van,Dehiwala-Mount Lavinia,3500000,https://buyme.lk/srs/classified-ads/nissan-vanette-1998-12795,buyme.lk,registered_used,NISSAN VANETTE 1998
+Suzuki,EVERY,1999,"125,000",Manual,,,Van,"1,1",2640000,https://buyme.lk/srs/classified-ads/suzuki-every-1999-12160,buyme.lk,registered_used,SUZUKI EVERY 1999
+Nissan,LARGO,1992,,Manual,,,Van,Godahena,5300000,https://buyme.lk/srs/classified-ads/nissan-largo-1992-10956,buyme.lk,registered_used,NISSAN LARGO 1992
+Toyota,HIACE,1995,,Manual,,,Van,"1,1",6400000,https://buyme.lk/srs/classified-ads/toyota-hiace-1995-10921,buyme.lk,registered_used,TOYOTA HIACE 1995
+Nissan serena,SERENA,1993,235000 km,,,,Van,Torayaya,1750000,https://buyme.lk/srs/classified-ads/nissan-serena-1993-10282,buyme.lk,registered_used,NISSAN SERENA 1993
+Toyota,HIACE VAN (DOLPHIN),2000,,,,,Van,"1,1",7150000,https://buyme.lk/srs/classified-ads/toyota-hiace-2000-van-dolphin-9972,buyme.lk,registered_used,TOYOTA HIACE 2000 VAN (DOLPHIN)
+Mitsubishi,DELICA,1986,,,,,Van,"1,1",1545000,https://buyme.lk/srs/classified-ads/mitsubishi-delica-1986-8781,buyme.lk,registered_used,MITSUBISHI DELICA 1986
+Mazda,BONGO LG,1992,,,,,Van,Torayaya,2950000,https://buyme.lk/srs/classified-ads/mazda-bongo-lg-1992-7526,buyme.lk,registered_used,MAZDA BONGO LG 1992
+Toyota,TOWNANCE,1999,,,,1970,Van,"1,1",5200000,https://buyme.lk/srs/classified-ads/toyota-townance-1999-7454,buyme.lk,registered_used,TOYOTA TOWNANCE 1999
+Nissan,NV-200,2013,,,petrol,,Van,Negombo,8190000,https://buyme.lk/srs/classified-ads/nissan-nv-200-2013-5559,buyme.lk,registered_used,NISSAN NV-
+Mitsubishi,DELICA - VAN,2001,,,,,Van,Kalankuttiya,3800000,https://buyme.lk/srs/classified-ads/mitsubishi-delica-van-2001-3940,buyme.lk,registered_used,MITSUBISHI DELICA - VAN 2001
+Daihatsu,HIJET,1999,,,,,Van,"1,1",2300000,https://buyme.lk/srs/classified-ads/daihatsu-hijet-1999-3869,buyme.lk,registered_used,DAIHATSU HIJET 1999
+Isuzu,FARGO,1992,,,,,Van,Anuradhapura,1725000,https://buyme.lk/srs/classified-ads/isuzu-fargo-1992-2448,buyme.lk,registered_used,ISUZU FARGO 1992
+Toyota,HIACE - DOLPHIN,1991,,,,,Van,Anuradhapura,5050000,https://buyme.lk/srs/classified-ads/toyota-hiace-dolphin-1991-1542,buyme.lk,registered_used,TOYOTA HIACE - DOLPHIN 1991
+Mazda,BRAWNY,1992,,,,,Van,Anuradhapura,2975000,https://buyme.lk/srs/classified-ads/mazda-brawny-1992-775,buyme.lk,registered_used,MAZDA BRAWNY 1992
+Nissan,NV200,2016,"99,000 km",Automatic,Petrol,1590 cc,Van,Negombo,9150000,https://buyme.lk/srs/classified-ads/nissan-nv200-2016-696,buyme.lk,registered_used,NISSAN NV
+Suzuki,EVERY BUDDY VAN,2015,,,,,Van,Peliyagoda,5950000,https://buyme.lk/srs/classified-ads/suzuki-every-buddy-van-2015-507,buyme.lk,registered_used,SUZUKI EVERY BUDDY VAN 2015
+Toyota,KDH 205 GL,,,,,,Van,Peliyagoda,11500000,https://buyme.lk/srs/classified-ads/toyota-kdh-205-gl-504,buyme.lk,registered_used,TOYOTA KDH 205 GL
+,,2003,,MANUAL,,,Van,"1,1",12800000,https://buyme.lk/srs/classified-ads/dolphin-toyota-van-for-sale-2003-493,buyme.lk,registered_used,DOLPHIN TOYOTA VAN FOR SALE 2003
+Mitsubishi,DELICA L400 4WD,1995,192000,MANUAL,,2500,Van,Ja Ela,4750000,https://buyme.lk/srs/classified-ads/mitsubishi-delica-l400-4wd-1995-481,buyme.lk,registered_used,MITSUBISHI DELICA L400 4WD - 1995
+Nissan,CLIPPER NV100 - PC MODEL,2017,,,,,Van,Kandana,4875000,https://buyme.lk/srs/classified-ads/nissan-clipper-nv100-pc-model-2017-331,buyme.lk,registered_used,NISSAN CLIPPER NV100 - PC MODEL - 2017
+Mazda,Bongo,1991,,,,1990,Van,Mangalagama,2250000,https://buyme.lk/srs/classified-ads/mazda-bongo-1991-313,buyme.lk,registered_used,Mazda Bongo 1991
+NISSAN,NV200,2014,150000 km,Automatic,Petrol,1590 cc,Van,Negombo,7825000,https://buyme.lk/srs/classified-ads/nissan-nv200-gx-2014-129,buyme.lk,registered_used,Nissan NV200 GX 2014
+Suzuki,Wagon R Stingray,2019,1,Automatic,Hybrid,650,,Kalutara,6895000,https://riyasewana.com/buy/suzuki-wagon-r-sale-panadura-12760189,riyasewana.com,,
+Toyota,Passo,2018,112000,Automatic,Petrol,1000,,Ratnapura,7600000,https://riyasewana.com/buy/toyota-passo-sale-ratnapura-12687054,riyasewana.com,,
+Toyota,Vitz,2018,150000,Automatic,Petrol,1000,,Gampaha,8200000,https://riyasewana.com/buy/toyota-vitz-sale-gampaha-12447196,riyasewana.com,,
+Suzuki,Wagon R FX,2018,57500,Automatic,Petrol,660,,Colombo,6850000,https://riyasewana.com/buy/suzuki-wagon-r-sale-colombo-12253081,riyasewana.com,,
+Suzuki,Wagon R Stingray,2017,144216,Automatic,Hybrid,650,,Gampaha,7000000,https://riyasewana.com/buy/suzuki-wagon-r-sale-kandana-12360617,riyasewana.com,,
+Perodua,Bezza,2025,5500,Automatic,Petrol,1000,,Kalutara,8875000,https://riyasewana.com/buy/perodua-bezza-sale-kalutara-12473295,riyasewana.com,,
+Suzuki,Wagon R,2018,110000,Automatic,Hybrid,650,,Galle,6700000,https://riyasewana.com/buy/suzuki-wagon-r-sale-galle-12344322,riyasewana.com,,
+Suzuki,Wagon R Fx,2016,58000,Automatic,Petrol,650,,Galle,5500000,https://riyasewana.com/buy/suzuki-wagon-r-sale-galle-12629972,riyasewana.com,,
+Nissan,Moco,2018,,Automatic,Petrol,,,Colombo,6200000,https://riyasewana.com/buy/nissan-moco-sale-colombo-12760951,riyasewana.com,,
+Micro,Panda Cross,2017,,Automatic,Petrol,,,Kalutara,4195000,https://riyasewana.com/buy/micro-panda-cross-sale-panadura-12733510,riyasewana.com,,
+Nissan,Sunny FB15,2000,,,,1500,,Kurunegala,4200000,https://riyasewana.com/buy/nissan-sunny-fb15-sale-kurunegala-12758133,riyasewana.com,,
+Nissan,FB14,2000,290000,Automatic,Diesel,2000,,Kurunegala,2750000,https://riyasewana.com/buy/nissan-fb14-sale-kurunegala-12760796,riyasewana.com,,
+Nissan,FB15,2004,170000,Automatic,Petrol,1500,,Kurunegala,4090000,https://riyasewana.com/buy/nissan-fb15-sale-kurunegala-12757008,riyasewana.com,,
+Nissan,N16,2004,187000,Manual,Petrol,1500,,Kurunegala,3770000,https://riyasewana.com/buy/nissan-n16-sale-kurunegala-12760344,riyasewana.com,,
+Nissan,Sunny FB15,2000,225456,Automatic,Petrol,1500,,Kurunegala,4000000,https://riyasewana.com/buy/nissan-sunny-fb15-sale-kurunegala-12754518,riyasewana.com,,
+Nissan,B 11,1988,255325,Manual,Petrol,1300,,Kurunegala,630000,https://riyasewana.com/buy/nissan-b-11-sale-kurunegala-12757294,riyasewana.com,,
+Nissan,FB15 Super Saloon,1999,234000,Automatic,Petrol,1500,,Kurunegala,4400000,https://riyasewana.com/buy/nissan-fb15-super-sale-kurunegala-12726479,riyasewana.com,,
+Nissan,FB15,2003,197000,Automatic,Petrol,1500,,Badulla,4200000,https://riyasewana.com/buy/nissan-fb15-sale-badulla-12730566,riyasewana.com,,
+Nissan,Dayz G Turbo,2025,2476,Automatic,Hybrid,660,,Kurunegala,9150000,https://riyasewana.com/buy/nissan-dayz-g-sale-kurunegala-12606437,riyasewana.com,,
+Nissan,Super Saloon,1990,159632,Manual,Petrol,1500,,Kurunegala,1875000,https://riyasewana.com/buy/nissan-super-saloon-sale-kurunegala-12705830,riyasewana.com,,
+BMW,740Le M-Sport,2016,70137,Automatic,Hybrid,2000,,Colombo,32000000,https://riyasewana.com/buy/bmw-740le-m-sport-sale-colombo-12755318,riyasewana.com,,
+Mercedes-Benz,C300 Premium Plus,2015,52000,Automatic,Diesel,20000,,Colombo,17500000,https://riyasewana.com/buy/mercedes-benz-c300-premium-sale-dehiwala-mount-lavinia-12663020,riyasewana.com,,
+Mercedes-Benz,C180 Supercharged,2007,130000,Automatic,Petrol,1800,,Colombo,7500000,https://riyasewana.com/buy/mercedes-benz-c180-supercharged-sale-colombo-12725999,riyasewana.com,,
+Mercedes-Benz,CLA 200 AMG Line,2019,59341,Automatic,Petrol,1332,,Colombo,22500000,https://riyasewana.com/buy/mercedes-benz-cla-200-sale-colombo-12755393,riyasewana.com,,
+Mercedes-Benz,C200d,2015,54604,Automatic,Diesel,1600,,Colombo,22500000,https://riyasewana.com/buy/mercedes-benz-c200d-sale-colombo-12755352,riyasewana.com,,
+Mercedes-Benz,C200 AMG Line Coupe,2018,52998,Automatic,Petrol,1500,Coupe,Colombo,25500000,https://riyasewana.com/buy/mercedes-benz-c200-amg-sale-colombo-12674399,riyasewana.com,,
+Mercedes-Benz,C200 AMG Line,2019,59542,Automatic,Petrol,1500,,Colombo,23500000,https://riyasewana.com/buy/mercedes-benz-c200-amg-sale-colombo-12687510,riyasewana.com,,
+Mazda,3,2014,120000,Automatic,Petrol,1600,,Kalutara,9450000,https://riyasewana.com/buy/mazda-3-sale-panadura-12741788,riyasewana.com,,
+Mercedes-Benz,C200 AMG Line,2019,105000,Automatic,Petrol,1500,Sedan,Colombo,21000000,https://riyasewana.com/buy/mercedes-benz-c200-amg-sale-moratuwa-12395657,riyasewana.com,,
+Toyota,Vitz,2016,130000,Automatic,Petrol,,Hatchback,Gampaha,8000000,https://buyme.lk/srs/classified-ads/toyota-vitz-2016?theme=light,buyme.lk,,
+Honda,City RS,2025,8500,Automatic,,1000,Sedan,Colombo,13750000,https://buyme.lk/srs/classified-ads/honda-city-rs-2025,buyme.lk,,
+Honda,Vezel,2015,153000,,,1490,SUV,Kalutara,10300000,https://buyme.lk/srs/classified-ads/honda-vezel-2015-for-sale-panadura,buyme.lk,,
+Audi,A1,2017,7100,Automatic,,1000,Hatchback,Colombo,8700000,https://buyme.lk/srs/classified-ads/audi-a1-2017-for-sale,buyme.lk,,
+Toyota,Wigo,2018,105000,Automatic,Petrol,1000,Hatchback,Colombo,6600000,https://buyme.lk/srs/classified-ads/toyota-wigo-2018-mattegoda,buyme.lk,,
+Toyota,Vitz,2017,170672,Automatic,,1000,Hatchback,Hambantota,8200000,https://buyme.lk/srs/classified-ads/toyota-vitz-2017,buyme.lk,,
+Toyota,Prius,2010,196000,,Hybrid,1798,,Colombo,9475000,https://buyme.lk/srs/classified-ads/toyota-prius-2010?theme=light,buyme.lk,,
+Suzuki,Wagon R FX,2017,142400,Automatic,Petrol,660,,Colombo,6400000,https://buyme.lk/srs/classified-ads/suzuki-wagon-r-fx-2017-40816?theme=light,buyme.lk,,
+Honda,Fit Shuttle GP2,2012,85403,Automatic,Hybrid,,,Kandy,8500000,https://buyme.lk/srs/classified-ads/honda-fit-shuttle-gp2-hybrid-2012,buyme.lk,,
+Toyota,Corolla Axio Hybrid,2016,103000,Automatic,Hybrid,1503,,Colombo,13000000,https://buyme.lk/srs/classified-ads/toyota-corolla-axio-hybrid-2016-for-sale-piliyandala,buyme.lk,,
+Toyota,Premio,2017,46000,Automatic,Petrol,,,Colombo,14600000,https://buyme.lk/search/vehicle,buyme.lk,,
+DFSK,i-Auto,2021,57000,,,,,Gampaha,8100000,https://buyme.lk/search/vehicle,buyme.lk,,
+Toyota,Corolla DX,1986,40000,,Petrol,,,Colombo,950000,https://buyme.lk/search/vehicle,buyme.lk,,
+Hyundai,Matrix GX,2005,176400,Automatic,Petrol,,,Colombo,2800000,https://buyme.lk/search/vehicle,buyme.lk,,
+Honda,Civic EG8,1995,300000,Manual,Petrol,,,Jaffna,3850000,https://buyme.lk/search/vehicle,buyme.lk,,
+Mazda,Demio,2007,317915,Automatic,Petrol,,,Kandy,4780000,https://buyme.lk/search/vehicle,buyme.lk,,
+Suzuki,Alto,2016,87000,Manual,Petrol,,,Matale,3775000,https://buyme.lk/search/vehicle,buyme.lk,,
+Daihatsu,Mira,2000,97450,Automatic,Petrol,,,Colombo,3300000,https://buyme.lk/search/vehicle,buyme.lk,,
+Mitsubishi,Lancer,1997,210000,Manual,Petrol,,,Colombo,4490000,https://buyme.lk/search/vehicle,buyme.lk,,
+Toyota,C-HR NGX10,2018,29000,Automatic,Petrol,,,Matara,13900000,https://buyme.lk/search/vehicle,buyme.lk,,
+Toyota,Premio 240,2002,273500,,Petrol,,,Gampaha,6250000,https://buyme.lk/search/vehicle,buyme.lk,,
+Land Rover,Freelander,1999,125000,Manual,Diesel,,,Kurunegala,4250000,https://buyme.lk/srs/l/car-price-in-sri-lanka,buyme.lk,,
+Suzuki,Every Wagon,2016,108000,Automatic,Petrol,,,Trincomalee,7500000,https://buyme.lk/srs/l/car-price-in-sri-lanka,buyme.lk,,
+Mitsubishi,4DR5 J44 Jeep,1978,62000,Manual,Diesel,,,Colombo,4200000,https://buyme.lk/srs/l/car-price-in-sri-lanka,buyme.lk,,
+Suzuki,Spacia Custom Z,2017,,,,,,,6850000,https://www.buyme.lk/search?l=15001007&c=149&orderBy=relevance&page=59,buyme.lk,,
+Isuzu,Trooper Lotus Edition,1987,,,,,,,6600000,https://www.buyme.lk/search?l=15001007&c=149&orderBy=relevance&page=59,buyme.lk,,
+Nissan,X-Trail,2016,,,,,,,11000000,https://www.buyme.lk/search?l=15001007&c=149&orderBy=relevance&page=59,buyme.lk,,
+BAIC,X55 II,2025,,Automatic,Petrol,1500,,Colombo,13850000,https://ikman.lk/en/ad/baic-x55-ii-2025-for-sale-colombo-49,ikman.lk,,
+Suzuki,Swift,2003,122500,Automatic,,1300,,Gampaha,4250000,https://ikman.lk/en/ad/suzuki-swift-2003-for-sale-gampaha-1458,ikman.lk,,
+Honda,N-BOX Custom JF6,2024,,Automatic,Petrol,660,,Gampaha,7825000,https://ikman.lk/en/ad/honda-n-box-custom-2024-for-sale-gampaha-6,ikman.lk,,
+Suzuki,Wagon R Stingray,2014,,Automatic,Petrol,660,,Colombo,5600000,https://ikman.lk/en/ad/suzuki-wagon-r-stingray-2014-for-sale-colombo-2601,ikman.lk,,
+Toyota,Vitz,2018,,Automatic,Petrol,1000,,Gampaha,8100000,https://ikman.lk/en/ad/toyota-vitz-2018-for-sale-gampaha-753,ikman.lk,,
+Nissan,Roox Highway Star,2025,,Automatic,Petrol,658,,Colombo,9100000,https://ikman.lk/en/ad/nissan-roox-highway-star-2025-for-sale-colombo-15,ikman.lk,,
+BMW,318i,2018,58000,Automatic,Petrol,1500,,Kalutara,18500000,https://ikman.lk/en/ad/bmw-318i-2018-for-sale-kalutara-5,ikman.lk,,
+Toyota,Roomy X,2024,1700,,,,MPV,Colombo,8650000,https://ikman.lk/en/ad/toyota-roomy-x-2024-for-sale-colombo-31,ikman.lk,,
+Honda,Vezel Z Package,2024,10500,,,,Station wagon,Colombo,17450000,https://ikman.lk/en/ad/honda-vezel-z-package-2024-for-sale-colombo-3,ikman.lk,,
+Mitsubishi,Montero,2013,210000,,,,SUV,Kurunegala,17500000,https://ikman.lk/en/ad/mitsubishi-montero-centre-spare-wheel-2013-for-sale-kurunegala-2,ikman.lk,,
+Toyota,Yaris X Grade,2025,5050,,,,Hatchback,Colombo,9575000,https://ikman.lk/en/ad/toyota-yaris-x-grade-bluish-gray-2025-for-sale-colombo,ikman.lk,,
+Daewoo,Lanos GLX,1995,260400,,,,Sedan,Ampara,1550000,https://ikman.lk/en/ad/daewoo-lanos-glx-1995-for-sale-ampara,ikman.lk,,
+BMW,330e M sport,2016,117000,,,,Sedan,Colombo,19000000,https://ikman.lk/en/ad/bmw-330e-33e-m-sport-2016-for-sale-colombo,ikman.lk,,
+Perodua,Bezza,2019,113000,,,,Sedan,Colombo,6900000,https://ikman.lk/en/ad/perodua-bezza-sedan-2019-for-sale-colombo,ikman.lk,,
+Ssang Yong,Actyon,2009,166000,,,,SUV,Colombo,4700000,https://ikman.lk/en/ad/ssang-yong-actyon-2009-for-sale-colombo-9,ikman.lk,,
+Honda,N-Box GL,2017,112500,,,,Station wagon,Galle,6475000,https://ikman.lk/en/ad/honda-n-box-g-l-2017-for-sale-galle,ikman.lk,,
+Toyota,Corolla,1971,6000,,,,Sedan,Gampaha,950000,https://ikman.lk/en/ad/toyota-corolla-1971-for-sale-gampaha,ikman.lk,,
+Toyota,Vitz,2016,157000,,,,Hatchback,Gampaha,7000000,https://ikman.lk/en/ad/toyota-vitz-2016-for-sale-gampaha-1163,ikman.lk,,
+Toyota,Roomy Custom G,2025,1600,,,,Hatchback,Colombo,11500000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Axio WxB,2017,107000,,,,Sedan,Gampaha,11800000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Suzuki,Wagon R FX Safety,2023,9000,,,,Hatchback,Kandy,7175000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Daihatsu,Mira ES L SA3,2024,7000,,,,Hatchback,Kurunegala,5990000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Audi,A3 Signature Edition,2024,5000,,,,Sedan,Colombo,19975000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Premio G Superior,2016,105000,,,,Sedan,Gampaha,13300000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+BMW,X5 M sport 40D,2026,2000,,,,SUV,Colombo,110000000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Kia,Sportage,2012,110000,,,,SUV,Gampaha,7850000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Vitz Safety Edition 02,2018,99000,,,,Hatchback,Colombo,7790000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,RAV4,2000,297190,,,,SUV,Colombo,4800000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Axio WxB,2018,93800,,,,Sedan,Colombo,14000000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Corona AT150,1986,210000,,,,Sedan,Badulla,1600000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Land Cruiser LC300 ZX,2023,8000,,,,SUV,Colombo,94000000,https://ikman.lk/en/ads/sri-lanka/cars,ikman.lk,,
+Toyota,Raize X Grade,2023,10000,,,,SUV,Colombo,11390000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Raize X Grade,2023,43000,,,,SUV,Colombo,10990000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Raize X Grade,2024,11000,,,,SUV,Colombo,11390000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2024,10000,,,,MPV,Colombo,10650000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2023,14000,,,,MPV,Colombo,9900000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom G,2023,30000,,,,MPV,Colombo,9950000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2025,3000,,,,MPV,Colombo,10675000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2024,20000,,,,MPV,Colombo,10300000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2024,19500,,,,MPV,Colombo,10525000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2024,19000,,,,MPV,Colombo,10350000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Toyota,Roomy Custom GT,2024,19500,,,,MPV,Colombo,11025000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Peugeot,2008 GT Blue HDi,2023,14000,,,,SUV,Colombo,26500000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Nissan,Dayz HWS X Grade,2024,7000,,,,Hatchback,Colombo,8495000,https://ikman.lk/en/shops/ralanka,ikman.lk,,
+Suzuki,Jimny,1998,,,,,,,4550000,https://patpat.lk/si/sri-lanka/vehicle,patpat.lk,,
+Honda,Fit,2013,82000,,,,,Colombo,8000000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Wagon R,2018,58000,,,,,Colombo,6850000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Micro,Panda,2016,55000,,,,,Kalutara,3450000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Spacia,2016,82600,,,,,Colombo,5590000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Daihatsu,Taft,2025,,,,,,Gampaha,7990000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Honda,CR-Z,2010,135000,,,,,Anuradhapura,6250000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Alto,2025,249,,,,,Gampaha,7300000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Toyota,Vitz,2018,125000,,,,,Gampaha,7990000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Mercedes-Benz,CLA180,2017,76000,,,,,Kandy,17500000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Wagon R,2017,125000,,,,,Colombo,6950000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Toyota,Prius,2012,186000,,,,,Kurunegala,9850000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Tata,Indica,2015,81000,,,,,Colombo,3190000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Swift,2019,54000,,,,,Colombo,8500000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Toyota,Premio,2013,750000,,,,,Colombo,12800000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Honda,Fit,2015,105500,,,,,Gampaha,8295000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Suzuki,Alto,2015,96000,,,,,Ampara,3850000,https://patpat.lk/en/sri-lanka/vehicle/car,patpat.lk,,
+Land Rover,Range Rover,2024,38000,,,,,Galle,41000000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Mitsubishi,Montero,2012,196000,,,,,Matara,12750000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Land Rover,Discovery,2016,118000,,,,,Kurunegala,21500000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Suzuki,Baleno,2016,180000,,,,,Polonnaruwa,6875000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Changan,Deepal,2025,12000,,,,,Gampaha,20500000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Toyota,Vitz,2017,89500,,,,,Nuwara Eliya,7800000,https://patpat.lk/en/sri-lanka/vehicle,patpat.lk,,
+Suzuki,Wagon R,2025,,,,,,Colombo,10000000,https://patpat.lk/en/sri-lanka/vehicle/car?page=310,patpat.lk,,
+Toyota,Corolla,2007,185000,,,,,Trincomalee,4800000,https://patpat.lk/en/sri-lanka/vehicle/car?page=310,patpat.lk,,
+Suzuki,Swift,2018,,,,,,Colombo,8600000,https://patpat.lk/en/sri-lanka/vehicle/car?page=310,patpat.lk,,
+Suzuki,Celerio,2014,145000,,,,,Colombo,4850000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Nissan,FB 14,1999,245000,,,,,Matara,3350000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Suzuki,Wagon R,2018,,,,,,Gampaha,7250000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Toyota,Axio,2015,300800,,,,,Trincomalee,8000000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Suzuki,Wagon R,2025,17000,,,,,Colombo,8500000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Toyota,Starlet,1998,50000,,,,,Colombo,4200000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Nissan,Dayz Highway Star,2025,,,,,,Gampaha,8675000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Honda,Fit Shuttle,2014,,,,,,Gampaha,8000000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Tata,Indica,2006,87000,,,,,Matara,2650000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Suzuki,Spacia,2015,125000,,,,,Colombo,5600000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Nissan,Dayz Highway Star,2025,70,,,,,Gampaha,8200000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Suzuki,Wagon R,2025,8000,,,,,Mannar,7550000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Toyota,Corolla,2005,100000,,,,,Puttalam,5375000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,
+Toyota,Premio,2017,128500,,,,,Colombo,13550000,https://patpat.lk/en/sri-lanka/vehicle/car?page=308,patpat.lk,,

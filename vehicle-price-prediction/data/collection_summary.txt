@@ -1,0 +1,62 @@
+Sri Lankan Used Vehicle Price Prediction - Collection & Cleaning Summary
+========================================================================
+Generated at: 2026-12-02 17:44:09
+
+1. Record Counts
+  Raw records collected:                771
+  Duplicates removed:                   0
+  Rejected (unregistered/new/non-sale): 29
+  Rejected (missing price):             22
+  Rejected (invalid price < 100,000 LKR): 0
+  Rejected (missing brand/model/year):  74
+  Rejected (invalid year/mileage):      1
+  Total rejected (after dedup):         126
+  Final cleaned records (ML-ready):     645
+
+2. Data Sources (from Raw Valid Records)
+  - buyme.lk: 532 records
+  - ikman.lk: 44 records
+  - patpat.lk: 40 records
+  - riyasewana.com: 29 records
+
+3. Missing Values in Cleaned Dataset
+  - brand         :    0 missing (  0.0%)
+  - model         :    0 missing (  0.0%)
+  - year          :    0 missing (  0.0%)
+  - mileage_km    :  203 missing ( 31.5%)
+  - transmission  :  385 missing ( 59.7%)
+  - fuel_type     :  339 missing ( 52.6%)
+  - engine_cc     :  349 missing ( 54.1%)
+  - price_lkr     :    0 missing (  0.0%)
+
+4. Top 10 Brands in Cleaned Dataset
+  - Toyota            : 187
+  - Suzuki            : 96
+  - Nissan            : 70
+  - Honda             : 60
+  - Mitsubishi        : 40
+  - Mercedes-Benz     : 23
+  - Audi              : 17
+  - Kia               : 17
+  - Land Rover        : 13
+  - Hyundai           : 12
+
+5. Price Summary & Extreme Outliers (IQR Method - Kept for Inspection)
+  Q1: 4,750,000 LKR | Median: 7,500,000 LKR | Q3: 11,250,000 LKR
+  IQR Lower Fence: 0 LKR | IQR Upper Fence: 21,000,000 LKR
+  Flagged outliers count: 47
+  - 2019 Land Rover Range Rover SV Autobiography | 169,500,000 LKR
+  - 2026 BMW X5 M Sport 40D | 110,000,000 LKR
+  - 2023 Toyota Land Cruiser Lc300 ZX | 94,000,000 LKR
+  - 2018 MG ZS | 86,500,000 LKR
+  - 2018 Land Rover Range Rover Sport | 66,000,000 LKR
+  - 2018 Jeep Wrangler Rubicon | 47,500,000 LKR
+  - 2014 Land Rover Defender 2.2tdi - Diesel | 41,850,000 LKR
+  - 2024 Land Rover Range Rover | 41,000,000 LKR
+  - 2017 Toyota Land Cruiser Prado CBA -trj150w | 40,000,000 LKR
+  - 2014 Toyota Landcruiser Prado Trj150 | 37,500,000 LKR
+  - 2015 Mitsubishi Montero GLS | 37,000,000 LKR
+  - 2008 Toyota Land Cruiser Sahara ZX | 34,850,000 LKR
+  - 2017 Audi Q7 Quattro | 33,500,000 LKR
+  - 2018 Mercedes-Benz C200 Convertible | 32,500,000 LKR
+  - 2013 Mitsubishi Shogun - Montero SG3 | 32,500,000 LKR
