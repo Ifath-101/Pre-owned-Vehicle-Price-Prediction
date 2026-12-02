@@ -263,16 +263,10 @@ def main() -> None:
                 default_fuel = get_mode(ref_df["Fuel Type"], fuel_options[0])
                 fuel_type = st.selectbox("Fuel Type", fuel_options, index=fuel_options.index(default_fuel) if default_fuel in fuel_options else 0)
 
-            st.markdown('<div class="section-label">Status &amp; Equipment</div>', unsafe_allow_html=True)
-            st_c1, st_c2 = st.columns(2)
-            with st_c1:
-                cond_options = sorted(df["Condition"].dropna().unique().tolist())
-                default_cond = "USED" if "USED" in cond_options else cond_options[0]
-                condition = st.selectbox("Condition", cond_options, index=cond_options.index(default_cond))
-            with st_c2:
-                lease_options = sorted(df["Leasing"].dropna().unique().tolist())
-                default_lease = "No Leasing" if "No Leasing" in lease_options else lease_options[0]
-                leasing = st.selectbox("Leasing Status", lease_options, index=lease_options.index(default_lease))
+            st.markdown('<div class="section-label">Leasing &amp; Equipment</div>', unsafe_allow_html=True)
+            lease_options = sorted(df["Leasing"].dropna().unique().tolist())
+            default_lease = "No Leasing" if "No Leasing" in lease_options else lease_options[0]
+            leasing = st.selectbox("Leasing Status", lease_options, index=lease_options.index(default_lease))
 
             eq_c1, eq_c2 = st.columns(2)
             with eq_c1:
@@ -293,7 +287,7 @@ def main() -> None:
         "Fuel Type": fuel_type,
         "Millage(KM)": float(mileage_km),
         "Leasing": leasing,
-        "Condition": condition,
+        "Condition": "USED",  # App predicts exclusively for used vehicles
         "AIR CONDITION": "Available" if air_cond else "Not_Available",
         "POWER STEERING": "Available" if power_steering else "Not_Available",
         "POWER MIRROR": "Available" if power_mirror else "Not_Available",
@@ -328,7 +322,6 @@ def main() -> None:
                 <span class="spec-chip">{int(mileage_km):,} km</span>
                 <span class="spec-chip">{gear}</span>
                 <span class="spec-chip">{fuel_type}</span>
-                <span class="spec-chip">{condition}</span>
                 <span class="spec-chip">{leasing}</span>
             </div>
             """,
