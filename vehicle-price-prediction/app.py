@@ -86,7 +86,7 @@ def main() -> None:
         model_df = brand_df[brand_df["Model"] == selected_model]
         ref_df = model_df if not model_df.empty else brand_df
 
-        min_yom = int(df["YOM"].min())
+        min_yom = 2005
         default_yom = int(ref_df["YOM"].median()) if not ref_df["YOM"].dropna().empty else 2016
         default_yom = max(min_yom, min(REFERENCE_YEAR, default_yom))
         yom = st.slider("Year of Manufacture (YOM)", min_value=min_yom, max_value=REFERENCE_YEAR, value=default_yom)
