@@ -1,6 +1,6 @@
 Sri Lankan Used Vehicle Price Prediction - Collection & Cleaning Summary
 ========================================================================
-Generated at: 2026-12-02 17:44:09
+Generated at: 2026-12-02 17:55:37
 
 1. Record Counts
   Raw records collected:                771
@@ -8,25 +8,25 @@ Generated at: 2026-12-02 17:44:09
   Rejected (unregistered/new/non-sale): 29
   Rejected (missing price):             22
   Rejected (invalid price < 100,000 LKR): 0
-  Rejected (missing brand/model/year):  74
+  Rejected (missing brand/model/year):  76
   Rejected (invalid year/mileage):      1
-  Total rejected (after dedup):         126
-  Final cleaned records (ML-ready):     645
+  Total rejected (after dedup):         128
+  Final cleaned records (ML-ready):     643
 
 2. Data Sources (from Raw Valid Records)
-  - buyme.lk: 532 records
+  - buyme.lk: 530 records
   - ikman.lk: 44 records
   - patpat.lk: 40 records
   - riyasewana.com: 29 records
 
-3. Missing Values in Cleaned Dataset
+3. Missing Values & Peer-Based Imputation in Cleaned Dataset
   - brand         :    0 missing (  0.0%)
   - model         :    0 missing (  0.0%)
   - year          :    0 missing (  0.0%)
-  - mileage_km    :  203 missing ( 31.5%)
-  - transmission  :  385 missing ( 59.7%)
-  - fuel_type     :  339 missing ( 52.6%)
-  - engine_cc     :  349 missing ( 54.1%)
+  - mileage_km    :  203 missing ( 31.6%)
+  - transmission  :  113 missing ( 17.6%) [before peer imputation: 385, filled: 272]
+  - fuel_type     :  110 missing ( 17.1%) [before peer imputation: 352, filled: 242]
+  - engine_cc     :   96 missing ( 14.9%) [before peer imputation: 344, filled: 248]
   - price_lkr     :    0 missing (  0.0%)
 
 4. Top 10 Brands in Cleaned Dataset
@@ -34,7 +34,7 @@ Generated at: 2026-12-02 17:44:09
   - Suzuki            : 96
   - Nissan            : 70
   - Honda             : 60
-  - Mitsubishi        : 40
+  - Mitsubishi        : 39
   - Mercedes-Benz     : 23
   - Audi              : 17
   - Kia               : 17
@@ -42,8 +42,8 @@ Generated at: 2026-12-02 17:44:09
   - Hyundai           : 12
 
 5. Price Summary & Extreme Outliers (IQR Method - Kept for Inspection)
-  Q1: 4,750,000 LKR | Median: 7,500,000 LKR | Q3: 11,250,000 LKR
-  IQR Lower Fence: 0 LKR | IQR Upper Fence: 21,000,000 LKR
+  Q1: 4,762,500 LKR | Median: 7,500,000 LKR | Q3: 11,275,000 LKR
+  IQR Lower Fence: 0 LKR | IQR Upper Fence: 21,043,750 LKR
   Flagged outliers count: 47
   - 2019 Land Rover Range Rover SV Autobiography | 169,500,000 LKR
   - 2026 BMW X5 M Sport 40D | 110,000,000 LKR

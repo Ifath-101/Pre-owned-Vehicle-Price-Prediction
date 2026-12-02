@@ -212,12 +212,12 @@ def is_individual_listing_url(norm_url: str) -> bool:
 
 def parse_engine_cc(value: object) -> float | None:
     """
-    Parse engine displacement into cc, handling formats like '1500 cc',
+    Parse engine displacement into cc, handling formats like '1,500 cc',
     '2.0L Turbo', '2C (2000cc)', and '2.2 CC' (liters mistyped as CC).
     """
     if pd.isna(value):
         return None
-    text = str(value).strip()
+    text = str(value).strip().replace(",", "")
     if not text:
         return None
 
@@ -298,13 +298,17 @@ def standardize_model(model_val: object, brand_clean: str) -> str:
     """Clean and standardize vehicle model names without inventing missing values."""
     if pd.isna(model_val):
         return ""
-    raw = re.sub(r"\s+", " ", str(model_val).strip())
+    raw = re.sub(r"^[\s\-=*•]+", "", str(model_val).strip())
+    raw = re.sub(r"\s+", " ", raw).strip()
     if not raw:
         return ""
 
     # Remove redundant brand prefix if present (e.g., 'Toyota Aqua' -> 'Aqua')
     if brand_clean and raw.lower().startswith(brand_clean.lower() + " "):
         raw = raw[len(brand_clean) + 1:].strip()
+
+    if raw.lower() in ("other", "other model", "unknown", "n/a", "none"):
+        return ""
 
     # Common model spelling normalizations
     lowered = raw.lower()
@@ -410,6 +414,168 @@ def standardize_district(value: object) -> str:
     return cleaned.title()
 
 
+def normalize_base_model(brand: str, model: str) -> str:
+    """
+    Map trim/grade variants to a canonical base model key so identical or
+    similar vehicles (e.g., 'Wagon R FX' and 'Wagon R Stingray', 'Corolla Axio'
+    and 'Axio WxB', 'Sunny FB15' and 'FB 15') can share known specs.
+    """
+    b = brand.lower().strip()
+    m = re.sub(r"[-/]", " ", model.lower().strip())
+    m = re.sub(r"\s+", " ", m).strip().replace("landcruiser", "land cruiser")
+
+    # Multi-word / trim-heavy Sri Lankan models
+    prefix_rules = [
+        ("toyota", ("corolla axio", "axio"), "axio"),
+        ("toyota", ("corolla fielder", "fielder"), "fielder"),
+        ("toyota", ("land cruiser prado", "prado"), "prado"),
+        ("toyota", ("land cruiser",), "land cruiser"),
+        ("toyota", ("c hr", "chr"), "c-hr"),
+        ("toyota", ("rav 4", "rav4"), "rav4"),
+        ("toyota", ("hiace",), "hiace"),
+        ("toyota", ("kdh",), "kdh"),
+        ("toyota", ("hilux",), "hilux"),
+        ("toyota", ("roomy",), "roomy"),
+        ("toyota", ("raize",), "raize"),
+        ("toyota", ("yaris",), "yaris"),
+        ("toyota", ("vitz",), "vitz"),
+        ("toyota", ("aqua",), "aqua"),
+        ("toyota", ("prius",), "prius"),
+        ("toyota", ("premio",), "premio"),
+        ("toyota", ("allion",), "allion"),
+        ("toyota", ("passo",), "passo"),
+        ("toyota", ("corolla",), "corolla"),
+        ("toyota", ("corona",), "corona"),
+        ("toyota", ("carina",), "carina"),
+        ("toyota", ("starlet",), "starlet"),
+        ("suzuki", ("wagon r", "wagonr"), "wagon r"),
+        ("suzuki", ("every",), "every"),
+        ("suzuki", ("alto",), "alto"),
+        ("suzuki", ("swift",), "swift"),
+        ("suzuki", ("spacia",), "spacia"),
+        ("suzuki", ("celerio",), "celerio"),
+        ("honda", ("fit shuttle", "shuttle"), "fit shuttle"),
+        ("honda", ("n box", "nbox"), "n-box"),
+        ("honda", ("cr v", "crv"), "cr-v"),
+        ("honda", ("hr v", "hrv"), "hr-v"),
+        ("honda", ("civic",), "civic"),
+        ("honda", ("vezel",), "vezel"),
+        ("honda", ("fit",), "fit"),
+        ("honda", ("grace",), "grace"),
+        ("nissan", ("fb15", "fb 15"), "fb15"),
+        ("nissan", ("fb14", "fb 14"), "fb14"),
+        ("nissan", ("x trail", "xtrail"), "x-trail"),
+        ("nissan", ("clipper",), "clipper"),
+        ("nissan", ("dayz",), "dayz"),
+        ("nissan", ("sunny",), "sunny"),
+        ("mitsubishi", ("montero", "shogun"), "montero"),
+        ("mitsubishi", ("lancer",), "lancer"),
+        ("mitsubishi", ("outlander", "out lander"), "outlander"),
+        ("mitsubishi", ("eclipse",), "eclipse cross"),
+        ("mitsubishi", ("ek wagon",), "ek wagon"),
+        ("daihatsu", ("mira",), "mira"),
+        ("land rover", ("range rover sport",), "range rover sport"),
+        ("land rover", ("range rover",), "range rover"),
+        ("land rover", ("discovery",), "discovery"),
+        ("land rover", ("defender",), "defender"),
+        ("dfsk", ("i auto", "glory i auto"), "i-auto"),
+        ("micro", ("panda",), "panda"),
+        ("perodua", ("bezza",), "bezza"),
+        ("perodua", ("axia",), "axia"),
+        ("kia", ("sorento",), "sorento"),
+        ("kia", ("sportage",), "sportage"),
+        ("kia", ("picanto",), "picanto"),
+    ]
+    for target_brand, keywords, canonical in prefix_rules:
+        if b == target_brand and any(kw in m for kw in keywords):
+            return canonical
+
+    if b == "mercedes-benz":
+        cls_match = re.match(r"^([a-z]+\s*\d{3})", m)
+        if cls_match:
+            return cls_match.group(1).replace(" ", "")
+    if b == "bmw":
+        ser_match = re.match(r"^(3\d{2}|5\d{2}|7\d{2}|x\d)", m)
+        if ser_match:
+            return ser_match.group(1)
+    if b == "audi":
+        aud_match = re.match(r"^([aq]\d)", m)
+        if aud_match:
+            return aud_match.group(1)
+
+    return m.split()[0] if m else ""
+
+
+def _group_mode(series: pd.Series):
+    """Return the most frequent non-null value in a group, or pd.NA if empty."""
+    non_null = series.dropna()
+    if non_null.empty:
+        return pd.NA
+    return non_null.value_counts().index[0]
+
+
+def impute_from_similar_vehicles(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """
+    Fill missing transmission, fuel_type, and engine_cc using identical or
+    similar vehicles already present in the dataset (no external fabrication).
+    """
+    df = df.copy()
+    df["_base_model"] = [normalize_base_model(b, m) for b, m in zip(df["brand"], df["model"])]
+    df["_era"] = (df["year"] // 5) * 5
+
+    # Explicit cues directly inside the vehicle's own brand/model string
+    ev_mask = df["fuel_type"].isna() & (
+        (df["brand"] == "Tesla") | df["model"].str.contains(r"\belectric\b", case=False, na=False)
+    )
+    df.loc[ev_mask, "fuel_type"] = "Electric"
+
+    hybrid_mask = df["fuel_type"].isna() & (
+        df["model"].str.contains(r"\bhybrid\b", case=False, na=False)
+        | df["_base_model"].isin(["aqua", "prius"])
+    )
+    df.loc[hybrid_mask, "fuel_type"] = "Hybrid"
+
+    # Extract explicit liter displacement from model name (e.g., 'Eclipse Cross 1.5 GLS', 'Almaz 1.5l')
+    cc_missing = df["engine_cc"].isna()
+    if cc_missing.any():
+        liters_in_model = df.loc[cc_missing, "model"].str.extract(r"\b([1-5]\.\d)\s*l?\b", flags=re.IGNORECASE)[0]
+        valid_liters = pd.to_numeric(liters_in_model, errors="coerce")
+        valid_liters = valid_liters[valid_liters.notna()]
+        df.loc[valid_liters.index, "engine_cc"] = (valid_liters * 1000).round().astype("Int64")
+
+    # Cross-brand SsangYong/Micro Actyon sharing
+    df["_peer_brand"] = df["brand"].where(df["_base_model"] != "actyon", "SsangYong/Micro")
+
+    imputation_stats = {}
+    tiers = [
+        ("exact_brand_model_year", ["brand", "model", "year"]),
+        ("brand_basemodel_year", ["_peer_brand", "_base_model", "year"]),
+        ("brand_basemodel_5yr_era", ["_peer_brand", "_base_model", "_era"]),
+        ("brand_model_all_years", ["brand", "model"]),
+        ("brand_basemodel_all_years", ["_peer_brand", "_base_model"]),
+    ]
+
+    for col in ("transmission", "fuel_type", "engine_cc"):
+        before_missing = int(df[col].isna().sum())
+        for _, group_cols in tiers:
+            missing_idx = df[col].isna()
+            if not missing_idx.any():
+                break
+            group_modes = df.groupby(group_cols)[col].transform(_group_mode)
+            fill_mask = missing_idx & group_modes.notna()
+            if fill_mask.any():
+                df.loc[fill_mask, col] = group_modes.loc[fill_mask]
+        after_missing = int(df[col].isna().sum())
+        imputation_stats[col] = {
+            "before": before_missing,
+            "filled": before_missing - after_missing,
+            "after": after_missing,
+        }
+
+    df = df.drop(columns=["_base_model", "_era", "_peer_brand"])
+    return df, imputation_stats
+
+
 def clean_dataset() -> None:
     """Run the full cleaning pipeline and write cleaned CSV + summary report."""
     if not RAW_CSV_PATH.exists():
@@ -487,8 +653,13 @@ def clean_dataset() -> None:
     stats["rejected_invalid_values"] = int(invalid_values_mask.sum())
     df = df[~invalid_values_mask].copy()
 
-    # Out-of-range optional engine_cc (e.g., typo '20000') is cleared to NA rather than dropping the vehicle
-    df.loc[df["engine_cc"].notna() & ((df["engine_cc"] < 50) | (df["engine_cc"] > 10_000)), "engine_cc"] = pd.NA
+    # Out-of-range optional engine_cc (e.g., typo '20000' or truncated '< 600' on non-Bajaj cars) is cleared to NA
+    invalid_cc_mask = df["engine_cc"].notna() & (
+        (df["engine_cc"] > 10_000)
+        | ((df["engine_cc"] < 600) & (df["brand"] != "Bajaj"))
+        | (df["engine_cc"] < 150)
+    )
+    df.loc[invalid_cc_mask, "engine_cc"] = pd.NA
 
     df["year"] = df["year"].round().astype("Int64")
     df["mileage_km"] = df["mileage_km"].round().astype("Int64")
@@ -507,6 +678,9 @@ def clean_dataset() -> None:
     stats["duplicates_removed"] += before_spec_dedup - len(shared_clean)
 
     df = pd.concat([indiv_clean, shared_clean], ignore_index=False).sort_index()
+
+    # 7. Fill missing transmission, fuel_type, engine_cc from identical/similar vehicles in dataset
+    df, imputation_stats = impute_from_similar_vehicles(df)
 
     cleaned_df = df[FINAL_COLUMNS].reset_index(drop=True)
     cleaned_df.to_csv(CLEANED_CSV_PATH, index=False)
@@ -549,11 +723,18 @@ def clean_dataset() -> None:
     for src, cnt in df["source"].replace("", "unspecified").value_counts().items():
         lines.append(f"  - {src}: {cnt} records")
 
-    lines.extend(["", "3. Missing Values in Cleaned Dataset"])
+    lines.extend(["", "3. Missing Values & Peer-Based Imputation in Cleaned Dataset"])
     for col in FINAL_COLUMNS:
         miss = int(cleaned_df[col].isna().sum())
         pct = (miss / len(cleaned_df) * 100.0) if len(cleaned_df) else 0.0
-        lines.append(f"  - {col:<14}: {miss:>4} missing ({pct:5.1f}%)")
+        if col in imputation_stats:
+            st = imputation_stats[col]
+            lines.append(
+                f"  - {col:<14}: {miss:>4} missing ({pct:5.1f}%) "
+                f"[before peer imputation: {st['before']}, filled: {st['filled']}]"
+            )
+        else:
+            lines.append(f"  - {col:<14}: {miss:>4} missing ({pct:5.1f}%)")
 
     lines.extend(["", "4. Top 10 Brands in Cleaned Dataset"])
     for brand, cnt in cleaned_df["brand"].value_counts().head(10).items():

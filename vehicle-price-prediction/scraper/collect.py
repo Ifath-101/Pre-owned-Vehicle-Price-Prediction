@@ -352,9 +352,15 @@ def parse_buyme_listing(html_text: str, url: str) -> dict | None:
     if "hybrid" in desc_fuel.lower() and "hybrid" not in fuel_type.lower():
         fuel_type = desc_fuel
     if not fuel_type:
-        ft_match = re.search(r"\b(Petrol\s+Hybrid|Plug-?in\s+Hybrid|Hybrid|Petrol|Diesel|Electric)\b", f"{raw_title} {description}", re.IGNORECASE)
+        # Match explicit EV phrases only (avoid 'electric seats/mirrors/tailgate')
+        ft_match = re.search(
+            r"\b(Petrol\s+Hybrid|Plug-?in\s+Hybrid|Hybrid|Petrol|Diesel|Electric\s+(?:Vehicle|Car|Drive)|100%\s*Electric)\b",
+            f"{raw_title} {description}",
+            re.IGNORECASE,
+        )
         if ft_match:
-            fuel_type = ft_match.group(1)
+            matched_ft = ft_match.group(1)
+            fuel_type = "Electric" if "electric" in matched_ft.lower() else matched_ft
 
     engine_cc = str(
         attributes.get("engine_cc")
@@ -362,7 +368,7 @@ def parse_buyme_listing(html_text: str, url: str) -> dict | None:
         or ""
     ).strip()
     if not engine_cc:
-        cc_match = re.search(r"\b(\d{3,4})\s*cc\b", f"{raw_title} {description}", re.IGNORECASE)
+        cc_match = re.search(r"\b(\d(?:,\d{3}|\d{2,3}))\s*cc\b", f"{raw_title} {description}", re.IGNORECASE)
         if cc_match:
             engine_cc = cc_match.group(1)
 
