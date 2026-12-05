@@ -11,7 +11,8 @@ Final_Project/
 └── vehicle-price-prediction/
     ├── .venv/                          # Python 3.11 virtual environment
     ├── data/
-    │   └── car_price_dataset.csv       # Dataset (9,788 rows, 17 columns)
+    │   ├── car_price_dataset.csv       # Dataset (12,500 rows, 17 columns)
+    │   └── README.md                   # Dataset Data Card
     ├── models/
     │   ├── vehicle_price_model.cbm     # Trained CatBoostRegressor model
     │   └── feature_importance.csv      # Model feature importances
@@ -23,11 +24,14 @@ Final_Project/
     └── requirements.txt
 ```
 
-## 2. Dataset & Trained Model
+## 2. Published Dataset & Trained Model
 
-- **Dataset (`data/car_price_dataset.csv`):** 12,500 listings, target `Price` (in Lakhs LKR; `1 Lakh = 100,000 LKR`).
-- **Model (`models/vehicle_price_model.cbm`):** Trained `CatBoostRegressor` using 13 features:
-  `Brand`, `Model`, `Engine (cc)`, `Gear`, `Fuel Type`, `Millage(KM)`, `Leasing`, `Condition`, `AIR CONDITION`, `POWER STEERING`, `POWER MIRROR`, `POWER WINDOW`, and `Vehicle_Age` (`2025 - YOM`).
+- **Published Dataset (GitHub):**
+  - **Data Card & Folder:** https://github.com/Ifath-101/Pre-owned-Vehicle-Price-Prediction/tree/master/vehicle-price-prediction/data
+  - **Direct CSV (`car_price_dataset.csv`):** https://github.com/Ifath-101/Pre-owned-Vehicle-Price-Prediction/blob/master/vehicle-price-prediction/data/car_price_dataset.csv
+- **Dataset Summary:** `12,500` listings (`17` columns, `0` missing values; `50` brands, `1,616` models), target `Price` in Lakhs LKR (`2.65`–`790.0` Lakhs, median `56.69` Lakhs; `1 Lakh = 100,000 LKR`). See [vehicle-price-prediction/data/README.md](vehicle-price-prediction/data/README.md) for the full Data Card.
+- **Model (`models/vehicle_price_model.cbm`):** Trained `CatBoostRegressor` (`iterations=1000`, `depth=5`, `learning_rate=0.1`, Test `R² = 0.8782`, Test `MAE = 7.52 Lakhs`, Test `RMSE = 20.88 Lakhs`) using 13 features:
+  `Brand`, `Model`, `Engine (cc)`, `Gear`, `Fuel Type`, `Millage(KM)`, `Leasing`, `Condition`, `AIR CONDITION`, `POWER STEERING`, `POWER MIRROR`, `POWER WINDOW`, and `Vehicle_Age` (`Date.year - YOM`).
 
 ## 3. Virtual Environment Setup & Activation
 
