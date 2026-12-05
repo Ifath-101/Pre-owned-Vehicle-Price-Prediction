@@ -176,19 +176,18 @@ def render_insights_page() -> None:
         unsafe_allow_html=True,
     )
 
-    # 1. Top KPI Evaluation Metrics (Official Holdout Test Metrics + Full-Dataset Diagnostics)
+    # 1. Top KPI Evaluation Metrics (Official Holdout Test & CV Metrics)
     st.subheader("1. Saved Model Evaluation Metrics")
     st.caption(
-        "Official held-out test-set scores from `Work.ipynb` (Cell 52 & Cell 55, `12,500`-row run; 1 Lakh = LKR 100,000), "
-        f"plus live full-dataset fit across all {m['n_rows']:,} rows (`Full-Dataset R² = {m['r2']:.4f}`, `MAE = {m['mae']:.2f} L`, `RMSE = {m['rmse']:.2f} L`, `MAPE = {m['mape']:.1f}%`)."
+        "Official held-out test-set and cross-validation scores from `Work.ipynb` "
+        "(12,500-row run; 1 Lakh = LKR 100,000)."
     )
 
-    k1, k2, k3, k4, k5 = st.columns(5)
+    k1, k2, k3, k4 = st.columns(4)
     k1.metric("Test R² Score", "0.8782")
     k2.metric("Test MAE", "7.52 L", help="Average held-out test error: LKR 752,000")
     k3.metric("Test RMSE", "20.88 L", help="Held-out test RMSE: LKR 2,088,000")
     k4.metric("Best 3-Fold CV RMSE", "14.96 L")
-    k5.metric("Full-Dataset R²", f"{m['r2']:.4f}", help="Evaluated live across all rows (training + test)")
 
     tab_shap, tab_eval, tab_brands, tab_features = st.tabs([
         "SHAP Values & Importance",
