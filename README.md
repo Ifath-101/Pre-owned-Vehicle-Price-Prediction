@@ -17,13 +17,15 @@ Final_Project/
     │   └── feature_importance.csv      # Model feature importances
     ├── notebooks/
     │   └── Work.ipynb                  # EDA, training, and evaluation notebook
-    ├── app.py                          # Streamlit price prediction frontend
+    ├── app.py                          # Streamlit multipage entry point & Price Predictor
+    ├── insights_page.py                # Model Evaluation, SHAP & Features page
+    ├── shared.py                       # Shared model/data loaders, styling & SHAP helpers
     └── requirements.txt
 ```
 
 ## 2. Dataset & Trained Model
 
-- **Dataset (`data/car_price_dataset.csv`):** 9,788 listings, target `Price` (in Lakhs LKR; `1 Lakh = 100,000 LKR`).
+- **Dataset (`data/car_price_dataset.csv`):** 12,500 listings, target `Price` (in Lakhs LKR; `1 Lakh = 100,000 LKR`).
 - **Model (`models/vehicle_price_model.cbm`):** Trained `CatBoostRegressor` using 13 features:
   `Brand`, `Model`, `Engine (cc)`, `Gear`, `Fuel Type`, `Millage(KM)`, `Leasing`, `Condition`, `AIR CONDITION`, `POWER STEERING`, `POWER MIRROR`, `POWER WINDOW`, and `Vehicle_Age` (`2025 - YOM`).
 
@@ -63,4 +65,6 @@ Or from `vehicle-price-prediction/` (with `.venv` activated):
 streamlit run app.py
 ```
 
-Then open the local URL shown in the terminal (by default `http://localhost:8501`), select/enter the vehicle specifications, and click **Predict Vehicle Price** to view the estimated price in **Lakhs**, **LKR**, and **Millions**, along with matching dataset listings and feature importance.
+Then open the local URL shown in the terminal (by default `http://localhost:8501`) and use the top navigation bar to switch between:
+- **Price Predictor:** Enter vehicle specifications to estimate market value (`Lakhs`, `LKR`, `Millions`) along with a per-vehicle TreeSHAP explanation.
+- **Model Evaluation & SHAP:** View evaluation metrics, TreeSHAP global & distribution plots, actual-vs-predicted & residual charts, brand-level accuracy, feature schema, and CatBoost hyperparameters.

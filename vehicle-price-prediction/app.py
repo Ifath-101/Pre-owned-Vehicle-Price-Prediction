@@ -1,21 +1,28 @@
 """
 app.py - Sri Lankan Used Vehicle Price Prediction Frontend (Streamlit)
 
-Modern, clean valuation app powered by the trained CatBoost model
-(models/vehicle_price_model.cbm) and Sri Lankan vehicle market data
-(data/car_price_dataset.csv).
+Multi-page Streamlit application:
+1. Price Predictor: Interactive valuation form with live LKR/Lakhs/Millions estimate
+   and per-vehicle TreeSHAP breakdown.
+2. Model Evaluation & SHAP: Model metrics, TreeSHAP global & distribution plots,
+   residual diagnostics, brand-level accuracy, feature schema, and hyperparameters.
 """
 
-from pathlib import Path
+import altair as alt
 import pandas as pd
 import streamlit as st
-from catboost import CatBoostRegressor
 
-BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "vehicle_price_model.cbm"
-DATA_PATH = BASE_DIR / "data" / "car_price_dataset.csv"
-REFERENCE_YEAR = 2025
-MIN_YOM = 2005
+from insights_page import render_insights_page
+from shared import (
+    CUSTOM_CSS,
+    DATA_PATH,
+    MIN_YOM,
+    MODEL_PATH,
+    REFERENCE_YEAR,
+    compute_single_shap,
+    load_dataset,
+    load_model,
+)
 
 st.set_page_config(
     page_title="AutoValuate LK | Vehicle Price Predictor",
@@ -24,152 +31,13 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-CUSTOM_CSS = """
-<style>
-    .block-container {
-        padding-top: 1.6rem;
-        padding-bottom: 2.5rem;
-        max-width: 1240px;
-    }
-    .hero-banner {
-        background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f766e 100%);
-        border-radius: 16px;
-        padding: 1.75rem 2rem;
-        color: #f8fafc;
-        margin-bottom: 1.5rem;
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
-    }
-    .hero-badge {
-        display: inline-block;
-        background: rgba(20, 184, 166, 0.22);
-        color: #5eead4;
-        border: 1px solid rgba(94, 234, 212, 0.35);
-        border-radius: 999px;
-        padding: 0.22rem 0.75rem;
-        font-size: 0.78rem;
-        font-weight: 600;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-        margin-bottom: 0.65rem;
-    }
-    .hero-title {
-        font-size: 2rem;
-        font-weight: 750;
-        margin: 0 0 0.35rem 0;
-        line-height: 1.2;
-        letter-spacing: -0.02em;
-    }
-    .hero-subtitle {
-        color: #cbd5e1;
-        font-size: 0.98rem;
-        margin: 0 0 1rem 0;
-    }
-    .hero-stats {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.65rem;
-    }
-    .hero-pill {
-        background: rgba(255, 255, 255, 0.08);
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        border-radius: 10px;
-        padding: 0.38rem 0.8rem;
-        font-size: 0.84rem;
-        color: #e2e8f0;
-    }
-    .valuation-card {
-        background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
-        border-radius: 16px;
-        padding: 1.8rem 2rem;
-        color: #ffffff;
-        box-shadow: 0 10px 25px rgba(15, 118, 110, 0.22);
-        margin-bottom: 1rem;
-    }
-    .valuation-label {
-        font-size: 0.82rem;
-        text-transform: uppercase;
-        letter-spacing: 0.06em;
-        color: #ccfbf1;
-        font-weight: 600;
-        margin-bottom: 0.3rem;
-    }
-    .valuation-main {
-        font-size: 2.5rem;
-        font-weight: 800;
-        line-height: 1.1;
-        margin: 0.15rem 0 0.55rem 0;
-        letter-spacing: -0.02em;
-    }
-    .valuation-sub {
-        font-size: 1.02rem;
-        color: #e6fffa;
-        opacity: 0.95;
-    }
-    .chip-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.45rem;
-        margin: 0.8rem 0 1.1rem 0;
-    }
-    .spec-chip {
-        background: rgba(148, 163, 184, 0.14);
-        border: 1px solid rgba(148, 163, 184, 0.28);
-        border-radius: 999px;
-        padding: 0.28rem 0.75rem;
-        font-size: 0.82rem;
-        font-weight: 500;
-    }
-    .section-label {
-        font-size: 0.8rem;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        color: #64748b;
-        margin: 0.65rem 0 0.35rem 0;
-    }
-    div[data-testid="stMetric"] {
-        background: rgba(148, 163, 184, 0.08);
-        border: 1px solid rgba(148, 163, 184, 0.2);
-        border-radius: 12px;
-        padding: 0.85rem 1rem;
-    }
-    .stButton > button[kind="primary"] {
-        border-radius: 10px;
-        font-weight: 650;
-        padding: 0.65rem 1.2rem;
-        background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
-        border: none;
-    }
-    .stButton > button[kind="primary"]:hover {
-        background: linear-gradient(135deg, #115e59 0%, #0f766e 100%);
-    }
-</style>
-"""
-
-
-@st.cache_resource
-def load_model() -> CatBoostRegressor:
-    model = CatBoostRegressor()
-    model.load_model(str(MODEL_PATH))
-    return model
-
-
-@st.cache_data
-def load_dataset() -> pd.DataFrame:
-    df = pd.read_csv(DATA_PATH)
-    for col in ("Brand", "Model", "Gear", "Fuel Type", "Leasing", "Condition"):
-        if col in df.columns:
-            df[col] = df[col].astype(str).str.strip()
-    return df
-
 
 def get_mode(series: pd.Series, default: str) -> str:
     clean = series.dropna()
     return str(clean.mode().iloc[0]) if not clean.empty else default
 
 
-def main() -> None:
+def render_predictor_page() -> None:
     st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
     if not MODEL_PATH.exists() or not DATA_PATH.exists():
@@ -338,6 +206,42 @@ def main() -> None:
             m3.metric("Vehicle Age", f"{vehicle_age} years")
             eq_count = sum([air_cond, power_steering, power_mirror, power_window])
             m4.metric("Comfort Features", f"{eq_count} / 4 included")
+
+        with st.expander("SHAP Explanation for This Prediction"):
+            shap_df, base_val = compute_single_shap(input_row)
+            st.caption(
+                f"Base market expectation: **Rs. {base_val:,.2f} Lakhs** → "
+                f"Net feature adjustments lead to **Rs. {pred_lakhs:,.2f} Lakhs**."
+            )
+            top_shap = shap_df.head(8).copy()
+            top_shap["Direction"] = top_shap["SHAP (Lakhs)"].apply(lambda v: "Increases Price" if v >= 0 else "Decreases Price")
+            shap_chart = (
+                alt.Chart(top_shap)
+                .mark_bar(cornerRadiusEnd=4)
+                .encode(
+                    x=alt.X("SHAP (Lakhs):Q", title="Price Contribution (Lakhs LKR)"),
+                    y=alt.Y("Feature:N", sort="-x", title=None),
+                    color=alt.Color(
+                        "Direction:N",
+                        scale=alt.Scale(domain=["Increases Price", "Decreases Price"], range=["#0f766e", "#dc2626"]),
+                        legend=None,
+                    ),
+                    tooltip=[
+                        alt.Tooltip("Feature:N"),
+                        alt.Tooltip("Value:N"),
+                        alt.Tooltip("SHAP (Lakhs):Q", format="+.2f"),
+                    ],
+                )
+                .properties(height=250)
+            )
+            st.altair_chart(shap_chart, use_container_width=True)
+
+
+def main() -> None:
+    predictor_page = st.Page(render_predictor_page, title="Price Predictor", icon="🚘", default=True)
+    insights_page = st.Page(render_insights_page, title="Model Evaluation & SHAP", icon="📊")
+    nav = st.navigation([predictor_page, insights_page], position="top")
+    nav.run()
 
 
 if __name__ == "__main__":
