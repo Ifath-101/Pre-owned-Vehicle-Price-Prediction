@@ -12,8 +12,10 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "models" / "vehicle_price_model.cbm"
 IMPORTANCE_PATH = BASE_DIR / "models" / "feature_importance.csv"
 DATA_PATH = BASE_DIR / "data" / "car_price_dataset.csv"
-REFERENCE_YEAR = 2025
+REFERENCE_YEAR = 2026
 MIN_YOM = 2005
+MAX_YOM = 2026
+TRAINING_LISTINGS = 12_448
 
 CUSTOM_CSS = """
 <style>

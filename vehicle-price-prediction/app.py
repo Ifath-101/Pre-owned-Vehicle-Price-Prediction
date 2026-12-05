@@ -16,9 +16,11 @@ from insights_page import render_insights_page
 from shared import (
     CUSTOM_CSS,
     DATA_PATH,
+    MAX_YOM,
     MIN_YOM,
     MODEL_PATH,
     REFERENCE_YEAR,
+    TRAINING_LISTINGS,
     compute_single_shap,
     load_dataset,
     load_model,
@@ -56,10 +58,10 @@ def render_predictor_page() -> None:
                 Configure vehicle specifications to get an instant Sri Lankan market price prediction.
             </div>
             <div class="hero-stats">
-                <div class="hero-pill"><b>{len(df):,}</b> Training Listings</div>
+                <div class="hero-pill"><b>{TRAINING_LISTINGS:,}</b> Training Listings</div>
                 <div class="hero-pill"><b>{df['Brand'].nunique()}</b> Brands</div>
                 <div class="hero-pill"><b>{df['Model'].nunique():,}</b> Models</div>
-                <div class="hero-pill">Years: <b>{MIN_YOM} &ndash; {REFERENCE_YEAR}</b></div>
+                <div class="hero-pill">Years: <b>{MIN_YOM} &ndash; {MAX_YOM}</b></div>
             </div>
         </div>
         """,
@@ -98,8 +100,8 @@ def render_predictor_page() -> None:
 
             st.markdown('<div class="section-label">Age &amp; Performance</div>', unsafe_allow_html=True)
             default_yom = int(ref_df["YOM"].median()) if not ref_df["YOM"].dropna().empty else 2016
-            default_yom = max(MIN_YOM, min(REFERENCE_YEAR, default_yom))
-            yom = st.slider("Year of Manufacture (YOM)", min_value=MIN_YOM, max_value=REFERENCE_YEAR, value=default_yom)
+            default_yom = max(MIN_YOM, min(MAX_YOM, default_yom))
+            yom = st.slider("Year of Manufacture (YOM)", min_value=MIN_YOM, max_value=MAX_YOM, value=default_yom)
 
             perf_c1, perf_c2 = st.columns(2)
             with perf_c1:

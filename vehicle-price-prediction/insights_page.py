@@ -176,11 +176,14 @@ def render_insights_page() -> None:
     )
 
     # 1. Top KPI Evaluation Metrics
-    st.subheader("1. Saved Model Evaluation Metrics")
-    st.caption(f"Live evaluation of `models/vehicle_price_model.cbm` across all {m['n_rows']:,} rows of `car_price_dataset.csv` (1 Lakh = LKR 100,000).")
+    st.subheader("1. Saved Model Evaluation Metrics (Full Dataset)")
+    st.caption(
+        f"Live evaluation of `models/vehicle_price_model.cbm` across all {m['n_rows']:,} rows of `car_price_dataset.csv` "
+        "(includes training + test rows, so R² reflects overall dataset fit rather than a pure holdout test split; 1 Lakh = LKR 100,000)."
+    )
 
     k1, k2, k3, k4, k5 = st.columns(5)
-    k1.metric("R² Score", f"{m['r2']:.4f}")
+    k1.metric("Full-Dataset R²", f"{m['r2']:.4f}")
     k2.metric("MAE", f"{m['mae']:.2f} L", help=f"Average error: LKR {m['mae']*100_000:,.0f}")
     k3.metric("RMSE", f"{m['rmse']:.2f} L", help=f"Root mean squared error: LKR {m['rmse']*100_000:,.0f}")
     k4.metric("Median Abs Error", f"{m['medae']:.2f} L")
