@@ -35,9 +35,10 @@ FEATURE_DESCRIPTIONS = {
 }
 
 NOTEBOOK_BENCHMARK = pd.DataFrame([
-    {"Stage": "Decision Tree Baseline (9,788-row benchmark)", "MAE (Lakhs)": 8.19, "RMSE (Lakhs)": 17.21, "R2 Score": 0.8400},
-    {"Stage": "CatBoost Initial (9,788-row benchmark)", "MAE (Lakhs)": 6.86, "RMSE (Lakhs)": 15.82, "R2 Score": 0.8600},
-    {"Stage": "CatBoost Tuned (9,788-row benchmark)", "MAE (Lakhs)": 5.89, "RMSE (Lakhs)": 14.87, "R2 Score": 0.8798},
+    {"Stage": "Decision Tree Baseline (12,500-row run)", "MAE (Lakhs)": 9.69, "RMSE (Lakhs)": 22.71, "R2 Score": 0.8600},
+    {"Stage": "CatBoost Initial (12,500-row run)", "MAE (Lakhs)": 8.44, "RMSE (Lakhs)": 21.88, "R2 Score": 0.8700},
+    {"Stage": "CatBoost Grouped Rare Models (12,500-row run)", "MAE (Lakhs)": 8.79, "RMSE (Lakhs)": 22.17, "R2 Score": 0.8600},
+    {"Stage": "CatBoost Tuned — Final (12,500-row run)", "MAE (Lakhs)": 7.52, "RMSE (Lakhs)": 20.88, "R2 Score": 0.8782},
 ])
 
 
@@ -175,19 +176,19 @@ def render_insights_page() -> None:
         unsafe_allow_html=True,
     )
 
-    # 1. Top KPI Evaluation Metrics
-    st.subheader("1. Saved Model Evaluation Metrics (Full Dataset)")
+    # 1. Top KPI Evaluation Metrics (Official Holdout Test Metrics + Full-Dataset Diagnostics)
+    st.subheader("1. Saved Model Evaluation Metrics")
     st.caption(
-        f"Live evaluation of `models/vehicle_price_model.cbm` across all {m['n_rows']:,} rows of `car_price_dataset.csv` "
-        "(includes training + test rows, so R² reflects overall dataset fit rather than a pure holdout test split; 1 Lakh = LKR 100,000)."
+        "Official held-out test-set scores from `Work.ipynb` (Cell 52 & Cell 55, `12,500`-row run; 1 Lakh = LKR 100,000), "
+        f"plus live full-dataset fit across all {m['n_rows']:,} rows (`Full-Dataset R² = {m['r2']:.4f}`, `MAE = {m['mae']:.2f} L`, `RMSE = {m['rmse']:.2f} L`, `MAPE = {m['mape']:.1f}%`)."
     )
 
     k1, k2, k3, k4, k5 = st.columns(5)
-    k1.metric("Full-Dataset R²", f"{m['r2']:.4f}")
-    k2.metric("MAE", f"{m['mae']:.2f} L", help=f"Average error: LKR {m['mae']*100_000:,.0f}")
-    k3.metric("RMSE", f"{m['rmse']:.2f} L", help=f"Root mean squared error: LKR {m['rmse']*100_000:,.0f}")
-    k4.metric("Median Abs Error", f"{m['medae']:.2f} L")
-    k5.metric("MAPE", f"{m['mape']:.1f}%")
+    k1.metric("Test R² Score", "0.8782")
+    k2.metric("Test MAE", "7.52 L", help="Average held-out test error: LKR 752,000")
+    k3.metric("Test RMSE", "20.88 L", help="Held-out test RMSE: LKR 2,088,000")
+    k4.metric("Best 3-Fold CV RMSE", "14.96 L")
+    k5.metric("Full-Dataset R²", f"{m['r2']:.4f}", help="Evaluated live across all rows (training + test)")
 
     tab_shap, tab_eval, tab_brands, tab_features = st.tabs([
         "SHAP Values & Importance",
